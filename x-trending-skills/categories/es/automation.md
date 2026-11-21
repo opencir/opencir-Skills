@@ -2,37 +2,34 @@
 
 # Automatización e infraestructura
 
-Puesto de la categoría: **#8** · Popularidad: **115.94** · Instantánea: 2026-11-20
+Puesto de la categoría: **#10** · Popularidad: **97.18** · Instantánea: 2026-11-21
 
 [← Volver al resumen](../../README.es.md)
 
-## 1. Google skills (google/skills)
-
-- **Uso**: Skills oficiales para los productos de Google y Google Cloud.
-- **Descripción**: Agent Skills para productos y tecnologías de Google.
-- **Popularidad**: 54.58 (#22 general)
-- **Referencias en X**: 5 posts que la mencionan · posts en X en 7 días: — · Me gusta: 4 · Reposts: 0 · citas: 0 · respuestas: 7 · guardados: 3 · Impresiones: 467
-- **Uso en GitHub**: [google/skills](https://github.com/google/skills) · ⭐ 24,480 · Forks: 2,031
-- **Fuente**:
-  - https://x.com/aiwaremax/status/2121849429078507972
-  - https://x.com/aladagberk/status/2122038441512751328
-  - https://x.com/CryptVivek/status/2121665680798007582
-  - https://x.com/aiwaremax/status/2121838104671609041
-  - https://x.com/maxirodr_/status/2122324854770634870
-  - Enlaces: https://github.com/KKKKhazix/agent-autoloop · https://github.com/backnotprop/plannotator · https://github.com/google/skills · https://github.com/govijr/terminal-mac · https://github.com/open-mercato/cezar · https://github.com/runpod/runpod-plugins-official
-- Primera / última aparición: 2026-11-06T09:33:38Z / 2026-11-16T13:44:10Z (UTC)
-
-## 2. Gemini API skills (google-gemini/gemini-skills)
+## 1. Gemini API skills (google-gemini/gemini-skills)
 
 - **Uso**: Enseña a los agentes a usar correctamente la API y el SDK de Gemini.
 - **Descripción**: Skills para la API de Gemini, el SDK y las interacciones entre modelo y agente.
-- **Popularidad**: 44.83 (#24 general)
+- **Popularidad**: 44.83 (#23 general)
 - **Referencias en X**: 1 posts que la mencionan · posts en X en 7 días: — · Me gusta: 11 · Reposts: 0 · citas: 0 · respuestas: 0 · guardados: 5 · Impresiones: 1,856
 - **Uso en GitHub**: [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) · ⭐ 4,460 · Forks: 497
 - **Fuente**:
   - https://x.com/9to5Google/status/2122452605385249042
   - Enlaces: https://9to5google.com/2026/11/16/gemini-skills-files-sharing/
 - Primera / última aparición: 2026-11-10T08:30:16Z / 2026-11-16T22:11:49Z (UTC)
+
+## 2. Google skills (google/skills)
+
+- **Uso**: Skills oficiales para los productos de Google y Google Cloud.
+- **Descripción**: Agent Skills para productos y tecnologías de Google.
+- **Popularidad**: 35.82 (#25 general)
+- **Referencias en X**: 2 posts que la mencionan · posts en X en 7 días: — · Me gusta: 1 · Reposts: 0 · citas: 0 · respuestas: 1 · guardados: 1 · Impresiones: 80
+- **Uso en GitHub**: [google/skills](https://github.com/google/skills) · ⭐ 24,518 · Forks: 2,038
+- **Fuente**:
+  - https://x.com/aladagberk/status/2122038441512751328
+  - https://x.com/maxirodr_/status/2122324854770634870
+  - Enlaces: https://github.com/KKKKhazix/agent-autoloop · https://github.com/backnotprop/plannotator · https://github.com/google/skills · https://github.com/govijr/terminal-mac · https://github.com/open-mercato/cezar · https://github.com/runpod/runpod-plugins-official
+- Primera / última aparición: 2026-11-06T09:33:38Z / 2026-11-16T13:44:10Z (UTC)
 
 ## 3. Runpod skills + MCP
 

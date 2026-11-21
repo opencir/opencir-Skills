@@ -2,37 +2,34 @@
 
 # 自动化与基础设施
 
-分类排名: **#8** · 热度: **115.94** · 快照日期: 2026-11-20
+分类排名: **#10** · 热度: **97.18** · 快照日期: 2026-11-21
 
 [← 返回总览](../../README.zh.md)
 
-## 1. Google skills (google/skills)
-
-- **用途**：Google 官方技能，覆盖 Google 产品与 Google Cloud。
-- **描述**：面向 Google 产品与技术的 Agent Skills。
-- **热度**：54.58 (#22 总榜)
-- **X 引用**：5 条提及帖子 · X 7 天总帖数: — · 点赞: 4 · 转发: 0 · 引用: 0 · 回复: 7 · 收藏: 3 · 曝光: 467
-- **GitHub 使用量**：[google/skills](https://github.com/google/skills) · ⭐ 24,480 · Forks: 2,031
-- **来源**:
-  - https://x.com/aiwaremax/status/2121849429078507972
-  - https://x.com/aladagberk/status/2122038441512751328
-  - https://x.com/CryptVivek/status/2121665680798007582
-  - https://x.com/aiwaremax/status/2121838104671609041
-  - https://x.com/maxirodr_/status/2122324854770634870
-  - 链接: https://github.com/KKKKhazix/agent-autoloop · https://github.com/backnotprop/plannotator · https://github.com/google/skills · https://github.com/govijr/terminal-mac · https://github.com/open-mercato/cezar · https://github.com/runpod/runpod-plugins-official
-- 首次 / 最近出现: 2026-11-06T09:33:38Z / 2026-11-16T13:44:10Z (UTC)
-
-## 2. Gemini API skills (google-gemini/gemini-skills)
+## 1. Gemini API skills (google-gemini/gemini-skills)
 
 - **用途**：让智能体正确使用 Gemini API/SDK。
 - **描述**：关于 Gemini API、SDK 及模型/智能体交互的技能。
-- **热度**：44.83 (#24 总榜)
+- **热度**：44.83 (#23 总榜)
 - **X 引用**：1 条提及帖子 · X 7 天总帖数: — · 点赞: 11 · 转发: 0 · 引用: 0 · 回复: 0 · 收藏: 5 · 曝光: 1,856
 - **GitHub 使用量**：[google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) · ⭐ 4,460 · Forks: 497
 - **来源**:
   - https://x.com/9to5Google/status/2122452605385249042
   - 链接: https://9to5google.com/2026/11/16/gemini-skills-files-sharing/
 - 首次 / 最近出现: 2026-11-10T08:30:16Z / 2026-11-16T22:11:49Z (UTC)
+
+## 2. Google skills (google/skills)
+
+- **用途**：Google 官方技能，覆盖 Google 产品与 Google Cloud。
+- **描述**：面向 Google 产品与技术的 Agent Skills。
+- **热度**：35.82 (#25 总榜)
+- **X 引用**：2 条提及帖子 · X 7 天总帖数: — · 点赞: 1 · 转发: 0 · 引用: 0 · 回复: 1 · 收藏: 1 · 曝光: 80
+- **GitHub 使用量**：[google/skills](https://github.com/google/skills) · ⭐ 24,518 · Forks: 2,038
+- **来源**:
+  - https://x.com/aladagberk/status/2122038441512751328
+  - https://x.com/maxirodr_/status/2122324854770634870
+  - 链接: https://github.com/KKKKhazix/agent-autoloop · https://github.com/backnotprop/plannotator · https://github.com/google/skills · https://github.com/govijr/terminal-mac · https://github.com/open-mercato/cezar · https://github.com/runpod/runpod-plugins-official
+- 首次 / 最近出现: 2026-11-06T09:33:38Z / 2026-11-16T13:44:10Z (UTC)
 
 ## 3. Runpod skills + MCP
 

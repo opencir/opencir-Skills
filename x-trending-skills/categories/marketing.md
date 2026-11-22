@@ -2,7 +2,7 @@
 
 # Marketing & growth
 
-Category rank: **#8** · Heat: **110.74** · Snapshot: 2026-11-21
+Category rank: **#8** · Heat: **109.89** · Snapshot: 2026-11-22
 
 [← Back to overview](../README.md)
 
@@ -10,9 +10,9 @@ Category rank: **#8** · Heat: **110.74** · Snapshot: 2026-11-21
 
 - **Purpose**: CRO, copywriting, SEO, analytics and growth skills for agents.
 - **Description**: Marketing skills for Claude Code and AI agents.
-- **Heat**: 101.58 (#9 overall)
-- **X references**: 19 mention posts · X posts in 7 days: — · Likes: 204 · Reposts: 45 · quotes: 1 · replies: 38 · bookmarks: 222 · Impressions: 10,848
-- **GitHub usage**: [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · ⭐ 61,721 · Forks: 9,001
+- **Heat**: 100.73 (#9 overall)
+- **X references**: 17 mention posts · X posts in 7 days: — · Likes: 204 · Reposts: 45 · quotes: 1 · replies: 37 · bookmarks: 222 · Impressions: 10,818
+- **GitHub usage**: [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · ⭐ 62,063 · Forks: 9,061
 - **Source**:
   - https://x.com/feednote_X/status/2122999131140747543
   - https://x.com/juampitech/status/2124229097110798608
@@ -21,7 +21,7 @@ Category rank: **#8** · Heat: **110.74** · Snapshot: 2026-11-21
   - https://x.com/salbareesh/status/2123466864705818949
   - https://x.com/VaibhavSisinty/status/2122366654319632891
   - https://x.com/YouhaiX86370/status/2124185381163917452
-  - https://x.com/faraujoj/status/2122097994451595498
+  - https://x.com/0xmehedi_dev/status/2122391794269004119
   - Links: https://github.com/aaron-he-zhu/aaron-marketing-skills · https://github.com/boringmarketer/boring-marketing-skills · https://github.com/coreyhaines31/marketingskills · https://github.com/twentyhq/twenty
 - First / last seen: 2026-11-10T22:00:00Z / 2026-11-21T19:50:57Z (UTC)
 
@@ -29,7 +29,7 @@ Category rank: **#8** · Heat: **110.74** · Snapshot: 2026-11-21
 
 - **Purpose**: Checks a YouTube video before upload: hook score, title vs thumbnail, retention-related checks.
 - **Description**: 12 Claude skills plus 9 small Python tools; MIT, no API key.
-- **Heat**: 9.16 (#32 overall)
+- **Heat**: 9.16 (#33 overall)
 - **X references**: 1 mention posts · X posts in 7 days: — · Likes: 0 · Reposts: 0 · quotes: 0 · replies: 0 · bookmarks: 0 · Impressions: 4
 - **GitHub usage**: [utillayer/youtube-agent-skill](https://github.com/utillayer/youtube-agent-skill) · ⭐ 15 · Forks: 2
 - **Source**:

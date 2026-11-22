@@ -2,7 +2,7 @@
 
 # Aprendizaje y conocimiento convertido en skills
 
-Puesto de la categoría: **#9** · Popularidad: **103.55** · Instantánea: 2026-11-21
+Puesto de la categoría: **#9** · Popularidad: **103.56** · Instantánea: 2026-11-22
 
 [← Volver al resumen](../../README.es.md)
 
@@ -10,9 +10,9 @@ Puesto de la categoría: **#9** · Popularidad: **103.55** · Instantánea: 2026
 
 - **Uso**: Convierte el PDF de un libro técnico en una skill de Claude Code que carga un capítulo cada vez.
 - **Descripción**: Convierte cualquier libro técnico en PDF en una skill de Claude Code lista para estudiar, consultar y usar.
-- **Popularidad**: 55.17 (#21 general)
+- **Popularidad**: 55.18 (#21 general)
 - **Referencias en X**: 5 posts que la mencionan · posts en X en 7 días: — · Me gusta: 4 · Reposts: 0 · citas: 1 · respuestas: 6 · guardados: 1 · Impresiones: 350
-- **Uso en GitHub**: [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) · ⭐ 38,575 · Forks: 4,108
+- **Uso en GitHub**: [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) · ⭐ 38,757 · Forks: 4,130
 - **Fuente**:
   - https://x.com/0xpipimd/status/2123034739091329530
   - https://x.com/0xKillCoin/status/2122820828828209653
@@ -25,7 +25,7 @@ Puesto de la categoría: **#9** · Popularidad: **103.55** · Instantánea: 2026
 
 - **Uso**: Convierte a Claude, ChatGPT o cualquier agente de programación en un tutor socrático estricto que se niega a dar la respuesta.
 - **Descripción**: Primera skill para agentes publicada en código abierto por Jane Street (según posts en X); el enlace al repositorio no aparece en los posts muestreados.
-- **Popularidad**: 35.90 (#24 general)
+- **Popularidad**: 35.90 (#25 general)
 - **Referencias en X**: 4 posts que la mencionan · posts en X en 7 días: — · Me gusta: 4 · Reposts: 0 · citas: 0 · respuestas: 3 · guardados: 2 · Impresiones: 121
 - **Uso en GitHub**: — (ningún repositorio enlazado en los posts)
 - **Fuente**:
@@ -40,7 +40,7 @@ Puesto de la categoría: **#9** · Popularidad: **103.55** · Instantánea: 2026
 
 - **Uso**: Convierte vídeos tutoriales de YouTube o locales en skills: extrae comandos y parámetros con marcas de tiempo y los verifica en un entorno aislado.
 - **Descripción**: Analiza la narración y la pantalla; después, un agente independiente verifica los pasos.
-- **Popularidad**: 12.48 (#31 general)
+- **Popularidad**: 12.48 (#32 general)
 - **Referencias en X**: 1 posts que la mencionan · posts en X en 7 días: — · Me gusta: 0 · Reposts: 0 · citas: 0 · respuestas: 1 · guardados: 0 · Impresiones: 0
 - **Uso en GitHub**: — (ningún repositorio enlazado en los posts)
 - **Fuente**:

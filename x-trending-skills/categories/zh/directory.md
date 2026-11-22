@@ -2,7 +2,7 @@
 
 # 技能合集/目录/管理器
 
-分类排名: **#4** · 热度: **191.72** · 快照日期: 2026-11-21
+分类排名: **#4** · 热度: **191.16** · 快照日期: 2026-11-22
 
 [← 返回总览](../../README.zh.md)
 
@@ -10,28 +10,28 @@
 
 - **用途**：跨智能体技能安装器：npx skills add owner/repo 一键装到 Claude Code、Codex、Cursor 等。
 - **描述**：开放的智能体技能工具（npx skills）及 skills.sh 目录。
-- **热度**：137.47 (#1 总榜)
-- **X 引用**：192 条提及帖子 · X 7 天总帖数: 941 · 点赞: 1,395 · 转发: 82 · 引用: 18 · 回复: 183 · 收藏: 1,694 · 曝光: 75,943
+- **热度**：136.90 (#1 总榜)
+- **X 引用**：192 条提及帖子 · X 7 天总帖数: 994 · 点赞: 1,337 · 转发: 79 · 引用: 17 · 回复: 169 · 收藏: 1,580 · 曝光: 72,918
 - **GitHub 使用量**：[vercel-labs/skills](https://github.com/vercel-labs/skills) · ⭐ 39,511 · Forks: 3,477
 - **来源**:
   - https://x.com/xikhar/status/2123941283320479918
   - https://x.com/ctatedev/status/2122816672625275030
-  - https://x.com/awe0_io/status/2121924977276699099
-  - https://x.com/Voxyz_ai/status/2122072146411438294
+  - https://x.com/ChantoziQ/status/2124513984984555683
   - https://x.com/karthikponna19/status/2123401545547190619
-  - https://x.com/Lonerwb/status/2122019106291396821
   - https://x.com/exploraX_/status/2123133227107844435
+  - https://x.com/bkdgiffug/status/2124293029779439970
   - https://x.com/Zipopics/status/2124147037805723970
-  - 链接: https://aidesignworkflows.com · https://aidesignworkflows.com/ · https://cashbridge.space/ · https://clerk.com/docs/guides/ai/skills · https://docs.miget.com · https://docs.miget.com/
-- 首次 / 最近出现: 2026-11-06T08:54:48Z / 2026-11-21T22:16:10Z (UTC)
+  - https://x.com/vista8/status/2122756978216976509
+  - 链接: https://cashbridge.space/ · https://clerk.com/docs/guides/ai/skills · https://example.com/ · https://github.com/AIScientists-Dev/academic-humanizer · https://github.com/Ajax-1/claude-leak-check · https://github.com/AnIT012/nihongo?v3
+- 首次 / 最近出现: 2026-11-06T08:54:48Z / 2026-11-22T20:50:40Z (UTC)
 
 ## 2. awesome-claude-skills (ComposioHQ)
 
 - **用途**：精选 Claude Skills、资源与工具清单。
 - **描述**：精选 Claude 技能清单（1000+ 条）。
-- **热度**：54.25 (#22 总榜)
+- **热度**：54.26 (#22 总榜)
 - **X 引用**：6 条提及帖子 · X 7 天总帖数: — · 点赞: 2 · 转发: 0 · 引用: 0 · 回复: 7 · 收藏: 1 · 曝光: 485
-- **GitHub 使用量**：[ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) · ⭐ 79,951 · Forks: 9,798
+- **GitHub 使用量**：[ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) · ⭐ 80,074 · Forks: 9,822
 - **来源**:
   - https://x.com/aitrendings/status/2122691939568910413
   - https://x.com/xqliu/status/2122976353070784766

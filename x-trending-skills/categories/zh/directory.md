@@ -2,7 +2,7 @@
 
 # 技能合集/目录/管理器
 
-分类排名: **#4** · 热度: **191.16** · 快照日期: 2026-11-22
+分类排名: **#4** · 热度: **190.31** · 快照日期: 2026-11-23
 
 [← 返回总览](../../README.zh.md)
 
@@ -10,8 +10,8 @@
 
 - **用途**：跨智能体技能安装器：npx skills add owner/repo 一键装到 Claude Code、Codex、Cursor 等。
 - **描述**：开放的智能体技能工具（npx skills）及 skills.sh 目录。
-- **热度**：136.90 (#1 总榜)
-- **X 引用**：192 条提及帖子 · X 7 天总帖数: 994 · 点赞: 1,337 · 转发: 79 · 引用: 17 · 回复: 169 · 收藏: 1,580 · 曝光: 72,918
+- **热度**：136.05 (#1 总榜)
+- **X 引用**：174 条提及帖子 · X 7 天总帖数: 1,032 · 点赞: 1,327 · 转发: 77 · 引用: 16 · 回复: 164 · 收藏: 1,581 · 曝光: 72,058
 - **GitHub 使用量**：[vercel-labs/skills](https://github.com/vercel-labs/skills) · ⭐ 39,511 · Forks: 3,477
 - **来源**:
   - https://x.com/xikhar/status/2123941283320479918
@@ -23,7 +23,7 @@
   - https://x.com/Zipopics/status/2124147037805723970
   - https://x.com/vista8/status/2122756978216976509
   - 链接: https://cashbridge.space/ · https://clerk.com/docs/guides/ai/skills · https://example.com/ · https://github.com/AIScientists-Dev/academic-humanizer · https://github.com/Ajax-1/claude-leak-check · https://github.com/AnIT012/nihongo?v3
-- 首次 / 最近出现: 2026-11-06T08:54:48Z / 2026-11-22T20:50:40Z (UTC)
+- 首次 / 最近出现: 2026-11-06T08:54:48Z / 2026-11-23T22:09:59Z (UTC)
 
 ## 2. awesome-claude-skills (ComposioHQ)
 

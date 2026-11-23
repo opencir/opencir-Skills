@@ -2,7 +2,7 @@
 
 # Skill collections, directories & managers
 
-Category rank: **#4** · Heat: **191.16** · Snapshot: 2026-11-22
+Category rank: **#4** · Heat: **190.31** · Snapshot: 2026-11-23
 
 [← Back to overview](../README.md)
 
@@ -10,8 +10,8 @@ Category rank: **#4** · Heat: **191.16** · Snapshot: 2026-11-22
 
 - **Purpose**: Cross-agent installer: npx skills add owner/repo installs a skill into Claude Code, Codex, Cursor, etc.
 - **Description**: The open agent skills tool (npx skills) with the skills.sh directory.
-- **Heat**: 136.90 (#1 overall)
-- **X references**: 192 mention posts · X posts in 7 days: 994 · Likes: 1,337 · Reposts: 79 · quotes: 17 · replies: 169 · bookmarks: 1,580 · Impressions: 72,918
+- **Heat**: 136.05 (#1 overall)
+- **X references**: 174 mention posts · X posts in 7 days: 1,032 · Likes: 1,327 · Reposts: 77 · quotes: 16 · replies: 164 · bookmarks: 1,581 · Impressions: 72,058
 - **GitHub usage**: [vercel-labs/skills](https://github.com/vercel-labs/skills) · ⭐ 39,511 · Forks: 3,477
 - **Source**:
   - https://x.com/xikhar/status/2123941283320479918
@@ -23,7 +23,7 @@ Category rank: **#4** · Heat: **191.16** · Snapshot: 2026-11-22
   - https://x.com/Zipopics/status/2124147037805723970
   - https://x.com/vista8/status/2122756978216976509
   - Links: https://cashbridge.space/ · https://clerk.com/docs/guides/ai/skills · https://example.com/ · https://github.com/AIScientists-Dev/academic-humanizer · https://github.com/Ajax-1/claude-leak-check · https://github.com/AnIT012/nihongo?v3
-- First / last seen: 2026-11-06T08:54:48Z / 2026-11-22T20:50:40Z (UTC)
+- First / last seen: 2026-11-06T08:54:48Z / 2026-11-23T22:09:59Z (UTC)
 
 ## 2. awesome-claude-skills (ComposioHQ)
 

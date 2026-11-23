@@ -2,7 +2,7 @@
 
 # Learning & knowledge-to-skill
 
-Category rank: **#9** · Heat: **103.56** · Snapshot: 2026-11-22
+Category rank: **#9** · Heat: **101.78** · Snapshot: 2026-11-23
 
 [← Back to overview](../README.md)
 
@@ -25,22 +25,21 @@ Category rank: **#9** · Heat: **103.56** · Snapshot: 2026-11-22
 
 - **Purpose**: Turns Claude/ChatGPT/any coding agent into a strict Socratic teacher that refuses to give the answer.
 - **Description**: Jane Street's first open-sourced agent skill (reported on X); repo link not captured in sampled posts.
-- **Heat**: 35.90 (#25 overall)
-- **X references**: 4 mention posts · X posts in 7 days: — · Likes: 4 · Reposts: 0 · quotes: 0 · replies: 3 · bookmarks: 2 · Impressions: 121
+- **Heat**: 34.12 (#24 overall)
+- **X references**: 3 mention posts · X posts in 7 days: — · Likes: 4 · Reposts: 0 · quotes: 0 · replies: 3 · bookmarks: 2 · Impressions: 118
 - **GitHub usage**: — (no repository linked in posts)
 - **Source**:
   - https://x.com/diebbCN/status/2123344930965701045
-  - https://x.com/AIDailyGems/status/2122344963765658003
-  - https://x.com/AIDailyGems/status/2122345163339227251
   - https://x.com/GatiFlowAPI/status/2123831488433066211
+  - https://x.com/tau_home/status/2125001658082181206
   - Links: https://github.com/janestreet/agent_skills
-- First / last seen: 2026-11-09T17:04:57Z / 2026-11-20T17:31:00Z (UTC)
+- First / last seen: 2026-11-09T17:04:57Z / 2026-11-23T23:00:50Z (UTC)
 
 ## 3. video-to-skill
 
 - **Purpose**: Converts YouTube/local tutorial videos into skills, extracting commands and parameters with timestamps and verifying in a sandbox.
 - **Description**: Watches narration and screen, then an independent agent verifies the steps.
-- **Heat**: 12.48 (#32 overall)
+- **Heat**: 12.48 (#30 overall)
 - **X references**: 1 mention posts · X posts in 7 days: — · Likes: 0 · Reposts: 0 · quotes: 0 · replies: 1 · bookmarks: 0 · Impressions: 0
 - **GitHub usage**: — (no repository linked in posts)
 - **Source**:

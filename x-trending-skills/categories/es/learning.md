@@ -2,7 +2,7 @@
 
 # Aprendizaje y conocimiento convertido en skills
 
-Puesto de la categoría: **#9** · Popularidad: **103.56** · Instantánea: 2026-11-22
+Puesto de la categoría: **#9** · Popularidad: **101.78** · Instantánea: 2026-11-23
 
 [← Volver al resumen](../../README.es.md)
 
@@ -25,22 +25,21 @@ Puesto de la categoría: **#9** · Popularidad: **103.56** · Instantánea: 2026
 
 - **Uso**: Convierte a Claude, ChatGPT o cualquier agente de programación en un tutor socrático estricto que se niega a dar la respuesta.
 - **Descripción**: Primera skill para agentes publicada en código abierto por Jane Street (según posts en X); el enlace al repositorio no aparece en los posts muestreados.
-- **Popularidad**: 35.90 (#25 general)
-- **Referencias en X**: 4 posts que la mencionan · posts en X en 7 días: — · Me gusta: 4 · Reposts: 0 · citas: 0 · respuestas: 3 · guardados: 2 · Impresiones: 121
+- **Popularidad**: 34.12 (#24 general)
+- **Referencias en X**: 3 posts que la mencionan · posts en X en 7 días: — · Me gusta: 4 · Reposts: 0 · citas: 0 · respuestas: 3 · guardados: 2 · Impresiones: 118
 - **Uso en GitHub**: — (ningún repositorio enlazado en los posts)
 - **Fuente**:
   - https://x.com/diebbCN/status/2123344930965701045
-  - https://x.com/AIDailyGems/status/2122344963765658003
-  - https://x.com/AIDailyGems/status/2122345163339227251
   - https://x.com/GatiFlowAPI/status/2123831488433066211
+  - https://x.com/tau_home/status/2125001658082181206
   - Enlaces: https://github.com/janestreet/agent_skills
-- Primera / última aparición: 2026-11-09T17:04:57Z / 2026-11-20T17:31:00Z (UTC)
+- Primera / última aparición: 2026-11-09T17:04:57Z / 2026-11-23T23:00:50Z (UTC)
 
 ## 3. video-to-skill
 
 - **Uso**: Convierte vídeos tutoriales de YouTube o locales en skills: extrae comandos y parámetros con marcas de tiempo y los verifica en un entorno aislado.
 - **Descripción**: Analiza la narración y la pantalla; después, un agente independiente verifica los pasos.
-- **Popularidad**: 12.48 (#32 general)
+- **Popularidad**: 12.48 (#30 general)
 - **Referencias en X**: 1 posts que la mencionan · posts en X en 7 días: — · Me gusta: 0 · Reposts: 0 · citas: 0 · respuestas: 1 · guardados: 0 · Impresiones: 0
 - **Uso en GitHub**: — (ningún repositorio enlazado en los posts)
 - **Fuente**:

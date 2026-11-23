@@ -2,7 +2,7 @@
 
 # Collections, annuaires et gestionnaires de skills
 
-Rang de la catégorie: **#4** · Popularité: **191.16** · Instantané: 2026-11-22
+Rang de la catégorie: **#4** · Popularité: **190.31** · Instantané: 2026-11-23
 
 [← Retour à la vue d'ensemble](../../README.fr.md)
 
@@ -10,8 +10,8 @@ Rang de la catégorie: **#4** · Popularité: **191.16** · Instantané: 2026-11
 
 - **Usage**: Installateur multi-agents : npx skills add owner/repo installe un skill dans Claude Code, Codex, Cursor, etc.
 - **Description**: L'outil ouvert de skills pour agents (npx skills), avec l'annuaire skills.sh.
-- **Popularité**: 136.90 (#1 général)
-- **Références X**: 192 posts mentionnant · posts X sur 7 jours: 994 · J'aime: 1,337 · Reposts: 79 · citations: 17 · réponses: 169 · signets: 1,580 · Impressions: 72,918
+- **Popularité**: 136.05 (#1 général)
+- **Références X**: 174 posts mentionnant · posts X sur 7 jours: 1,032 · J'aime: 1,327 · Reposts: 77 · citations: 16 · réponses: 164 · signets: 1,581 · Impressions: 72,058
 - **Usage GitHub**: [vercel-labs/skills](https://github.com/vercel-labs/skills) · ⭐ 39,511 · Forks: 3,477
 - **Source**:
   - https://x.com/xikhar/status/2123941283320479918
@@ -23,7 +23,7 @@ Rang de la catégorie: **#4** · Popularité: **191.16** · Instantané: 2026-11
   - https://x.com/Zipopics/status/2124147037805723970
   - https://x.com/vista8/status/2122756978216976509
   - Liens: https://cashbridge.space/ · https://clerk.com/docs/guides/ai/skills · https://example.com/ · https://github.com/AIScientists-Dev/academic-humanizer · https://github.com/Ajax-1/claude-leak-check · https://github.com/AnIT012/nihongo?v3
-- Première / dernière apparition: 2026-11-06T08:54:48Z / 2026-11-22T20:50:40Z (UTC)
+- Première / dernière apparition: 2026-11-06T08:54:48Z / 2026-11-23T22:09:59Z (UTC)
 
 ## 2. awesome-claude-skills (ComposioHQ)
 

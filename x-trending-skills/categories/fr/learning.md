@@ -2,7 +2,7 @@
 
 # Apprentissage et transformation de savoirs en skills
 
-Rang de la catégorie: **#9** · Popularité: **103.56** · Instantané: 2026-11-22
+Rang de la catégorie: **#9** · Popularité: **101.78** · Instantané: 2026-11-23
 
 [← Retour à la vue d'ensemble](../../README.fr.md)
 
@@ -25,22 +25,21 @@ Rang de la catégorie: **#9** · Popularité: **103.56** · Instantané: 2026-11
 
 - **Usage**: Transforme Claude, ChatGPT ou n'importe quel agent de code en professeur socratique exigeant qui refuse de donner la réponse.
 - **Description**: Premier skill pour agents publié en open source par Jane Street (selon des posts sur X) ; le lien du dépôt n'apparaît pas dans les posts échantillonnés.
-- **Popularité**: 35.90 (#25 général)
-- **Références X**: 4 posts mentionnant · posts X sur 7 jours: — · J'aime: 4 · Reposts: 0 · citations: 0 · réponses: 3 · signets: 2 · Impressions: 121
+- **Popularité**: 34.12 (#24 général)
+- **Références X**: 3 posts mentionnant · posts X sur 7 jours: — · J'aime: 4 · Reposts: 0 · citations: 0 · réponses: 3 · signets: 2 · Impressions: 118
 - **Usage GitHub**: — (aucun dépôt cité dans les posts)
 - **Source**:
   - https://x.com/diebbCN/status/2123344930965701045
-  - https://x.com/AIDailyGems/status/2122344963765658003
-  - https://x.com/AIDailyGems/status/2122345163339227251
   - https://x.com/GatiFlowAPI/status/2123831488433066211
+  - https://x.com/tau_home/status/2125001658082181206
   - Liens: https://github.com/janestreet/agent_skills
-- Première / dernière apparition: 2026-11-09T17:04:57Z / 2026-11-20T17:31:00Z (UTC)
+- Première / dernière apparition: 2026-11-09T17:04:57Z / 2026-11-23T23:00:50Z (UTC)
 
 ## 3. video-to-skill
 
 - **Usage**: Convertit des vidéos tutoriels YouTube ou locales en skills : extrait commandes et paramètres avec horodatage, puis vérifie le tout dans un bac à sable.
 - **Description**: Analyse la narration et l'écran, puis un agent indépendant vérifie les étapes.
-- **Popularité**: 12.48 (#32 général)
+- **Popularité**: 12.48 (#30 général)
 - **Références X**: 1 posts mentionnant · posts X sur 7 jours: — · J'aime: 0 · Reposts: 0 · citations: 0 · réponses: 1 · signets: 0 · Impressions: 0
 - **Usage GitHub**: — (aucun dépôt cité dans les posts)
 - **Source**:

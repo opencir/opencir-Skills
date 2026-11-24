@@ -2,7 +2,7 @@
 
 # Marketing et croissance
 
-Rang de la catégorie: **#8** · Popularité: **107.79** · Instantané: 2026-11-23
+Rang de la catégorie: **#7** · Popularité: **106.54** · Instantané: 2026-11-24
 
 [← Retour à la vue d'ensemble](../../README.fr.md)
 
@@ -10,8 +10,8 @@ Rang de la catégorie: **#8** · Popularité: **107.79** · Instantané: 2026-11
 
 - **Usage**: Skills d'optimisation de conversion (CRO), de rédaction, de SEO, d'analytics et de growth pour les agents.
 - **Description**: Skills marketing pour Claude Code et les agents IA.
-- **Popularité**: 98.63 (#8 général)
-- **Références X**: 13 posts mentionnant · posts X sur 7 jours: — · J'aime: 203 · Reposts: 45 · citations: 1 · réponses: 35 · signets: 220 · Impressions: 10,153
+- **Popularité**: 97.38 (#8 général)
+- **Références X**: 11 posts mentionnant · posts X sur 7 jours: — · J'aime: 203 · Reposts: 45 · citations: 1 · réponses: 34 · signets: 220 · Impressions: 10,134
 - **Usage GitHub**: [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · ⭐ 62,063 · Forks: 9,061
 - **Source**:
   - https://x.com/feednote_X/status/2122999131140747543
@@ -20,16 +20,16 @@ Rang de la catégorie: **#8** · Popularité: **107.79** · Instantané: 2026-11
   - https://x.com/coreyhainesco/status/2124193395799388245
   - https://x.com/salbareesh/status/2123466864705818949
   - https://x.com/YouhaiX86370/status/2124185381163917452
-  - https://x.com/faraujoj/status/2122822854286664057
-  - https://x.com/aragjha23/status/2122842458992042271
-  - Liens: https://github.com/aaron-he-zhu/aaron-marketing-skills · https://github.com/boringmarketer/boring-marketing-skills · https://github.com/coreyhaines31/marketingskills · https://github.com/twentyhq/twenty
+  - https://x.com/Godgun522/status/2122996912567501058
+  - https://x.com/plattypuus/status/2123365922584900031
+  - Liens: https://github.com/boringmarketer/boring-marketing-skills · https://github.com/coreyhaines31/marketingskills · https://github.com/twentyhq/twenty
 - Première / dernière apparition: 2026-11-10T22:00:00Z / 2026-11-21T19:50:57Z (UTC)
 
 ## 2. youtube-agent-skill (utillayer)
 
 - **Usage**: Vérifie une vidéo YouTube avant publication : score d'accroche, cohérence titre/miniature, contrôles liés à la rétention.
 - **Description**: 12 skills Claude et 9 petits outils Python ; licence MIT, sans clé d'API.
-- **Popularité**: 9.16 (#31 général)
+- **Popularité**: 9.16 (#30 général)
 - **Références X**: 1 posts mentionnant · posts X sur 7 jours: — · J'aime: 0 · Reposts: 0 · citations: 0 · réponses: 0 · signets: 0 · Impressions: 4
 - **Usage GitHub**: [utillayer/youtube-agent-skill](https://github.com/utillayer/youtube-agent-skill) · ⭐ 15 · Forks: 2
 - **Source**:

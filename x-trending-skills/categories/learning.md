@@ -2,7 +2,7 @@
 
 # Learning & knowledge-to-skill
 
-Category rank: **#9** · Heat: **101.78** · Snapshot: 2026-11-23
+Category rank: **#8** · Heat: **87.55** · Snapshot: 2026-11-24
 
 [← Back to overview](../README.md)
 
@@ -10,13 +10,11 @@ Category rank: **#9** · Heat: **101.78** · Snapshot: 2026-11-23
 
 - **Purpose**: Turns a technical book PDF into a Claude Code skill that loads one chapter at a time.
 - **Description**: Turn any technical book PDF into a Claude Code skill ready to study, reference and use.
-- **Heat**: 55.18 (#21 overall)
-- **X references**: 5 mention posts · X posts in 7 days: — · Likes: 4 · Reposts: 0 · quotes: 1 · replies: 6 · bookmarks: 1 · Impressions: 350
+- **Heat**: 40.95 (#23 overall)
+- **X references**: 3 mention posts · X posts in 7 days: — · Likes: 2 · Reposts: 0 · quotes: 0 · replies: 1 · bookmarks: 1 · Impressions: 95
 - **GitHub usage**: [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) · ⭐ 38,757 · Forks: 4,130
 - **Source**:
   - https://x.com/0xpipimd/status/2123034739091329530
-  - https://x.com/0xKillCoin/status/2122820828828209653
-  - https://x.com/dizha88/status/2122935163260654017
   - https://x.com/Tyr_Nippon/status/2123187928226836545
   - https://x.com/ItsNexoras/status/2123190938365489254
 - First / last seen: 2026-11-08T12:00:05Z / 2026-11-18T23:05:41Z (UTC)
@@ -25,7 +23,7 @@ Category rank: **#9** · Heat: **101.78** · Snapshot: 2026-11-23
 
 - **Purpose**: Turns Claude/ChatGPT/any coding agent into a strict Socratic teacher that refuses to give the answer.
 - **Description**: Jane Street's first open-sourced agent skill (reported on X); repo link not captured in sampled posts.
-- **Heat**: 34.12 (#24 overall)
+- **Heat**: 34.12 (#25 overall)
 - **X references**: 3 mention posts · X posts in 7 days: — · Likes: 4 · Reposts: 0 · quotes: 0 · replies: 3 · bookmarks: 2 · Impressions: 118
 - **GitHub usage**: — (no repository linked in posts)
 - **Source**:
@@ -39,7 +37,7 @@ Category rank: **#9** · Heat: **101.78** · Snapshot: 2026-11-23
 
 - **Purpose**: Converts YouTube/local tutorial videos into skills, extracting commands and parameters with timestamps and verifying in a sandbox.
 - **Description**: Watches narration and screen, then an independent agent verifies the steps.
-- **Heat**: 12.48 (#30 overall)
+- **Heat**: 12.48 (#29 overall)
 - **X references**: 1 mention posts · X posts in 7 days: — · Likes: 0 · Reposts: 0 · quotes: 0 · replies: 1 · bookmarks: 0 · Impressions: 0
 - **GitHub usage**: — (no repository linked in posts)
 - **Source**:

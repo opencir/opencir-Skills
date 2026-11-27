@@ -2,44 +2,17 @@
 
 # Apprentissage et transformation de savoirs en skills
 
-Rang de la catégorie: **#8** · Popularité: **87.55** · Instantané: 2026-11-24
+Rang de la catégorie: **#10** · Popularité: **5.55** · Instantané: 2026-11-27
 
 [← Retour à la vue d'ensemble](../../README.fr.md)
 
-## 1. book-to-skill (virgiliojr94)
-
-- **Usage**: Transforme le PDF d'un livre technique en skill Claude Code qui charge un chapitre à la fois.
-- **Description**: Transformez n'importe quel livre technique en PDF en skill Claude Code, prêt à étudier, consulter et utiliser.
-- **Popularité**: 40.95 (#23 général)
-- **Références X**: 3 posts mentionnant · posts X sur 7 jours: — · J'aime: 2 · Reposts: 0 · citations: 0 · réponses: 1 · signets: 1 · Impressions: 95
-- **Usage GitHub**: [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) · ⭐ 38,757 · Forks: 4,130
-- **Source**:
-  - https://x.com/0xpipimd/status/2123034739091329530
-  - https://x.com/Tyr_Nippon/status/2123187928226836545
-  - https://x.com/ItsNexoras/status/2123190938365489254
-- Première / dernière apparition: 2026-11-08T12:00:05Z / 2026-11-18T23:05:41Z (UTC)
-
-## 2. Jane Street Socratic tutor skill
+## 1. Jane Street Socratic tutor skill
 
 - **Usage**: Transforme Claude, ChatGPT ou n'importe quel agent de code en professeur socratique exigeant qui refuse de donner la réponse.
 - **Description**: Premier skill pour agents publié en open source par Jane Street (selon des posts sur X) ; le lien du dépôt n'apparaît pas dans les posts échantillonnés.
-- **Popularité**: 34.12 (#25 général)
-- **Références X**: 3 posts mentionnant · posts X sur 7 jours: — · J'aime: 4 · Reposts: 0 · citations: 0 · réponses: 3 · signets: 2 · Impressions: 118
+- **Popularité**: 5.55 (#30 général)
+- **Références X**: 1 posts mentionnant · posts X sur 7 jours: — · J'aime: 0 · Reposts: 0 · citations: 0 · réponses: 0 · signets: 0 · Impressions: 7
 - **Usage GitHub**: — (aucun dépôt cité dans les posts)
 - **Source**:
-  - https://x.com/diebbCN/status/2123344930965701045
-  - https://x.com/GatiFlowAPI/status/2123831488433066211
   - https://x.com/tau_home/status/2125001658082181206
-  - Liens: https://github.com/janestreet/agent_skills
 - Première / dernière apparition: 2026-11-09T17:04:57Z / 2026-11-23T23:00:50Z (UTC)
-
-## 3. video-to-skill
-
-- **Usage**: Convertit des vidéos tutoriels YouTube ou locales en skills : extrait commandes et paramètres avec horodatage, puis vérifie le tout dans un bac à sable.
-- **Description**: Analyse la narration et l'écran, puis un agent indépendant vérifie les étapes.
-- **Popularité**: 12.48 (#29 général)
-- **Références X**: 1 posts mentionnant · posts X sur 7 jours: — · J'aime: 0 · Reposts: 0 · citations: 0 · réponses: 1 · signets: 0 · Impressions: 0
-- **Usage GitHub**: — (aucun dépôt cité dans les posts)
-- **Source**:
-  - https://x.com/kdramnath_/status/2123687638016078076
-- Première / dernière apparition: 2026-11-14T18:16:05Z / 2026-11-20T07:59:23Z (UTC)

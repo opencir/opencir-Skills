@@ -2,7 +2,7 @@
 
 # 技能合集/目录/管理器
 
-分类排名: **#4** · 热度: **185.93** · 快照日期: 2026-11-24
+分类排名: **#6** · 热度: **132.96** · 快照日期: 2026-11-27
 
 [← 返回总览](../../README.zh.md)
 
@@ -10,33 +10,28 @@
 
 - **用途**：跨智能体技能安装器：npx skills add owner/repo 一键装到 Claude Code、Codex、Cursor 等。
 - **描述**：开放的智能体技能工具（npx skills）及 skills.sh 目录。
-- **热度**：133.86 (#1 总榜)
-- **X 引用**：163 条提及帖子 · X 7 天总帖数: 1,103 · 点赞: 1,106 · 转发: 71 · 引用: 12 · 回复: 151 · 收藏: 1,335 · 曝光: 63,920
+- **热度**：112.70 (#6 总榜)
+- **X 引用**：119 条提及帖子 · X 7 天总帖数: 1,228 · 点赞: 169 · 转发: 8 · 引用: 1 · 回复: 105 · 收藏: 135 · 曝光: 15,369
 - **GitHub 使用量**：[vercel-labs/skills](https://github.com/vercel-labs/skills) · ⭐ 39,511 · Forks: 3,477
 - **来源**:
-  - https://x.com/xikhar/status/2123941283320479918
   - https://x.com/ChantoziQ/status/2124513984984555683
-  - https://x.com/karthikponna19/status/2123401545547190619
-  - https://x.com/exploraX_/status/2123133227107844435
   - https://x.com/bkdgiffug/status/2124293029779439970
   - https://x.com/Zipopics/status/2124147037805723970
+  - https://x.com/lbang_2580/status/2125907920672215442
   - https://x.com/b1rkh0ff/status/2124178732617551936
-  - https://x.com/alaymanguy/status/2123157885584904412
-  - 链接: https://cashbridge.space/ · https://claude.com/plugins/claude-code-setup · https://clerk.com/docs/guides/ai/skills · https://example.com/ · https://github.com/AIScientists-Dev/academic-humanizer · https://github.com/Ajax-1/claude-leak-check
-- 首次 / 最近出现: 2026-11-06T08:54:48Z / 2026-11-24T22:35:00Z (UTC)
+  - https://x.com/coreyhainesco/status/2124193395799388245
+  - https://x.com/xeveryframe/status/2125331734875021801
+  - https://x.com/octopusaia/status/2124502157311500414
+  - 链接: https://aistudio.google.com/docs/cli · https://beatra.ai/skills/voice-cloning-studio?utm_source=x&utm_medium=social&utm_campaign=20261125_x_voice_cloning_studio_w2 · https://beatra.ai/skills/voice-cloning-studio?utm_source=x&utm_medium=social&utm_campaign=20261126_x_voice_cloning_studio_w2 · https://claude.com/plugins/claude-code-setup · https://clerk.com/docs/guides/ai/skills · https://github.com/AIScientists-Dev/academic-humanizer
+- 首次 / 最近出现: 2026-11-06T08:54:48Z / 2026-11-27T17:36:18Z (UTC)
 
 ## 2. awesome-claude-skills (ComposioHQ)
 
 - **用途**：精选 Claude Skills、资源与工具清单。
 - **描述**：精选 Claude 技能清单（1000+ 条）。
-- **热度**：52.07 (#21 总榜)
-- **X 引用**：5 条提及帖子 · X 7 天总帖数: — · 点赞: 1 · 转发: 0 · 引用: 0 · 回复: 7 · 收藏: 1 · 曝光: 476
-- **GitHub 使用量**：[ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) · ⭐ 80,074 · Forks: 9,822
+- **热度**：20.26 (#27 总榜)
+- **X 引用**：1 条提及帖子 · X 7 天总帖数: — · 点赞: 0 · 转发: 0 · 引用: 0 · 回复: 0 · 收藏: 0 · 曝光: 95
+- **GitHub 使用量**：[ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) · ⭐ 80,453 · Forks: 9,925
 - **来源**:
-  - https://x.com/xqliu/status/2122976353070784766
-  - https://x.com/BestGithubRepos/status/2123121588761473091
-  - https://x.com/taketokennn/status/2123037050219938234
-  - https://x.com/githubaitrend/status/2123355546153828733
   - https://x.com/Marcelohol2k/status/2124168941438144603
-  - 链接: https://Claude.ai · https://bestgithubrepositories.com/ComposioHQ/awesome-claude-skills · https://claude.ai/ · https://github.com/ComposioHQ/awesome-claude-skills · https://github.com/composiohq/awesome-claude-skills
 - 首次 / 最近出现: 2026-11-07T18:44:20Z / 2026-11-21T15:51:55Z (UTC)

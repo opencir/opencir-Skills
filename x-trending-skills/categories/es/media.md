@@ -2,7 +2,7 @@
 
 # Creación de vídeo, imagen y medios
 
-Puesto de la categoría: **#3** · Popularidad: **216.18** · Instantánea: 2026-11-24
+Puesto de la categoría: **#3** · Popularidad: **281.60** · Instantánea: 2026-11-27
 
 [← Volver al resumen](../../README.es.md)
 
@@ -10,60 +10,63 @@ Puesto de la categoría: **#3** · Popularidad: **216.18** · Instantánea: 2026
 
 - **Uso**: Permite a los agentes crear vídeos mediante código con Remotion (vídeo con React).
 - **Descripción**: Agent Skills oficiales de Remotion, más skills de Remotion de la comunidad compartidas en X.
-- **Popularidad**: 83.79 (#12 general)
-- **Referencias en X**: 10 posts que la mencionan · posts en X en 7 días: — · Me gusta: 72 · Reposts: 12 · citas: 1 · respuestas: 4 · guardados: 95 · Impresiones: 2,992
+- **Popularidad**: 79.82 (#12 general)
+- **Referencias en X**: 6 posts que la mencionan · posts en X en 7 días: — · Me gusta: 71 · Reposts: 12 · citas: 1 · respuestas: 2 · guardados: 91 · Impresiones: 2,767
 - **Uso en GitHub**: [remotion-dev/skills](https://github.com/remotion-dev/skills) · ⭐ 7,805 · Forks: 864
 - **Fuente**:
   - https://x.com/renproton/status/2124961469716660664
   - https://x.com/renproton/status/2125337633593422101
-  - https://x.com/denytras/status/2123800622155907391
   - https://x.com/QNFT_girlfriend/status/2124078210870861893
-  - https://x.com/grok/status/2123047923856376093
-  - https://x.com/gamescrazy_jj/status/2123122086483042659
-  - https://x.com/cadralailtd/status/2123703837110223023
   - https://x.com/HokkabazGandalf/status/2124094155345584401
-  - Enlaces: https://github.com/LottieFiles/motion-design-skill · https://github.com/Nutlope/hallmark · https://github.com/pbakaus/impeccable · https://github.com/remotion-dev/remotion · https://github.com/remotion-dev/skills
+  - https://x.com/0xSynapz/status/2125294772059361691
+  - https://x.com/drops609/status/2125320760776339705
+  - Enlaces: https://github.com/LottieFiles/motion-design-skill · https://github.com/Nutlope/hallmark · https://github.com/pbakaus/impeccable · https://github.com/remotion-dev/skills
 - Primera / última aparición: 2026-11-11T12:09:52Z / 2026-11-24T21:15:53Z (UTC)
 
-## 2. ffmpeg-skill (kajisho5)
-
-- **Uso**: Edición de vídeo local para agentes de programación mediante 42 herramientas de FFmpeg.
-- **Descripción**: Editor de vídeo local para agentes de programación, con un contrato legible por máquina.
-- **Popularidad**: 74.32 (#14 general)
-- **Referencias en X**: 10 posts que la mencionan · posts en X en 7 días: — · Me gusta: 38 · Reposts: 2 · citas: 0 · respuestas: 9 · guardados: 23 · Impresiones: 2,651
-- **Uso en GitHub**: [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) · ⭐ 9,694 · Forks: 864
-- **Fuente**:
-  - https://x.com/doodi_dev/status/2123268780595806634
-  - https://x.com/Rakel076/status/2123401009355448577
-  - https://x.com/maxnetlove007/status/2123946657062822312
-  - https://x.com/kebura_P/status/2124974094416597407
-  - https://x.com/opensourcelab9/status/2125358803428487413
-  - https://x.com/mesa_monitoring/status/2123182154121363763
-  - https://x.com/zawe6hWtCAEkHHe/status/2123226438946132095
-  - https://x.com/ravichanrasheka/status/2124548465241772183
-  - Enlaces: https://github.com/kajisho5/ffmpeg-skill
-- Primera / última aparición: 2026-11-12T01:56:30Z / 2026-11-24T22:40:00Z (UTC)
-
-## 3. Higgsfield skills (higgsfield-ai/skills)
-
-- **Uso**: Añade generación de imágenes y vídeos (fotos de producto, kits de marca, vídeos) dentro de los agentes de programación.
-- **Descripción**: Skills de Higgsfield para Claude Code, Cursor y Codex.
-- **Popularidad**: 34.79 (#24 general)
-- **Referencias en X**: 2 posts que la mencionan · posts en X en 7 días: — · Me gusta: 3 · Reposts: 0 · citas: 0 · respuestas: 1 · guardados: 0 · Impresiones: 94
-- **Uso en GitHub**: [higgsfield-ai/skills](https://github.com/higgsfield-ai/skills) · ⭐ 2,000 · Forks: 360
-- **Fuente**:
-  - https://x.com/whatsjohn_/status/2125349119615176891
-  - https://x.com/matheustilli7/status/2124616619687121382
-- Primera / última aparición: 2026-11-06T07:49:05Z / 2026-11-24T22:01:31Z (UTC)
-
-## 4. Scenario skills (scenario-labs/skills)
+## 2. Scenario skills (scenario-labs/skills)
 
 - **Uso**: Imágenes, vídeo, audio y 3D listos para producción desde cualquier agente, con más de 750 modelos y presupuesto antes de gastar.
 - **Descripción**: 81 skills con licencia MIT que eligen el modelo adecuado y llaman al servidor MCP de Scenario.
-- **Popularidad**: 23.28 (#26 general)
-- **Referencias en X**: 1 posts que la mencionan · posts en X en 7 días: — · Me gusta: 1 · Reposts: 0 · citas: 0 · respuestas: 0 · guardados: 0 · Impresiones: 22
+- **Popularidad**: 77.79 (#13 general)
+- **Referencias en X**: 2 posts que la mencionan · posts en X en 7 días: — · Me gusta: 200 · Reposts: 11 · citas: 0 · respuestas: 10 · guardados: 104 · Impresiones: 2,905
 - **Uso en GitHub**: [scenario-labs/skills](https://github.com/scenario-labs/skills) · ⭐ 3,979 · Forks: 353
 - **Fuente**:
+  - https://x.com/nereasolenne/status/2126267288102011390
   - https://x.com/aiwaremax/status/2124423267582972004
   - Enlaces: https://github.com/scenario-labs/skills · https://mcp.scenario.com/mcp
-- Primera / última aparición: 2026-11-09T06:42:15Z / 2026-11-22T08:42:31Z (UTC)
+- Primera / última aparición: 2026-11-09T06:42:15Z / 2026-11-27T10:50:00Z (UTC)
+
+## 3. ffmpeg-skill (kajisho5)
+
+- **Uso**: Edición de vídeo local para agentes de programación mediante 42 herramientas de FFmpeg.
+- **Descripción**: Editor de vídeo local para agentes de programación, con un contrato legible por máquina.
+- **Popularidad**: 77.73 (#14 general)
+- **Referencias en X**: 9 posts que la mencionan · posts en X en 7 días: — · Me gusta: 56 · Reposts: 4 · citas: 0 · respuestas: 14 · guardados: 32 · Impresiones: 48,859
+- **Uso en GitHub**: [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) · ⭐ 11,820 · Forks: 979
+- **Fuente**:
+  - https://x.com/RoundtableSpace/status/2125790397137932624
+  - https://x.com/RichardJiang04/status/2125449281112785115
+  - https://x.com/kebura_P/status/2124974094416597407
+  - https://x.com/YilmazcimUyar/status/2125858991813341499
+  - https://x.com/opensourcelab9/status/2125358803428487413
+  - https://x.com/ravichanrasheka/status/2124548465241772183
+  - https://x.com/kelvin2070156/status/2125334918372704428
+  - https://x.com/zerohacks14/status/2125307551608971543
+  - Enlaces: https://github.com/kajisho5/ffmpeg-skill
+- Primera / última aparición: 2026-11-12T01:56:30Z / 2026-11-26T11:46:38Z (UTC)
+
+## 4. Higgsfield skills (higgsfield-ai/skills)
+
+- **Uso**: Añade generación de imágenes y vídeos (fotos de producto, kits de marca, vídeos) dentro de los agentes de programación.
+- **Descripción**: Skills de Higgsfield para Claude Code, Cursor y Codex.
+- **Popularidad**: 46.26 (#24 general)
+- **Referencias en X**: 5 posts que la mencionan · posts en X en 7 días: — · Me gusta: 4 · Reposts: 0 · citas: 0 · respuestas: 3 · guardados: 1 · Impresiones: 132
+- **Uso en GitHub**: [higgsfield-ai/skills](https://github.com/higgsfield-ai/skills) · ⭐ 2,083 · Forks: 372
+- **Fuente**:
+  - https://x.com/whatsjohn_/status/2125349119615176891
+  - https://x.com/ImSamHorton/status/2126360878266359910
+  - https://x.com/matheustilli7/status/2124616619687121382
+  - https://x.com/ImSamHorton/status/2126360936969859364
+  - https://x.com/higgsfield_ai/status/2126372641158357039
+  - Enlaces: https://higgsfield.ai/s/toothpaste-higgsfieldai-fmyGPk · https://www.youtube.com/watch?v=1BzzdY-nK9A
+- Primera / última aparición: 2026-11-06T07:49:05Z / 2026-11-27T17:48:38Z (UTC)

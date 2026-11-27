@@ -2,34 +2,50 @@
 
 # Datos web e investigación
 
-Puesto de la categoría: **#9** · Popularidad: **85.09** · Instantánea: 2026-11-24
+Puesto de la categoría: **#4** · Popularidad: **171.89** · Instantánea: 2026-11-27
 
 [← Volver al resumen](../../README.es.md)
 
-## 1. Firecrawl (skill + MCP)
+## 1. Oxylabs web-api-skills
+
+- **Uso**: Da a los agentes herramientas de búsqueda y scraping a través de la Web API de Oxylabs.
+- **Descripción**: Plugin de Claude Code y skills para la Web API de Oxylabs.
+- **Popularidad**: 73.46 (#15 general)
+- **Referencias en X**: 4 posts que la mencionan · posts en X en 7 días: — · Me gusta: 112 · Reposts: 70 · citas: 0 · respuestas: 31 · guardados: 14 · Impresiones: 3,848
+- **Uso en GitHub**: [oxylabs/web-api-skills](https://github.com/oxylabs/web-api-skills) · ⭐ 15 · Forks: 1
+- **Fuente**:
+  - https://x.com/Hey_GraceWilson/status/2125817966482931960
+  - https://x.com/Tech_Naomi_Ai/status/2125819598775935366
+  - https://x.com/youraigirl24/status/2125450631586664757
+  - https://x.com/Alex_Logan006/status/2126200598299353379
+  - Enlaces: https://github.com/oxylabs/web-ap · https://github.com/oxylabs/web-api-skills
+- Primera / última aparición: 2026-11-06T21:44:01Z / 2026-11-27T06:25:00Z (UTC)
+
+## 2. Firecrawl (skill + MCP)
 
 - **Uso**: Convierte páginas web en vivo en texto y datos limpios que un agente puede usar (scraping, rastreo, búsqueda).
 - **Descripción**: Biblioteca de datos web con integraciones de skill para agentes y servidor MCP.
 - **Popularidad**: 62.15 (#18 general)
-- **Referencias en X**: 4 posts que la mencionan · posts en X en 7 días: 105 · Me gusta: 7 · Reposts: 1 · citas: 0 · respuestas: 13 · guardados: 5 · Impresiones: 792
+- **Referencias en X**: 4 posts que la mencionan · posts en X en 7 días: 137 · Me gusta: 8 · Reposts: 1 · citas: 0 · respuestas: 12 · guardados: 5 · Impresiones: 795
 - **Uso en GitHub**: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 206,995 · Forks: 10,814
 - **Fuente**:
   - https://x.com/aiwaremax/status/2124352325305446618
-  - https://x.com/yaro360/status/2123552122499141954
+  - https://x.com/flexitube/status/2126048605391790383
   - https://x.com/flexitube/status/2124961231169798652
   - https://x.com/yaro360/status/2125363954541035803
-  - Enlaces: https://github.com/XiaoYouChR/Ghost-Downloader-3 · https://github.com/elementalsouls/Claude-BugHunter · https://github.com/google-labs-code/stitch-skills · https://github.com/mvanhorn/last30days-skill
-- Primera / última aparición: 2026-11-08T03:15:00Z / 2026-11-24T23:00:28Z (UTC)
+  - Enlaces: https://github.com/XiaoYouChR/Ghost-Downloader-3 · https://github.com/elementalsouls/Claude-BugHunter · https://github.com/firecrawl/firecrawl · https://github.com/mvanhorn/last30days-skill
+- Primera / última aparición: 2026-11-08T03:15:00Z / 2026-11-26T20:21:02Z (UTC)
 
-## 2. agent-browser (vercel-labs)
+## 3. agent-browser (vercel-labs)
 
 - **Uso**: CLI de automatización de navegador + skills para que los agentes manejen páginas web reales.
 - **Descripción**: CLI de automatización de navegador para agentes de IA, con skills ajustadas a cada versión.
-- **Popularidad**: 22.94 (#27 general)
-- **Referencias en X**: 2 posts que la mencionan · posts en X en 7 días: — · Me gusta: 0 · Reposts: 0 · citas: 0 · respuestas: 0 · guardados: 0 · Impresiones: 14
-- **Uso en GitHub**: [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) · ⭐ 51,998 · Forks: 3,629
+- **Popularidad**: 36.28 (#25 general)
+- **Referencias en X**: 3 posts que la mencionan · posts en X en 7 días: — · Me gusta: 1 · Reposts: 0 · citas: 0 · respuestas: 1 · guardados: 0 · Impresiones: 128
+- **Uso en GitHub**: [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) · ⭐ 54,293 · Forks: 3,783
 - **Fuente**:
+  - https://x.com/lbang_2580/status/2125909735626997989
   - https://x.com/YunaElira/status/2124095369172975813
   - https://x.com/ViralBurnerPro/status/2125274169688371616
   - Enlaces: https://github.com/vercel-labs/agent-browser
-- Primera / última aparición: 2026-11-07T22:15:00Z / 2026-11-24T17:03:42Z (UTC)
+- Primera / última aparición: 2026-11-07T22:15:00Z / 2026-11-26T11:09:13Z (UTC)

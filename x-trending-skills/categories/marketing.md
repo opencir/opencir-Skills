@@ -2,7 +2,7 @@
 
 # Marketing & growth
 
-Category rank: **#7** · Heat: **106.54** · Snapshot: 2026-11-24
+Category rank: **#8** · Heat: **129.51** · Snapshot: 2026-11-27
 
 [← Back to overview](../README.md)
 
@@ -10,29 +10,29 @@ Category rank: **#7** · Heat: **106.54** · Snapshot: 2026-11-24
 
 - **Purpose**: CRO, copywriting, SEO, analytics and growth skills for agents.
 - **Description**: Marketing skills for Claude Code and AI agents.
-- **Heat**: 97.38 (#8 overall)
-- **X references**: 11 mention posts · X posts in 7 days: — · Likes: 203 · Reposts: 45 · quotes: 1 · replies: 34 · bookmarks: 220 · Impressions: 10,134
-- **GitHub usage**: [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · ⭐ 62,063 · Forks: 9,061
+- **Heat**: 109.70 (#9 overall)
+- **X references**: 7 mention posts · X posts in 7 days: — · Likes: 817 · Reposts: 219 · quotes: 10 · replies: 21 · bookmarks: 1,303 · Impressions: 43,763
+- **GitHub usage**: [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · ⭐ 62,994 · Forks: 9,200
 - **Source**:
-  - https://x.com/feednote_X/status/2122999131140747543
+  - https://x.com/feednote_X/status/2126045241983783364
   - https://x.com/juampitech/status/2124229097110798608
-  - https://x.com/taketokennn/status/2123477908178043061
   - https://x.com/coreyhainesco/status/2124193395799388245
-  - https://x.com/salbareesh/status/2123466864705818949
+  - https://x.com/Luckywayway/status/2126327184931315922
   - https://x.com/YouhaiX86370/status/2124185381163917452
-  - https://x.com/Godgun522/status/2122996912567501058
-  - https://x.com/plattypuus/status/2123365922584900031
-  - Links: https://github.com/boringmarketer/boring-marketing-skills · https://github.com/coreyhaines31/marketingskills · https://github.com/twentyhq/twenty
-- First / last seen: 2026-11-10T22:00:00Z / 2026-11-21T19:50:57Z (UTC)
+  - https://x.com/coreyhainesco/status/2126368725096124565
+  - https://x.com/stringershq/status/2126015944749383705
+  - Links: https://github.com/boringmarketer/boring-marketing-skills · https://github.com/coreyhaines31/marketingskills · https://github.com/twentyhq/twenty · https://stringers.io/en/start.html
+- First / last seen: 2026-11-10T22:00:00Z / 2026-11-27T17:33:04Z (UTC)
 
 ## 2. youtube-agent-skill (utillayer)
 
 - **Purpose**: Checks a YouTube video before upload: hook score, title vs thumbnail, retention-related checks.
 - **Description**: 12 Claude skills plus 9 small Python tools; MIT, no API key.
-- **Heat**: 9.16 (#30 overall)
-- **X references**: 1 mention posts · X posts in 7 days: — · Likes: 0 · Reposts: 0 · quotes: 0 · replies: 0 · bookmarks: 0 · Impressions: 4
-- **GitHub usage**: [utillayer/youtube-agent-skill](https://github.com/utillayer/youtube-agent-skill) · ⭐ 15 · Forks: 2
+- **Heat**: 19.81 (#28 overall)
+- **X references**: 2 mention posts · X posts in 7 days: — · Likes: 0 · Reposts: 0 · quotes: 0 · replies: 1 · bookmarks: 0 · Impressions: 17
+- **GitHub usage**: [utillayer/youtube-agent-skill](https://github.com/utillayer/youtube-agent-skill) · ⭐ 22 · Forks: 2
 - **Source**:
   - https://x.com/freelance_it_se/status/2124140784421044694
+  - https://x.com/Yashpatil/status/2125443529753407669
   - Links: https://github.com/Jakeschincariol/youtube-agent-skill
-- First / last seen: 2026-11-07T13:38:26Z / 2026-11-21T14:00:02Z (UTC)
+- First / last seen: 2026-11-07T13:38:26Z / 2026-11-25T04:16:40Z (UTC)

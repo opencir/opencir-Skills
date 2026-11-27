@@ -2,7 +2,7 @@
 
 # Datos web e investigación
 
-Puesto de la categoría: **#4** · Popularidad: **171.89** · Instantánea: 2026-11-27
+Puesto de la categoría: **#4** · Popularidad: **176.72** · Instantánea: 2026-11-27
 
 [← Volver al resumen](../../README.es.md)
 
@@ -25,27 +25,30 @@ Puesto de la categoría: **#4** · Popularidad: **171.89** · Instantánea: 2026
 
 - **Uso**: Convierte páginas web en vivo en texto y datos limpios que un agente puede usar (scraping, rastreo, búsqueda).
 - **Descripción**: Biblioteca de datos web con integraciones de skill para agentes y servidor MCP.
-- **Popularidad**: 62.15 (#18 general)
-- **Referencias en X**: 4 posts que la mencionan · posts en X en 7 días: 137 · Me gusta: 8 · Reposts: 1 · citas: 0 · respuestas: 12 · guardados: 5 · Impresiones: 795
+- **Popularidad**: 65.19 (#19 general)
+- **Referencias en X**: 6 posts que la mencionan · posts en X en 7 días: 138 · Me gusta: 8 · Reposts: 1 · citas: 0 · respuestas: 13 · guardados: 5 · Impresiones: 833
 - **Uso en GitHub**: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 206,995 · Forks: 10,814
 - **Fuente**:
   - https://x.com/aiwaremax/status/2124352325305446618
   - https://x.com/flexitube/status/2126048605391790383
   - https://x.com/flexitube/status/2124961231169798652
   - https://x.com/yaro360/status/2125363954541035803
-  - Enlaces: https://github.com/XiaoYouChR/Ghost-Downloader-3 · https://github.com/elementalsouls/Claude-BugHunter · https://github.com/firecrawl/firecrawl · https://github.com/mvanhorn/last30days-skill
-- Primera / última aparición: 2026-11-08T03:15:00Z / 2026-11-26T20:21:02Z (UTC)
+  - https://x.com/yaro360/status/2126386845529289202
+  - https://x.com/rishabhxAi/status/2126409349107220793
+  - Enlaces: https://github.com/D4Vinci/Scrapling · https://github.com/HKUDS/CLI-Anything · https://github.com/XiaoYouChR/Ghost-Downloader-3 · https://github.com/elementalsouls/Claude-BugHunter · https://github.com/firecrawl/firecrawl · https://github.com/jingyaogong/minimind
+- Primera / última aparición: 2026-11-08T03:15:00Z / 2026-11-27T20:14:30Z (UTC)
 
 ## 3. agent-browser (vercel-labs)
 
 - **Uso**: CLI de automatización de navegador + skills para que los agentes manejen páginas web reales.
 - **Descripción**: CLI de automatización de navegador para agentes de IA, con skills ajustadas a cada versión.
-- **Popularidad**: 36.28 (#25 general)
-- **Referencias en X**: 3 posts que la mencionan · posts en X en 7 días: — · Me gusta: 1 · Reposts: 0 · citas: 0 · respuestas: 1 · guardados: 0 · Impresiones: 128
+- **Popularidad**: 38.07 (#26 general)
+- **Referencias en X**: 4 posts que la mencionan · posts en X en 7 días: — · Me gusta: 1 · Reposts: 0 · citas: 0 · respuestas: 1 · guardados: 0 · Impresiones: 137
 - **Uso en GitHub**: [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) · ⭐ 54,293 · Forks: 3,783
 - **Fuente**:
   - https://x.com/lbang_2580/status/2125909735626997989
   - https://x.com/YunaElira/status/2124095369172975813
   - https://x.com/ViralBurnerPro/status/2125274169688371616
-  - Enlaces: https://github.com/vercel-labs/agent-browser
-- Primera / última aparición: 2026-11-07T22:15:00Z / 2026-11-26T11:09:13Z (UTC)
+  - https://x.com/rishabhxAi/status/2126409349107220793
+  - Enlaces: https://github.com/D4Vinci/Scrapling · https://github.com/HKUDS/CLI-Anything · https://github.com/firecrawl/firecrawl · https://github.com/jingyaogong/minimind · https://github.com/obra/superpowers · https://github.com/thedotmack/claude-mem
+- Primera / última aparición: 2026-11-07T22:15:00Z / 2026-11-27T20:14:30Z (UTC)

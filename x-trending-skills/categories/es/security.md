@@ -11,7 +11,7 @@ Puesto de la categoría: **#5** · Popularidad: **144.39** · Instantánea: 2026
 - **Uso**: Permite a los agentes hacer ingeniería inversa de aplicaciones, desde su comportamiento hasta los binarios nativos; se comenta a menudo junto con cómo defenderse de ella.
 - **Descripción**: «Ingeniería inversa de cualquier cosa con agentes, desde el comportamiento de la app hasta los binarios nativos.»
 - **Popularidad**: 84.48 (#11 general)
-- **Referencias en X**: 7 posts que la mencionan · posts en X en 7 días: 200 · Me gusta: 63 · Reposts: 5 · citas: 1 · respuestas: 18 · guardados: 66 · Impresiones: 3,998
+- **Referencias en X**: 7 posts que la mencionan · posts en X en 7 días: 192 · Me gusta: 63 · Reposts: 5 · citas: 1 · respuestas: 18 · guardados: 66 · Impresiones: 3,998
 - **Uso en GitHub**: [morluto/rea](https://github.com/morluto/rea) · ⭐ 474,031 · Forks: 115,590
 - **Fuente**:
   - https://x.com/ArchiveExplorer/status/2125282694372180094
@@ -28,8 +28,8 @@ Puesto de la categoría: **#5** · Popularidad: **144.39** · Instantánea: 2026
 
 - **Uso**: Auditoría de seguridad en varias fases en la que el agente que encuentra una vulnerabilidad nunca la verifica; cada hallazgo se demuestra de forma independiente.
 - **Descripción**: Skill para agentes de programación que realiza auditorías de seguridad en varias fases, con hallazgos verificados de forma independiente y legibles por máquina.
-- **Popularidad**: 59.91 (#21 general)
-- **Referencias en X**: 5 posts que la mencionan · posts en X en 7 días: 78 · Me gusta: 7 · Reposts: 1 · citas: 0 · respuestas: 9 · guardados: 3 · Impresiones: 282
+- **Popularidad**: 59.91 (#22 general)
+- **Referencias en X**: 5 posts que la mencionan · posts en X en 7 días: 77 · Me gusta: 7 · Reposts: 1 · citas: 0 · respuestas: 9 · guardados: 3 · Impresiones: 282
 - **Uso en GitHub**: [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) · ⭐ 77,082 · Forks: 5,196
 - **Fuente**:
   - https://x.com/ll685998568638/status/2124140602925138158

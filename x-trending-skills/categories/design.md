@@ -2,7 +2,7 @@
 
 # Design & frontend UI
 
-Category rank: **#1** · Heat: **658.21** · Snapshot: 2026-11-27
+Category rank: **#1** · Heat: **674.78** · Snapshot: 2026-11-27
 
 [← Back to overview](../README.md)
 
@@ -10,28 +10,28 @@ Category rank: **#1** · Heat: **658.21** · Snapshot: 2026-11-27
 
 - **Purpose**: Design vocabulary and commands (polish, bolder, critique) to steer and review agent-made UI.
 - **Description**: The design vocabulary for your coding agent.
-- **Heat**: 120.72 (#3 overall)
-- **X references**: 27 mention posts · X posts in 7 days: 126 · Likes: 971 · Reposts: 86 · quotes: 5 · replies: 45 · bookmarks: 1,463 · Impressions: 74,635
+- **Heat**: 123.17 (#3 overall)
+- **X references**: 36 mention posts · X posts in 7 days: 124 · Likes: 1,002 · Reposts: 87 · quotes: 5 · replies: 45 · bookmarks: 1,490 · Impressions: 75,678
 - **GitHub usage**: [pbakaus/impeccable](https://github.com/pbakaus/impeccable) · ⭐ 114,515 · Forks: 6,813
 - **Source**:
   - https://x.com/noahelhadedy/status/2125845290477306185
   - https://x.com/0xsoul/status/2125572930654363971
   - https://x.com/IshkaOnSol/status/2124337558285152391
+  - https://x.com/nikosolenne/status/2126435653214998621
   - https://x.com/kaijucode/status/2125287275076428150
+  - https://x.com/lucass0x/status/2126433131628470695
   - https://x.com/sarah_edo/status/2126324653971099701
   - https://x.com/samm_k100/status/2126362763924549858
-  - https://x.com/samuelbushii/status/2126343336160055689
-  - https://x.com/wanwan_fly/status/2124151345725010192
-  - Links: https://github.com/Leonxlnx/taste-skill · https://github.com/LottieFiles/motion-design-skill · https://github.com/Nutlope/hallmark · https://github.com/anthropics/skills · https://github.com/anthropics/skills/tree/main/skills/frontend-design · https://github.com/bitjaru/styleseed
-- First / last seen: 2026-11-06T18:25:37Z / 2026-11-27T17:09:23Z (UTC)
+  - Links: https://EveryDev.ai · https://everydev.ai/ · https://github.com/Leonxlnx/taste · https://github.com/Leonxlnx/taste-skill · https://github.com/LottieFiles/motion-design-skill · https://github.com/Nutlope/hallma
+- First / last seen: 2026-11-06T18:25:37Z / 2026-11-27T23:03:02Z (UTC)
 
 ## 2. UI UX Pro Max (nextlevelbuilder/ui-ux-pro-max-skill)
 
 - **Purpose**: Design intelligence: styles, palettes, font pairings and design systems for professional UI/UX.
 - **Description**: An AI skill that provides design intelligence for building professional UI/UX across platforms.
-- **Heat**: 120.24 (#4 overall)
-- **X references**: 21 mention posts · X posts in 7 days: 146 · Likes: 1,118 · Reposts: 93 · quotes: 5 · replies: 63 · bookmarks: 1,591 · Impressions: 59,775
-- **GitHub usage**: [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · ⭐ 150,412 · Forks: 15,902
+- **Heat**: 121.05 (#4 overall)
+- **X references**: 23 mention posts · X posts in 7 days: 144 · Likes: 1,131 · Reposts: 93 · quotes: 5 · replies: 64 · bookmarks: 1,601 · Impressions: 60,264
+- **GitHub usage**: [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · ⭐ 155,134 · Forks: 16,350
 - **Source**:
   - https://x.com/noahelhadedy/status/2125845290477306185
   - https://x.com/0xnicc0/status/2124503304889672142
@@ -39,29 +39,29 @@ Category rank: **#1** · Heat: **658.21** · Snapshot: 2026-11-27
   - https://x.com/alex_atoms/status/2124407298626027692
   - https://x.com/flxrnc/status/2124986371475640340
   - https://x.com/Razzshares/status/2125600349054763253
+  - https://x.com/Slonski_rt/status/2126392723775361230
   - https://x.com/mawadahali30/status/2124137684486467636
-  - https://x.com/FaridaNever/status/2125330331423125772
   - Links: https://github.com/Leonxlnx/taste-skill · https://github.com/Nutlope/hallmark · https://github.com/anthropics/skills · https://github.com/anthropics/skills/tree/main/skills/frontend-design · https://github.com/benjitaylor/skills · https://github.com/emilkowalski/skills/tree/main/skills/emil-design-eng
-- First / last seen: 2026-11-07T12:00:22Z / 2026-11-27T09:09:19Z (UTC)
+- First / last seen: 2026-11-07T12:00:22Z / 2026-11-27T21:42:09Z (UTC)
 
 ## 3. Taste skill (Leonxlnx/taste-skill)
 
 - **Purpose**: Gives coding agents art direction and taste using reference images and a browser.
 - **Description**: Agent skills that give coding agents taste: art direction, reference images and a browser.
-- **Heat**: 115.94 (#5 overall)
-- **X references**: 14 mention posts · X posts in 7 days: — · Likes: 977 · Reposts: 87 · quotes: 5 · replies: 67 · bookmarks: 1,466 · Impressions: 73,687
+- **Heat**: 118.04 (#5 overall)
+- **X references**: 18 mention posts · X posts in 7 days: — · Likes: 1,005 · Reposts: 88 · quotes: 5 · replies: 67 · bookmarks: 1,493 · Impressions: 74,591
 - **GitHub usage**: [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) · ⭐ 122,261 · Forks: 8,243
 - **Source**:
   - https://x.com/noahelhadedy/status/2125845290477306185
   - https://x.com/themahis/status/2124512671915442467
   - https://x.com/0xsoul/status/2125572930654363971
   - https://x.com/IshkaOnSol/status/2124337558285152391
+  - https://x.com/nikosolenne/status/2126435653214998621
+  - https://x.com/lucass0x/status/2126433131628470695
   - https://x.com/samuelbushii/status/2126343336160055689
-  - https://x.com/codewprince/status/2124087680149627239
-  - https://x.com/fazilthekkan/status/2125545197895631136
-  - https://x.com/benzyfun/status/2125986224062058757
-  - Links: https://github.com/Leonxlnx/taste · https://github.com/Leonxlnx/taste-skill · https://github.com/Nutlope/hallmark · https://github.com/anthropics/skills · https://github.com/anthropics/skills/tree/main/skills/frontend-design · https://github.com/emilkowalski/s
-- First / last seen: 2026-11-06T18:25:37Z / 2026-11-27T15:52:11Z (UTC)
+  - https://x.com/lucass0x/status/2126426692063256678
+  - Links: https://github.com/Leonxlnx/taste · https://github.com/Leonxlnx/taste-skill · https://github.com/Nutlope/hallma · https://github.com/Nutlope/hallmark · https://github.com/anthropics/ski · https://github.com/anthropics/skills
+- First / last seen: 2026-11-06T18:25:37Z / 2026-11-27T21:59:01Z (UTC)
 
 ## 4. Emil Kowalski skills (emilkowalski/skills)
 
@@ -85,8 +85,8 @@ Category rank: **#1** · Heat: **658.21** · Snapshot: 2026-11-27
 
 - **Purpose**: Makes pages and UIs built by Claude look less like generic AI output.
 - **Description**: Official Anthropic skill/plugin (anthropics/skills/frontend-design) loaded automatically when Claude Code builds pages.
-- **Heat**: 109.74 (#8 overall)
-- **X references**: 25 mention posts · X posts in 7 days: — · Likes: 1,548 · Reposts: 129 · quotes: 7 · replies: 87 · bookmarks: 2,388 · Impressions: 145,790
+- **Heat**: 110.69 (#8 overall)
+- **X references**: 28 mention posts · X posts in 7 days: — · Likes: 1,568 · Reposts: 130 · quotes: 7 · replies: 90 · bookmarks: 2,397 · Impressions: 146,398
 - **GitHub usage**: — (no repository linked in posts)
 - **Source**:
   - https://x.com/noahelhadedy/status/2125845290477306185
@@ -98,24 +98,26 @@ Category rank: **#1** · Heat: **658.21** · Snapshot: 2026-11-27
   - https://x.com/itsmeloox/status/2126017852767670748
   - https://x.com/Zipopics/status/2124147037805723970
   - Links: https://compatlas.dev/guides/ai-design-skills-for-coding-agents · https://compatlas.dev/skills · https://github.com/Leonxlnx/taste-skill · https://github.com/Remocn/remocn · https://github.com/anthropics/skills · https://github.com/anthropics/skills/tree/main/skills/frontend-design
-- First / last seen: 2026-11-06T18:25:37Z / 2026-11-27T17:05:02Z (UTC)
+- First / last seen: 2026-11-06T18:25:37Z / 2026-11-27T22:40:26Z (UTC)
 
 ## 6. Hallmark (Nutlope/hallmark)
 
 - **Purpose**: Anti-AI-slop frontend design: 50 design themes, detects common AI design flaws, redesign/review across 8 screen widths.
 - **Description**: Anti-AI-slop design skill for Claude Code, Cursor and Codex.
-- **Heat**: 61.25 (#19 overall)
-- **X references**: 6 mention posts · X posts in 7 days: — · Likes: 9 · Reposts: 0 · quotes: 1 · replies: 3 · bookmarks: 7 · Impressions: 14,464
-- **GitHub usage**: [Nutlope/hallmark](https://github.com/Nutlope/hallmark) · ⭐ 59,504 · Forks: 3,256
+- **Heat**: 71.51 (#16 overall)
+- **X references**: 9 mention posts · X posts in 7 days: — · Likes: 22 · Reposts: 1 · quotes: 1 · replies: 4 · bookmarks: 16 · Impressions: 14,891
+- **GitHub usage**: [Nutlope/hallmark](https://github.com/Nutlope/hallmark) · ⭐ 62,067 · Forks: 3,409
 - **Source**:
+  - https://x.com/nikosolenne/status/2126435653214998621
   - https://x.com/samuelbushii/status/2126343336160055689
   - https://x.com/AKhomssi/status/2125330877680959912
   - https://x.com/Viho_Huangg/status/2126326822845481406
   - https://x.com/HokkabazGandalf/status/2124094155345584401
   - https://x.com/gimi_go/status/2126125215977779369
   - https://x.com/mohan_deepanshu/status/2126241952761086178
-  - Links: https://github.com/Leonxlnx/taste-skill · https://github.com/LottieFiles/motion-design-skill · https://github.com/Nutlope/hallmark · https://github.com/anthropics/skills · https://github.com/benjitaylor/skills · https://github.com/jakubkrehel/make-interfaces-feel-better
-- First / last seen: 2026-11-06T08:54:48Z / 2026-11-27T15:52:11Z (UTC)
+  - https://x.com/yar_claude/status/2126448590553764224
+  - Links: https://github.com/Leonxlnx/taste · https://github.com/Leonxlnx/taste-skill · https://github.com/LottieFiles/motion-design-skill · https://github.com/Nutlope/hallma · https://github.com/Nutlope/hallmark · https://github.com/anthropics/ski
+- First / last seen: 2026-11-06T08:54:48Z / 2026-11-27T22:50:26Z (UTC)
 
 ## 7. Huashu Design 花叔设计 (alchaincyf/huashu-design)
 

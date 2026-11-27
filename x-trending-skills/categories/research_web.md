@@ -2,7 +2,7 @@
 
 # Web data & research
 
-Category rank: **#4** · Heat: **171.89** · Snapshot: 2026-11-27
+Category rank: **#4** · Heat: **176.72** · Snapshot: 2026-11-27
 
 [← Back to overview](../README.md)
 
@@ -25,27 +25,30 @@ Category rank: **#4** · Heat: **171.89** · Snapshot: 2026-11-27
 
 - **Purpose**: Turns live web pages into clean text/data an agent can use (scrape, crawl, search).
 - **Description**: Web-data library with agent skill and MCP server integrations.
-- **Heat**: 62.15 (#18 overall)
-- **X references**: 4 mention posts · X posts in 7 days: 137 · Likes: 8 · Reposts: 1 · quotes: 0 · replies: 12 · bookmarks: 5 · Impressions: 795
+- **Heat**: 65.19 (#19 overall)
+- **X references**: 6 mention posts · X posts in 7 days: 138 · Likes: 8 · Reposts: 1 · quotes: 0 · replies: 13 · bookmarks: 5 · Impressions: 833
 - **GitHub usage**: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 206,995 · Forks: 10,814
 - **Source**:
   - https://x.com/aiwaremax/status/2124352325305446618
   - https://x.com/flexitube/status/2126048605391790383
   - https://x.com/flexitube/status/2124961231169798652
   - https://x.com/yaro360/status/2125363954541035803
-  - Links: https://github.com/XiaoYouChR/Ghost-Downloader-3 · https://github.com/elementalsouls/Claude-BugHunter · https://github.com/firecrawl/firecrawl · https://github.com/mvanhorn/last30days-skill
-- First / last seen: 2026-11-08T03:15:00Z / 2026-11-26T20:21:02Z (UTC)
+  - https://x.com/yaro360/status/2126386845529289202
+  - https://x.com/rishabhxAi/status/2126409349107220793
+  - Links: https://github.com/D4Vinci/Scrapling · https://github.com/HKUDS/CLI-Anything · https://github.com/XiaoYouChR/Ghost-Downloader-3 · https://github.com/elementalsouls/Claude-BugHunter · https://github.com/firecrawl/firecrawl · https://github.com/jingyaogong/minimind
+- First / last seen: 2026-11-08T03:15:00Z / 2026-11-27T20:14:30Z (UTC)
 
 ## 3. agent-browser (vercel-labs)
 
 - **Purpose**: Browser automation CLI + skills so agents can operate real web pages.
 - **Description**: Browser automation CLI for AI agents with version-matched skills.
-- **Heat**: 36.28 (#25 overall)
-- **X references**: 3 mention posts · X posts in 7 days: — · Likes: 1 · Reposts: 0 · quotes: 0 · replies: 1 · bookmarks: 0 · Impressions: 128
+- **Heat**: 38.07 (#26 overall)
+- **X references**: 4 mention posts · X posts in 7 days: — · Likes: 1 · Reposts: 0 · quotes: 0 · replies: 1 · bookmarks: 0 · Impressions: 137
 - **GitHub usage**: [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) · ⭐ 54,293 · Forks: 3,783
 - **Source**:
   - https://x.com/lbang_2580/status/2125909735626997989
   - https://x.com/YunaElira/status/2124095369172975813
   - https://x.com/ViralBurnerPro/status/2125274169688371616
-  - Links: https://github.com/vercel-labs/agent-browser
-- First / last seen: 2026-11-07T22:15:00Z / 2026-11-26T11:09:13Z (UTC)
+  - https://x.com/rishabhxAi/status/2126409349107220793
+  - Links: https://github.com/D4Vinci/Scrapling · https://github.com/HKUDS/CLI-Anything · https://github.com/firecrawl/firecrawl · https://github.com/jingyaogong/minimind · https://github.com/obra/superpowers · https://github.com/thedotmack/claude-mem
+- First / last seen: 2026-11-07T22:15:00Z / 2026-11-27T20:14:30Z (UTC)

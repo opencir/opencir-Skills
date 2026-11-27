@@ -11,7 +11,7 @@ Rang de la catégorie: **#5** · Popularité: **144.39** · Instantané: 2026-11
 - **Usage**: Permet aux agents de faire de la rétro-ingénierie d'applications, du comportement jusqu'aux binaires natifs ; souvent discuté avec les moyens de s'en protéger.
 - **Description**: « Rétro-ingénierie de n'importe quoi avec des agents, du comportement d'une application jusqu'aux binaires natifs. »
 - **Popularité**: 84.48 (#11 général)
-- **Références X**: 7 posts mentionnant · posts X sur 7 jours: 200 · J'aime: 63 · Reposts: 5 · citations: 1 · réponses: 18 · signets: 66 · Impressions: 3,998
+- **Références X**: 7 posts mentionnant · posts X sur 7 jours: 192 · J'aime: 63 · Reposts: 5 · citations: 1 · réponses: 18 · signets: 66 · Impressions: 3,998
 - **Usage GitHub**: [morluto/rea](https://github.com/morluto/rea) · ⭐ 474,031 · Forks: 115,590
 - **Source**:
   - https://x.com/ArchiveExplorer/status/2125282694372180094
@@ -28,8 +28,8 @@ Rang de la catégorie: **#5** · Popularité: **144.39** · Instantané: 2026-11
 
 - **Usage**: Audit de sécurité en plusieurs phases où l'agent qui trouve une vulnérabilité ne la vérifie jamais lui-même ; chaque résultat est prouvé de façon indépendante.
 - **Description**: Skill pour agents de code réalisant des audits de sécurité en plusieurs phases, avec des résultats vérifiés indépendamment et lisibles par machine.
-- **Popularité**: 59.91 (#21 général)
-- **Références X**: 5 posts mentionnant · posts X sur 7 jours: 78 · J'aime: 7 · Reposts: 1 · citations: 0 · réponses: 9 · signets: 3 · Impressions: 282
+- **Popularité**: 59.91 (#22 général)
+- **Références X**: 5 posts mentionnant · posts X sur 7 jours: 77 · J'aime: 7 · Reposts: 1 · citations: 0 · réponses: 9 · signets: 3 · Impressions: 282
 - **Usage GitHub**: [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) · ⭐ 77,082 · Forks: 5,196
 - **Source**:
   - https://x.com/ll685998568638/status/2124140602925138158

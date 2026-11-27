@@ -2,7 +2,7 @@
 
 # 技能合集/目录/管理器
 
-分类排名: **#6** · 热度: **132.96** · 快照日期: 2026-11-27
+分类排名: **#6** · 热度: **133.64** · 快照日期: 2026-11-27
 
 [← 返回总览](../../README.zh.md)
 
@@ -10,8 +10,8 @@
 
 - **用途**：跨智能体技能安装器：npx skills add owner/repo 一键装到 Claude Code、Codex、Cursor 等。
 - **描述**：开放的智能体技能工具（npx skills）及 skills.sh 目录。
-- **热度**：112.70 (#6 总榜)
-- **X 引用**：119 条提及帖子 · X 7 天总帖数: 1,228 · 点赞: 169 · 转发: 8 · 引用: 1 · 回复: 105 · 收藏: 135 · 曝光: 15,369
+- **热度**：113.38 (#6 总榜)
+- **X 引用**：127 条提及帖子 · X 7 天总帖数: 1,175 · 点赞: 172 · 转发: 8 · 引用: 1 · 回复: 108 · 收藏: 136 · 曝光: 15,551
 - **GitHub 使用量**：[vercel-labs/skills](https://github.com/vercel-labs/skills) · ⭐ 39,511 · Forks: 3,477
 - **来源**:
   - https://x.com/ChantoziQ/status/2124513984984555683
@@ -22,8 +22,8 @@
   - https://x.com/coreyhainesco/status/2124193395799388245
   - https://x.com/xeveryframe/status/2125331734875021801
   - https://x.com/octopusaia/status/2124502157311500414
-  - 链接: https://aistudio.google.com/docs/cli · https://beatra.ai/skills/voice-cloning-studio?utm_source=x&utm_medium=social&utm_campaign=20261125_x_voice_cloning_studio_w2 · https://beatra.ai/skills/voice-cloning-studio?utm_source=x&utm_medium=social&utm_campaign=20261126_x_voice_cloning_studio_w2 · https://claude.com/plugins/claude-code-setup · https://clerk.com/docs/guides/ai/skills · https://github.com/AIScientists-Dev/academic-humanizer
-- 首次 / 最近出现: 2026-11-06T08:54:48Z / 2026-11-27T17:36:18Z (UTC)
+  - 链接: https://aistudio.google.com/docs/cli · https://beatra.ai/skills/voice-cloning-studio?utm_source=x&utm_medium=social&utm_campaign=20261125_x_voice_cloning_studio_w2 · https://beatra.ai/skills/voice-cloning-studio?utm_source=x&utm_medium=social&utm_campaign=20261126_x_voice_cloning_studio_w2 · https://better-auth.com/pricing · https://claude.com/plugins/claude-code-setup · https://clerk.com/docs/guides/ai/skills
+- 首次 / 最近出现: 2026-11-06T08:54:48Z / 2026-11-27T23:05:43Z (UTC)
 
 ## 2. awesome-claude-skills (ComposioHQ)
 

@@ -2,7 +2,7 @@
 
 # Skill collections, directories & managers
 
-Category rank: **#6** · Heat: **132.96** · Snapshot: 2026-11-27
+Category rank: **#6** · Heat: **133.64** · Snapshot: 2026-11-27
 
 [← Back to overview](../README.md)
 
@@ -10,8 +10,8 @@ Category rank: **#6** · Heat: **132.96** · Snapshot: 2026-11-27
 
 - **Purpose**: Cross-agent installer: npx skills add owner/repo installs a skill into Claude Code, Codex, Cursor, etc.
 - **Description**: The open agent skills tool (npx skills) with the skills.sh directory.
-- **Heat**: 112.70 (#6 overall)
-- **X references**: 119 mention posts · X posts in 7 days: 1,228 · Likes: 169 · Reposts: 8 · quotes: 1 · replies: 105 · bookmarks: 135 · Impressions: 15,369
+- **Heat**: 113.38 (#6 overall)
+- **X references**: 127 mention posts · X posts in 7 days: 1,175 · Likes: 172 · Reposts: 8 · quotes: 1 · replies: 108 · bookmarks: 136 · Impressions: 15,551
 - **GitHub usage**: [vercel-labs/skills](https://github.com/vercel-labs/skills) · ⭐ 39,511 · Forks: 3,477
 - **Source**:
   - https://x.com/ChantoziQ/status/2124513984984555683
@@ -22,8 +22,8 @@ Category rank: **#6** · Heat: **132.96** · Snapshot: 2026-11-27
   - https://x.com/coreyhainesco/status/2124193395799388245
   - https://x.com/xeveryframe/status/2125331734875021801
   - https://x.com/octopusaia/status/2124502157311500414
-  - Links: https://aistudio.google.com/docs/cli · https://beatra.ai/skills/voice-cloning-studio?utm_source=x&utm_medium=social&utm_campaign=20261125_x_voice_cloning_studio_w2 · https://beatra.ai/skills/voice-cloning-studio?utm_source=x&utm_medium=social&utm_campaign=20261126_x_voice_cloning_studio_w2 · https://claude.com/plugins/claude-code-setup · https://clerk.com/docs/guides/ai/skills · https://github.com/AIScientists-Dev/academic-humanizer
-- First / last seen: 2026-11-06T08:54:48Z / 2026-11-27T17:36:18Z (UTC)
+  - Links: https://aistudio.google.com/docs/cli · https://beatra.ai/skills/voice-cloning-studio?utm_source=x&utm_medium=social&utm_campaign=20261125_x_voice_cloning_studio_w2 · https://beatra.ai/skills/voice-cloning-studio?utm_source=x&utm_medium=social&utm_campaign=20261126_x_voice_cloning_studio_w2 · https://better-auth.com/pricing · https://claude.com/plugins/claude-code-setup · https://clerk.com/docs/guides/ai/skills
+- First / last seen: 2026-11-06T08:54:48Z / 2026-11-27T23:05:43Z (UTC)
 
 ## 2. awesome-claude-skills (ComposioHQ)
 

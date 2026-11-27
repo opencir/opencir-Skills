@@ -2,7 +2,7 @@
 
 # 设计与前端 UI
 
-分类排名: **#1** · 热度: **658.21** · 快照日期: 2026-11-27
+分类排名: **#1** · 热度: **674.78** · 快照日期: 2026-11-27
 
 [← 返回总览](../../README.zh.md)
 
@@ -10,28 +10,28 @@
 
 - **用途**：一套设计词汇与命令（polish、bolder、critique 等），用来引导和评审智能体做的界面。
 - **描述**：给编程智能体的设计词汇表。
-- **热度**：120.72 (#3 总榜)
-- **X 引用**：27 条提及帖子 · X 7 天总帖数: 126 · 点赞: 971 · 转发: 86 · 引用: 5 · 回复: 45 · 收藏: 1,463 · 曝光: 74,635
+- **热度**：123.17 (#3 总榜)
+- **X 引用**：36 条提及帖子 · X 7 天总帖数: 124 · 点赞: 1,002 · 转发: 87 · 引用: 5 · 回复: 45 · 收藏: 1,490 · 曝光: 75,678
 - **GitHub 使用量**：[pbakaus/impeccable](https://github.com/pbakaus/impeccable) · ⭐ 114,515 · Forks: 6,813
 - **来源**:
   - https://x.com/noahelhadedy/status/2125845290477306185
   - https://x.com/0xsoul/status/2125572930654363971
   - https://x.com/IshkaOnSol/status/2124337558285152391
+  - https://x.com/nikosolenne/status/2126435653214998621
   - https://x.com/kaijucode/status/2125287275076428150
+  - https://x.com/lucass0x/status/2126433131628470695
   - https://x.com/sarah_edo/status/2126324653971099701
   - https://x.com/samm_k100/status/2126362763924549858
-  - https://x.com/samuelbushii/status/2126343336160055689
-  - https://x.com/wanwan_fly/status/2124151345725010192
-  - 链接: https://github.com/Leonxlnx/taste-skill · https://github.com/LottieFiles/motion-design-skill · https://github.com/Nutlope/hallmark · https://github.com/anthropics/skills · https://github.com/anthropics/skills/tree/main/skills/frontend-design · https://github.com/bitjaru/styleseed
-- 首次 / 最近出现: 2026-11-06T18:25:37Z / 2026-11-27T17:09:23Z (UTC)
+  - 链接: https://EveryDev.ai · https://everydev.ai/ · https://github.com/Leonxlnx/taste · https://github.com/Leonxlnx/taste-skill · https://github.com/LottieFiles/motion-design-skill · https://github.com/Nutlope/hallma
+- 首次 / 最近出现: 2026-11-06T18:25:37Z / 2026-11-27T23:03:02Z (UTC)
 
 ## 2. UI UX Pro Max (nextlevelbuilder/ui-ux-pro-max-skill)
 
 - **用途**：设计智能：风格、配色、字体搭配与设计系统，帮助做出专业 UI/UX。
 - **描述**：为多平台构建专业 UI/UX 提供设计知识的 AI 技能。
-- **热度**：120.24 (#4 总榜)
-- **X 引用**：21 条提及帖子 · X 7 天总帖数: 146 · 点赞: 1,118 · 转发: 93 · 引用: 5 · 回复: 63 · 收藏: 1,591 · 曝光: 59,775
-- **GitHub 使用量**：[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · ⭐ 150,412 · Forks: 15,902
+- **热度**：121.05 (#4 总榜)
+- **X 引用**：23 条提及帖子 · X 7 天总帖数: 144 · 点赞: 1,131 · 转发: 93 · 引用: 5 · 回复: 64 · 收藏: 1,601 · 曝光: 60,264
+- **GitHub 使用量**：[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · ⭐ 155,134 · Forks: 16,350
 - **来源**:
   - https://x.com/noahelhadedy/status/2125845290477306185
   - https://x.com/0xnicc0/status/2124503304889672142
@@ -39,29 +39,29 @@
   - https://x.com/alex_atoms/status/2124407298626027692
   - https://x.com/flxrnc/status/2124986371475640340
   - https://x.com/Razzshares/status/2125600349054763253
+  - https://x.com/Slonski_rt/status/2126392723775361230
   - https://x.com/mawadahali30/status/2124137684486467636
-  - https://x.com/FaridaNever/status/2125330331423125772
   - 链接: https://github.com/Leonxlnx/taste-skill · https://github.com/Nutlope/hallmark · https://github.com/anthropics/skills · https://github.com/anthropics/skills/tree/main/skills/frontend-design · https://github.com/benjitaylor/skills · https://github.com/emilkowalski/skills/tree/main/skills/emil-design-eng
-- 首次 / 最近出现: 2026-11-07T12:00:22Z / 2026-11-27T09:09:19Z (UTC)
+- 首次 / 最近出现: 2026-11-07T12:00:22Z / 2026-11-27T21:42:09Z (UTC)
 
 ## 3. Taste skill (Leonxlnx/taste-skill)
 
 - **用途**：借助参考图和浏览器，让编程智能体具备美术指导和审美。
 - **描述**：赋予编程智能体审美的技能：美术指导、参考图与浏览器。
-- **热度**：115.94 (#5 总榜)
-- **X 引用**：14 条提及帖子 · X 7 天总帖数: — · 点赞: 977 · 转发: 87 · 引用: 5 · 回复: 67 · 收藏: 1,466 · 曝光: 73,687
+- **热度**：118.04 (#5 总榜)
+- **X 引用**：18 条提及帖子 · X 7 天总帖数: — · 点赞: 1,005 · 转发: 88 · 引用: 5 · 回复: 67 · 收藏: 1,493 · 曝光: 74,591
 - **GitHub 使用量**：[Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) · ⭐ 122,261 · Forks: 8,243
 - **来源**:
   - https://x.com/noahelhadedy/status/2125845290477306185
   - https://x.com/themahis/status/2124512671915442467
   - https://x.com/0xsoul/status/2125572930654363971
   - https://x.com/IshkaOnSol/status/2124337558285152391
+  - https://x.com/nikosolenne/status/2126435653214998621
+  - https://x.com/lucass0x/status/2126433131628470695
   - https://x.com/samuelbushii/status/2126343336160055689
-  - https://x.com/codewprince/status/2124087680149627239
-  - https://x.com/fazilthekkan/status/2125545197895631136
-  - https://x.com/benzyfun/status/2125986224062058757
-  - 链接: https://github.com/Leonxlnx/taste · https://github.com/Leonxlnx/taste-skill · https://github.com/Nutlope/hallmark · https://github.com/anthropics/skills · https://github.com/anthropics/skills/tree/main/skills/frontend-design · https://github.com/emilkowalski/s
-- 首次 / 最近出现: 2026-11-06T18:25:37Z / 2026-11-27T15:52:11Z (UTC)
+  - https://x.com/lucass0x/status/2126426692063256678
+  - 链接: https://github.com/Leonxlnx/taste · https://github.com/Leonxlnx/taste-skill · https://github.com/Nutlope/hallma · https://github.com/Nutlope/hallmark · https://github.com/anthropics/ski · https://github.com/anthropics/skills
+- 首次 / 最近出现: 2026-11-06T18:25:37Z / 2026-11-27T21:59:01Z (UTC)
 
 ## 4. Emil Kowalski skills (emilkowalski/skills)
 
@@ -85,8 +85,8 @@
 
 - **用途**：让 Claude 做出的网页/界面减少“AI 味”的官方前端设计技能。
 - **描述**：Anthropic 官方技能/插件（anthropics/skills/frontend-design），Claude Code 构建页面时自动调用。
-- **热度**：109.74 (#8 总榜)
-- **X 引用**：25 条提及帖子 · X 7 天总帖数: — · 点赞: 1,548 · 转发: 129 · 引用: 7 · 回复: 87 · 收藏: 2,388 · 曝光: 145,790
+- **热度**：110.69 (#8 总榜)
+- **X 引用**：28 条提及帖子 · X 7 天总帖数: — · 点赞: 1,568 · 转发: 130 · 引用: 7 · 回复: 90 · 收藏: 2,397 · 曝光: 146,398
 - **GitHub 使用量**：—（帖子中未提供仓库）
 - **来源**:
   - https://x.com/noahelhadedy/status/2125845290477306185
@@ -98,24 +98,26 @@
   - https://x.com/itsmeloox/status/2126017852767670748
   - https://x.com/Zipopics/status/2124147037805723970
   - 链接: https://compatlas.dev/guides/ai-design-skills-for-coding-agents · https://compatlas.dev/skills · https://github.com/Leonxlnx/taste-skill · https://github.com/Remocn/remocn · https://github.com/anthropics/skills · https://github.com/anthropics/skills/tree/main/skills/frontend-design
-- 首次 / 最近出现: 2026-11-06T18:25:37Z / 2026-11-27T17:05:02Z (UTC)
+- 首次 / 最近出现: 2026-11-06T18:25:37Z / 2026-11-27T22:40:26Z (UTC)
 
 ## 6. Hallmark (Nutlope/hallmark)
 
 - **用途**：去“AI 味”的前端设计：内置 50 套主题，检测常见 AI 设计问题，可在 8 种屏宽下重设计/审查网页。
 - **描述**：适用于 Claude Code、Cursor、Codex 的反 AI 套路化设计技能。
-- **热度**：61.25 (#19 总榜)
-- **X 引用**：6 条提及帖子 · X 7 天总帖数: — · 点赞: 9 · 转发: 0 · 引用: 1 · 回复: 3 · 收藏: 7 · 曝光: 14,464
-- **GitHub 使用量**：[Nutlope/hallmark](https://github.com/Nutlope/hallmark) · ⭐ 59,504 · Forks: 3,256
+- **热度**：71.51 (#16 总榜)
+- **X 引用**：9 条提及帖子 · X 7 天总帖数: — · 点赞: 22 · 转发: 1 · 引用: 1 · 回复: 4 · 收藏: 16 · 曝光: 14,891
+- **GitHub 使用量**：[Nutlope/hallmark](https://github.com/Nutlope/hallmark) · ⭐ 62,067 · Forks: 3,409
 - **来源**:
+  - https://x.com/nikosolenne/status/2126435653214998621
   - https://x.com/samuelbushii/status/2126343336160055689
   - https://x.com/AKhomssi/status/2125330877680959912
   - https://x.com/Viho_Huangg/status/2126326822845481406
   - https://x.com/HokkabazGandalf/status/2124094155345584401
   - https://x.com/gimi_go/status/2126125215977779369
   - https://x.com/mohan_deepanshu/status/2126241952761086178
-  - 链接: https://github.com/Leonxlnx/taste-skill · https://github.com/LottieFiles/motion-design-skill · https://github.com/Nutlope/hallmark · https://github.com/anthropics/skills · https://github.com/benjitaylor/skills · https://github.com/jakubkrehel/make-interfaces-feel-better
-- 首次 / 最近出现: 2026-11-06T08:54:48Z / 2026-11-27T15:52:11Z (UTC)
+  - https://x.com/yar_claude/status/2126448590553764224
+  - 链接: https://github.com/Leonxlnx/taste · https://github.com/Leonxlnx/taste-skill · https://github.com/LottieFiles/motion-design-skill · https://github.com/Nutlope/hallma · https://github.com/Nutlope/hallmark · https://github.com/anthropics/ski
+- 首次 / 最近出现: 2026-11-06T08:54:48Z / 2026-11-27T22:50:26Z (UTC)
 
 ## 7. Huashu Design 花叔设计 (alchaincyf/huashu-design)
 

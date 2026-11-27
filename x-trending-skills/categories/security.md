@@ -11,7 +11,7 @@ Category rank: **#5** · Heat: **144.39** · Snapshot: 2026-11-27
 - **Purpose**: Lets agents reverse-engineer apps from behaviour down to native binaries; widely discussed together with defences against it.
 - **Description**: "Reverse engineer anything with agents, from app behavior down to native binaries."
 - **Heat**: 84.48 (#11 overall)
-- **X references**: 7 mention posts · X posts in 7 days: 200 · Likes: 63 · Reposts: 5 · quotes: 1 · replies: 18 · bookmarks: 66 · Impressions: 3,998
+- **X references**: 7 mention posts · X posts in 7 days: 192 · Likes: 63 · Reposts: 5 · quotes: 1 · replies: 18 · bookmarks: 66 · Impressions: 3,998
 - **GitHub usage**: [morluto/rea](https://github.com/morluto/rea) · ⭐ 474,031 · Forks: 115,590
 - **Source**:
   - https://x.com/ArchiveExplorer/status/2125282694372180094
@@ -28,8 +28,8 @@ Category rank: **#5** · Heat: **144.39** · Snapshot: 2026-11-27
 
 - **Purpose**: Multi-phase security audit where the agent that finds a vulnerability never verifies it; findings are independently proven.
 - **Description**: A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings.
-- **Heat**: 59.91 (#21 overall)
-- **X references**: 5 mention posts · X posts in 7 days: 78 · Likes: 7 · Reposts: 1 · quotes: 0 · replies: 9 · bookmarks: 3 · Impressions: 282
+- **Heat**: 59.91 (#22 overall)
+- **X references**: 5 mention posts · X posts in 7 days: 77 · Likes: 7 · Reposts: 1 · quotes: 0 · replies: 9 · bookmarks: 3 · Impressions: 282
 - **GitHub usage**: [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) · ⭐ 77,082 · Forks: 5,196
 - **Source**:
   - https://x.com/ll685998568638/status/2124140602925138158

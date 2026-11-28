@@ -2,7 +2,7 @@
 
 # 自动化与基础设施
 
-分类排名: **#9** · 热度: **53.87** · 快照日期: 2026-11-27
+分类排名: **#9** · 热度: **53.88** · 快照日期: 2026-11-28
 
 [← 返回总览](../../README.zh.md)
 
@@ -10,9 +10,9 @@
 
 - **用途**：让智能体正确使用 Gemini API/SDK。
 - **描述**：关于 Gemini API、SDK 及模型/智能体交互的技能。
-- **热度**：53.87 (#23 总榜)
+- **热度**：53.88 (#20 总榜)
 - **X 引用**：4 条提及帖子 · X 7 天总帖数: — · 点赞: 7 · 转发: 3 · 引用: 0 · 回复: 2 · 收藏: 4 · 曝光: 498
-- **GitHub 使用量**：[google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) · ⭐ 4,781 · Forks: 523
+- **GitHub 使用量**：[google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) · ⭐ 4,819 · Forks: 521
 - **来源**:
   - https://x.com/X1Kafadzhy/status/2126339767138660809
   - https://x.com/AIAgentUseCase/status/2126364910619873466

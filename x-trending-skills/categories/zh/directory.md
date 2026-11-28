@@ -2,7 +2,7 @@
 
 # 技能合集/目录/管理器
 
-分类排名: **#6** · 热度: **133.64** · 快照日期: 2026-11-27
+分类排名: **#5** · 热度: **145.18** · 快照日期: 2026-11-28
 
 [← 返回总览](../../README.zh.md)
 
@@ -10,28 +10,17 @@
 
 - **用途**：跨智能体技能安装器：npx skills add owner/repo 一键装到 Claude Code、Codex、Cursor 等。
 - **描述**：开放的智能体技能工具（npx skills）及 skills.sh 目录。
-- **热度**：113.38 (#6 总榜)
-- **X 引用**：127 条提及帖子 · X 7 天总帖数: 1,175 · 点赞: 172 · 转发: 8 · 引用: 1 · 回复: 108 · 收藏: 136 · 曝光: 15,551
+- **热度**：145.18 (#1 总榜)
+- **X 引用**：134 条提及帖子 · X 7 天总帖数: 1,286 · 点赞: 4,482 · 转发: 286 · 引用: 42 · 回复: 247 · 收藏: 4,615 · 曝光: 321,228
 - **GitHub 使用量**：[vercel-labs/skills](https://github.com/vercel-labs/skills) · ⭐ 39,511 · Forks: 3,477
 - **来源**:
+  - https://x.com/xikhar/status/2126470165609222301
+  - https://x.com/VaneAILab/status/2126627327635575200
+  - https://x.com/stringers_cn/status/2126551125113680044
+  - https://x.com/slashui/status/2126549337106755640
+  - https://x.com/LuisAngelSG8LA8/status/2126539394672984068
   - https://x.com/ChantoziQ/status/2124513984984555683
-  - https://x.com/bkdgiffug/status/2124293029779439970
-  - https://x.com/Zipopics/status/2124147037805723970
+  - https://x.com/texelrun/status/2126627817798660346
   - https://x.com/lbang_2580/status/2125907920672215442
-  - https://x.com/b1rkh0ff/status/2124178732617551936
-  - https://x.com/coreyhainesco/status/2124193395799388245
-  - https://x.com/xeveryframe/status/2125331734875021801
-  - https://x.com/octopusaia/status/2124502157311500414
-  - 链接: https://aistudio.google.com/docs/cli · https://beatra.ai/skills/voice-cloning-studio?utm_source=x&utm_medium=social&utm_campaign=20261125_x_voice_cloning_studio_w2 · https://beatra.ai/skills/voice-cloning-studio?utm_source=x&utm_medium=social&utm_campaign=20261126_x_voice_cloning_studio_w2 · https://better-auth.com/pricing · https://claude.com/plugins/claude-code-setup · https://clerk.com/docs/guides/ai/skills
-- 首次 / 最近出现: 2026-11-06T08:54:48Z / 2026-11-27T23:05:43Z (UTC)
-
-## 2. awesome-claude-skills (ComposioHQ)
-
-- **用途**：精选 Claude Skills、资源与工具清单。
-- **描述**：精选 Claude 技能清单（1000+ 条）。
-- **热度**：20.26 (#27 总榜)
-- **X 引用**：1 条提及帖子 · X 7 天总帖数: — · 点赞: 0 · 转发: 0 · 引用: 0 · 回复: 0 · 收藏: 0 · 曝光: 95
-- **GitHub 使用量**：[ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) · ⭐ 80,453 · Forks: 9,925
-- **来源**:
-  - https://x.com/Marcelohol2k/status/2124168941438144603
-- 首次 / 最近出现: 2026-11-07T18:44:20Z / 2026-11-21T15:51:55Z (UTC)
+  - 链接: https://aistudio.google.com/docs/cli · https://beatra.ai/skills/voice-cloning-studio?utm_source=x&utm_medium=social&utm_campaign=20261125_x_voice_cloning_studio_w2 · https://beatra.ai/skills/voice-cloning-studio?utm_source=x&utm_medium=social&utm_campaign=20261126_x_voice_cloning_studio_w2 · https://better-auth.com/pricing · https://claude.com/plugins/claude-code-setup · https://clerk.com/pricing
+- 首次 / 最近出现: 2026-11-06T08:54:48Z / 2026-11-28T20:45:17Z (UTC)

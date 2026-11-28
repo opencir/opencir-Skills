@@ -2,7 +2,7 @@
 
 # Auditoría de seguridad e ingeniería inversa
 
-Puesto de la categoría: **#5** · Popularidad: **144.39** · Instantánea: 2026-11-27
+Puesto de la categoría: **#7** · Popularidad: **127.10** · Instantánea: 2026-11-28
 
 [← Volver al resumen](../../README.es.md)
 
@@ -10,15 +10,14 @@ Puesto de la categoría: **#5** · Popularidad: **144.39** · Instantánea: 2026
 
 - **Uso**: Permite a los agentes hacer ingeniería inversa de aplicaciones, desde su comportamiento hasta los binarios nativos; se comenta a menudo junto con cómo defenderse de ella.
 - **Descripción**: «Ingeniería inversa de cualquier cosa con agentes, desde el comportamiento de la app hasta los binarios nativos.»
-- **Popularidad**: 84.48 (#11 general)
-- **Referencias en X**: 7 posts que la mencionan · posts en X en 7 días: 192 · Me gusta: 63 · Reposts: 5 · citas: 1 · respuestas: 18 · guardados: 66 · Impresiones: 3,998
-- **Uso en GitHub**: [morluto/rea](https://github.com/morluto/rea) · ⭐ 474,031 · Forks: 115,590
+- **Popularidad**: 83.43 (#11 general)
+- **Referencias en X**: 6 posts que la mencionan · posts en X en 7 días: 201 · Me gusta: 63 · Reposts: 5 · citas: 1 · respuestas: 18 · guardados: 66 · Impresiones: 3,910
+- **Uso en GitHub**: [morluto/rea](https://github.com/morluto/rea) · ⭐ 482,161 · Forks: 117,016
 - **Fuente**:
   - https://x.com/ArchiveExplorer/status/2125282694372180094
   - https://x.com/0xWroomie/status/2124927027350233253
   - https://x.com/BkashJosi/status/2125289406634631263
   - https://x.com/u_need_coffee/status/2126229888214667526
-  - https://x.com/goodailist/status/2124126442808361010
   - https://x.com/GaoDalie_AI/status/2124561103166246982
   - https://x.com/Statik_Kill/status/2125360553245950123
   - Enlaces: https://github.com/GoogleChrome/modern-web-guidance · https://github.com/morluto/rea
@@ -28,11 +27,10 @@ Puesto de la categoría: **#5** · Popularidad: **144.39** · Instantánea: 2026
 
 - **Uso**: Auditoría de seguridad en varias fases en la que el agente que encuentra una vulnerabilidad nunca la verifica; cada hallazgo se demuestra de forma independiente.
 - **Descripción**: Skill para agentes de programación que realiza auditorías de seguridad en varias fases, con hallazgos verificados de forma independiente y legibles por máquina.
-- **Popularidad**: 59.91 (#22 general)
-- **Referencias en X**: 5 posts que la mencionan · posts en X en 7 días: 77 · Me gusta: 7 · Reposts: 1 · citas: 0 · respuestas: 9 · guardados: 3 · Impresiones: 282
-- **Uso en GitHub**: [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) · ⭐ 77,082 · Forks: 5,196
+- **Popularidad**: 43.67 (#25 general)
+- **Referencias en X**: 4 posts que la mencionan · posts en X en 7 días: 74 · Me gusta: 2 · Reposts: 0 · citas: 0 · respuestas: 2 · guardados: 0 · Impresiones: 83
+- **Uso en GitHub**: [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) · ⭐ 79,623 · Forks: 5,402
 - **Fuente**:
-  - https://x.com/ll685998568638/status/2124140602925138158
   - https://x.com/DaDw26/status/2126354614207304066
   - https://x.com/kurochenko/status/2125864127469920347
   - https://x.com/davidd_ai/status/2124992336941969844

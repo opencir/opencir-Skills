@@ -2,7 +2,7 @@
 
 # Web data & research
 
-Category rank: **#4** · Heat: **176.72** · Snapshot: 2026-11-27
+Category rank: **#4** · Heat: **153.92** · Snapshot: 2026-11-28
 
 [← Back to overview](../README.md)
 
@@ -10,7 +10,7 @@ Category rank: **#4** · Heat: **176.72** · Snapshot: 2026-11-27
 
 - **Purpose**: Gives agents search and scrape tools through the Oxylabs Web API.
 - **Description**: Claude Code plugin and agent skills for the Oxylabs Web API.
-- **Heat**: 73.46 (#15 overall)
+- **Heat**: 73.46 (#17 overall)
 - **X references**: 4 mention posts · X posts in 7 days: — · Likes: 112 · Reposts: 70 · quotes: 0 · replies: 31 · bookmarks: 14 · Impressions: 3,848
 - **GitHub usage**: [oxylabs/web-api-skills](https://github.com/oxylabs/web-api-skills) · ⭐ 15 · Forks: 1
 - **Source**:
@@ -25,11 +25,10 @@ Category rank: **#4** · Heat: **176.72** · Snapshot: 2026-11-27
 
 - **Purpose**: Turns live web pages into clean text/data an agent can use (scrape, crawl, search).
 - **Description**: Web-data library with agent skill and MCP server integrations.
-- **Heat**: 65.19 (#19 overall)
-- **X references**: 6 mention posts · X posts in 7 days: 138 · Likes: 8 · Reposts: 1 · quotes: 0 · replies: 13 · bookmarks: 5 · Impressions: 833
-- **GitHub usage**: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 206,995 · Forks: 10,814
+- **Heat**: 44.18 (#24 overall)
+- **X references**: 5 mention posts · X posts in 7 days: 141 · Likes: 1 · Reposts: 0 · quotes: 0 · replies: 2 · bookmarks: 0 · Impressions: 111
+- **GitHub usage**: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 212,273 · Forks: 11,222
 - **Source**:
-  - https://x.com/aiwaremax/status/2124352325305446618
   - https://x.com/flexitube/status/2126048605391790383
   - https://x.com/flexitube/status/2124961231169798652
   - https://x.com/yaro360/status/2125363954541035803
@@ -42,12 +41,11 @@ Category rank: **#4** · Heat: **176.72** · Snapshot: 2026-11-27
 
 - **Purpose**: Browser automation CLI + skills so agents can operate real web pages.
 - **Description**: Browser automation CLI for AI agents with version-matched skills.
-- **Heat**: 38.07 (#26 overall)
-- **X references**: 4 mention posts · X posts in 7 days: — · Likes: 1 · Reposts: 0 · quotes: 0 · replies: 1 · bookmarks: 0 · Impressions: 137
-- **GitHub usage**: [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) · ⭐ 54,293 · Forks: 3,783
+- **Heat**: 36.28 (#26 overall)
+- **X references**: 3 mention posts · X posts in 7 days: — · Likes: 1 · Reposts: 0 · quotes: 0 · replies: 1 · bookmarks: 0 · Impressions: 125
+- **GitHub usage**: [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) · ⭐ 54,463 · Forks: 3,791
 - **Source**:
   - https://x.com/lbang_2580/status/2125909735626997989
-  - https://x.com/YunaElira/status/2124095369172975813
   - https://x.com/ViralBurnerPro/status/2125274169688371616
   - https://x.com/rishabhxAi/status/2126409349107220793
   - Links: https://github.com/D4Vinci/Scrapling · https://github.com/HKUDS/CLI-Anything · https://github.com/firecrawl/firecrawl · https://github.com/jingyaogong/minimind · https://github.com/obra/superpowers · https://github.com/thedotmack/claude-mem

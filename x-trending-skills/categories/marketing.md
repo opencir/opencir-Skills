@@ -2,7 +2,7 @@
 
 # Marketing & growth
 
-Category rank: **#8** · Heat: **124.63** · Snapshot: 2026-11-28
+Category rank: **#8** · Heat: **124.64** · Snapshot: 2026-11-29
 
 [← Back to overview](../README.md)
 
@@ -10,9 +10,9 @@ Category rank: **#8** · Heat: **124.63** · Snapshot: 2026-11-28
 
 - **Purpose**: CRO, copywriting, SEO, analytics and growth skills for agents.
 - **Description**: Marketing skills for Claude Code and AI agents.
-- **Heat**: 108.07 (#9 overall)
+- **Heat**: 108.08 (#9 overall)
 - **X references**: 6 mention posts · X posts in 7 days: — · Likes: 764 · Reposts: 218 · quotes: 10 · replies: 8 · bookmarks: 1,227 · Impressions: 41,620
-- **GitHub usage**: [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · ⭐ 62,994 · Forks: 9,200
+- **GitHub usage**: [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · ⭐ 63,419 · Forks: 9,256
 - **Source**:
   - https://x.com/feednote_X/status/2126045241983783364
   - https://x.com/iHamadFahad7/status/2126617350728257869

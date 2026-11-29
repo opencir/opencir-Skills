@@ -2,7 +2,7 @@
 
 # Marketing y crecimiento
 
-Puesto de la categoría: **#8** · Popularidad: **124.63** · Instantánea: 2026-11-28
+Puesto de la categoría: **#8** · Popularidad: **124.64** · Instantánea: 2026-11-29
 
 [← Volver al resumen](../../README.es.md)
 
@@ -10,9 +10,9 @@ Puesto de la categoría: **#8** · Popularidad: **124.63** · Instantánea: 2026
 
 - **Uso**: Skills de optimización de conversión (CRO), redacción publicitaria, SEO, analítica y crecimiento para agentes.
 - **Descripción**: Skills de marketing para Claude Code y agentes de IA.
-- **Popularidad**: 108.07 (#9 general)
+- **Popularidad**: 108.08 (#9 general)
 - **Referencias en X**: 6 posts que la mencionan · posts en X en 7 días: — · Me gusta: 764 · Reposts: 218 · citas: 10 · respuestas: 8 · guardados: 1,227 · Impresiones: 41,620
-- **Uso en GitHub**: [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · ⭐ 62,994 · Forks: 9,200
+- **Uso en GitHub**: [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · ⭐ 63,419 · Forks: 9,256
 - **Fuente**:
   - https://x.com/feednote_X/status/2126045241983783364
   - https://x.com/iHamadFahad7/status/2126617350728257869

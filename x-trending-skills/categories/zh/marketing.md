@@ -2,7 +2,7 @@
 
 # 营销与增长
 
-分类排名: **#8** · 热度: **124.63** · 快照日期: 2026-11-28
+分类排名: **#8** · 热度: **124.64** · 快照日期: 2026-11-29
 
 [← 返回总览](../../README.zh.md)
 
@@ -10,9 +10,9 @@
 
 - **用途**：转化率优化、文案、SEO、数据分析和增长类技能。
 - **描述**：面向 Claude Code 和 AI 智能体的营销技能。
-- **热度**：108.07 (#9 总榜)
+- **热度**：108.08 (#9 总榜)
 - **X 引用**：6 条提及帖子 · X 7 天总帖数: — · 点赞: 764 · 转发: 218 · 引用: 10 · 回复: 8 · 收藏: 1,227 · 曝光: 41,620
-- **GitHub 使用量**：[coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · ⭐ 62,994 · Forks: 9,200
+- **GitHub 使用量**：[coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · ⭐ 63,419 · Forks: 9,256
 - **来源**:
   - https://x.com/feednote_X/status/2126045241983783364
   - https://x.com/iHamadFahad7/status/2126617350728257869

@@ -2,7 +2,7 @@
 
 # Web data & research
 
-Category rank: **#4** · Heat: **164.10** · Snapshot: 2026-11-29
+Category rank: **#5** · Heat: **162.64** · Snapshot: 2026-11-30
 
 [← Back to overview](../README.md)
 
@@ -25,8 +25,8 @@ Category rank: **#4** · Heat: **164.10** · Snapshot: 2026-11-29
 
 - **Purpose**: Browser automation CLI + skills so agents can operate real web pages.
 - **Description**: Browser automation CLI for AI agents with version-matched skills.
-- **Heat**: 46.46 (#22 overall)
-- **X references**: 5 mention posts · X posts in 7 days: — · Likes: 2 · Reposts: 0 · quotes: 0 · replies: 3 · bookmarks: 0 · Impressions: 227
+- **Heat**: 46.46 (#23 overall)
+- **X references**: 5 mention posts · X posts in 7 days: — · Likes: 2 · Reposts: 0 · quotes: 0 · replies: 3 · bookmarks: 0 · Impressions: 264
 - **GitHub usage**: [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) · ⭐ 54,640 · Forks: 3,810
 - **Source**:
   - https://x.com/lbang_2580/status/2125909735626997989
@@ -41,14 +41,13 @@ Category rank: **#4** · Heat: **164.10** · Snapshot: 2026-11-29
 
 - **Purpose**: Turns live web pages into clean text/data an agent can use (scrape, crawl, search).
 - **Description**: Web-data library with agent skill and MCP server integrations.
-- **Heat**: 44.18 (#25 overall)
-- **X references**: 5 mention posts · X posts in 7 days: 134 · Likes: 1 · Reposts: 0 · quotes: 0 · replies: 2 · bookmarks: 0 · Impressions: 111
+- **Heat**: 42.72 (#26 overall)
+- **X references**: 4 mention posts · X posts in 7 days: 133 · Likes: 1 · Reposts: 0 · quotes: 0 · replies: 2 · bookmarks: 0 · Impressions: 85
 - **GitHub usage**: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 212,931 · Forks: 11,310
 - **Source**:
   - https://x.com/flexitube/status/2126048605391790383
-  - https://x.com/flexitube/status/2124961231169798652
   - https://x.com/yaro360/status/2125363954541035803
   - https://x.com/yaro360/status/2126386845529289202
   - https://x.com/rishabhxAi/status/2126409349107220793
-  - Links: https://github.com/D4Vinci/Scrapling · https://github.com/HKUDS/CLI-Anything · https://github.com/XiaoYouChR/Ghost-Downloader-3 · https://github.com/elementalsouls/Claude-BugHunter · https://github.com/firecrawl/firecrawl · https://github.com/jingyaogong/minimind
+  - Links: https://github.com/D4Vinci/Scrapling · https://github.com/HKUDS/CLI-Anything · https://github.com/elementalsouls/Claude-BugHunter · https://github.com/firecrawl/firecrawl · https://github.com/jingyaogong/minimind · https://github.com/mvanhorn/last30days-skill
 - First / last seen: 2026-11-08T03:15:00Z / 2026-11-27T20:14:30Z (UTC)

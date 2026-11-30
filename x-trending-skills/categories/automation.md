@@ -2,7 +2,7 @@
 
 # Automation & infrastructure
 
-Category rank: **#9** · Heat: **53.91** · Snapshot: 2026-11-29
+Category rank: **#9** · Heat: **53.91** · Snapshot: 2026-11-30
 
 [← Back to overview](../README.md)
 

@@ -2,7 +2,7 @@
 
 # Automatisation et infrastructure
 
-Rang de la catégorie: **#9** · Popularité: **53.91** · Instantané: 2026-11-29
+Rang de la catégorie: **#9** · Popularité: **53.91** · Instantané: 2026-11-30
 
 [← Retour à la vue d'ensemble](../../README.fr.md)
 

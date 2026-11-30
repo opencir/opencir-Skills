@@ -2,7 +2,7 @@
 
 # Données web et recherche
 
-Rang de la catégorie: **#4** · Popularité: **164.10** · Instantané: 2026-11-29
+Rang de la catégorie: **#5** · Popularité: **162.64** · Instantané: 2026-11-30
 
 [← Retour à la vue d'ensemble](../../README.fr.md)
 
@@ -25,8 +25,8 @@ Rang de la catégorie: **#4** · Popularité: **164.10** · Instantané: 2026-11
 
 - **Usage**: CLI d'automatisation de navigateur + skills pour que les agents puissent piloter de vraies pages web.
 - **Description**: CLI d'automatisation de navigateur pour agents IA, avec des skills alignés sur chaque version.
-- **Popularité**: 46.46 (#22 général)
-- **Références X**: 5 posts mentionnant · posts X sur 7 jours: — · J'aime: 2 · Reposts: 0 · citations: 0 · réponses: 3 · signets: 0 · Impressions: 227
+- **Popularité**: 46.46 (#23 général)
+- **Références X**: 5 posts mentionnant · posts X sur 7 jours: — · J'aime: 2 · Reposts: 0 · citations: 0 · réponses: 3 · signets: 0 · Impressions: 264
 - **Usage GitHub**: [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) · ⭐ 54,640 · Forks: 3,810
 - **Source**:
   - https://x.com/lbang_2580/status/2125909735626997989
@@ -41,14 +41,13 @@ Rang de la catégorie: **#4** · Popularité: **164.10** · Instantané: 2026-11
 
 - **Usage**: Transforme des pages web en direct en texte et données propres exploitables par un agent (scraping, crawl, recherche).
 - **Description**: Bibliothèque de données web avec intégrations skill pour agents et serveur MCP.
-- **Popularité**: 44.18 (#25 général)
-- **Références X**: 5 posts mentionnant · posts X sur 7 jours: 134 · J'aime: 1 · Reposts: 0 · citations: 0 · réponses: 2 · signets: 0 · Impressions: 111
+- **Popularité**: 42.72 (#26 général)
+- **Références X**: 4 posts mentionnant · posts X sur 7 jours: 133 · J'aime: 1 · Reposts: 0 · citations: 0 · réponses: 2 · signets: 0 · Impressions: 85
 - **Usage GitHub**: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 212,931 · Forks: 11,310
 - **Source**:
   - https://x.com/flexitube/status/2126048605391790383
-  - https://x.com/flexitube/status/2124961231169798652
   - https://x.com/yaro360/status/2125363954541035803
   - https://x.com/yaro360/status/2126386845529289202
   - https://x.com/rishabhxAi/status/2126409349107220793
-  - Liens: https://github.com/D4Vinci/Scrapling · https://github.com/HKUDS/CLI-Anything · https://github.com/XiaoYouChR/Ghost-Downloader-3 · https://github.com/elementalsouls/Claude-BugHunter · https://github.com/firecrawl/firecrawl · https://github.com/jingyaogong/minimind
+  - Liens: https://github.com/D4Vinci/Scrapling · https://github.com/HKUDS/CLI-Anything · https://github.com/elementalsouls/Claude-BugHunter · https://github.com/firecrawl/firecrawl · https://github.com/jingyaogong/minimind · https://github.com/mvanhorn/last30days-skill
 - Première / dernière apparition: 2026-11-08T03:15:00Z / 2026-11-27T20:14:30Z (UTC)

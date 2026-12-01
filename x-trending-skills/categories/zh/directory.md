@@ -2,7 +2,7 @@
 
 # 技能合集/目录/管理器
 
-分类排名: **#4** · 热度: **176.13** · 快照日期: 2026-11-30
+分类排名: **#3** · 热度: **278.74** · 快照日期: 2026-12-01
 
 [← 返回总览](../../README.zh.md)
 
@@ -10,8 +10,8 @@
 
 - **用途**：跨智能体技能安装器：npx skills add owner/repo 一键装到 Claude Code、Codex、Cursor 等。
 - **描述**：开放的智能体技能工具（npx skills）及 skills.sh 目录。
-- **热度**：145.69 (#1 总榜)
-- **X 引用**：140 条提及帖子 · X 7 天总帖数: 1,304 · 点赞: 4,511 · 转发: 289 · 引用: 43 · 回复: 260 · 收藏: 4,666 · 曝光: 321,455
+- **热度**：146.15 (#1 总榜)
+- **X 引用**：147 条提及帖子 · X 7 天总帖数: 1,376 · 点赞: 4,538 · 转发: 290 · 引用: 44 · 回复: 255 · 收藏: 4,715 · 曝光: 325,040
 - **GitHub 使用量**：[vercel-labs/skills](https://github.com/vercel-labs/skills) · ⭐ 41,393 · Forks: 3,686
 - **来源**:
   - https://x.com/xikhar/status/2126470165609222301
@@ -21,19 +21,46 @@
   - https://x.com/slashui/status/2126549337106755640
   - https://x.com/LuisAngelSG8LA8/status/2126539394672984068
   - https://x.com/texelrun/status/2126627817798660346
-  - https://x.com/lbang_2580/status/2125907920672215442
-  - 链接: https://aistudio.google.com/docs/cli · https://beatra.ai/skills/voice-cloning-studio?utm_source=x&utm_medium=social&utm_campaign=20261125_x_voice_cloning_studio_w2 · https://beatra.ai/skills/voice-cloning-studio?utm_source=x&utm_medium=social&utm_campaign=20261126_x_voice_cloning_studio_w2 · https://better-auth.com/pricing · https://claude.com/plugins/claude-code-setup · https://clerk.com/pricing
-- 首次 / 最近出现: 2026-11-06T08:54:48Z / 2026-11-30T21:30:12Z (UTC)
+  - https://x.com/Jimosax/status/2127763631140184408
+  - 链接: https://Dev.to · https://aistudio.google.com/docs/cli · https://aistudio.google.com/learn/rebuilding-the-gemini-api-docs-for-agents · https://beatra.ai/skills/voice-cloning-studio?utm_source=x&utm_medium=social&utm_campaign=20261126_x_voice_cloning_studio_w2 · https://better-auth.com/pricing · https://claudemarketplaces.com/
+- 首次 / 最近出现: 2026-11-06T08:54:48Z / 2026-12-01T22:53:57Z (UTC)
 
-## 2. awesome-claude-skills (ComposioHQ)
+## 2. Skill managers (Skills Hub / Prism)
+
+- **用途**：技能只装一次，统一管理后分发/链接到各个智能体的 skills 目录。
+- **描述**：桌面/CLI 管理器，在 ~/.skillshub 或 ~/.agents/skills 保留一份，供 Claude Code、Codex、Cursor、OpenCode 共用。
+- **热度**：53.58 (#21 总榜)
+- **X 引用**：3 条提及帖子 · X 7 天总帖数: — · 点赞: 25 · 转发: 6 · 引用: 0 · 回复: 6 · 收藏: 26 · 曝光: 2,149
+- **GitHub 使用量**：—（帖子中未提供仓库）
+- **来源**:
+  - https://x.com/hexobuilds/status/2127850304049979551
+  - https://x.com/bkdgiffug/status/2127570122793533636
+  - https://x.com/yang3izc/status/2127894383802659045
+- 首次 / 最近出现: 2026-11-07T08:11:00Z / 2026-12-01T22:35:30Z (UTC)
+
+## 3. awesome-claude-skills (ComposioHQ)
 
 - **用途**：精选 Claude Skills、资源与工具清单。
 - **描述**：精选 Claude 技能清单（1000+ 条）。
-- **热度**：30.44 (#28 总榜)
-- **X 引用**：2 条提及帖子 · X 7 天总帖数: — · 点赞: 0 · 转发: 0 · 引用: 0 · 回复: 1 · 收藏: 0 · 曝光: 4
+- **热度**：41.46 (#27 总榜)
+- **X 引用**：4 条提及帖子 · X 7 天总帖数: — · 点赞: 0 · 转发: 0 · 引用: 0 · 回复: 3 · 收藏: 0 · 曝光: 49
 - **GitHub 使用量**：[ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) · ⭐ 80,453 · Forks: 9,925
 - **来源**:
   - https://x.com/DailyAIObserver/status/2127254946773192704
   - https://x.com/m3RbZWPvbW86429/status/2127343428375888024
+  - https://x.com/0xzouzou/status/2127609884678168697
+  - https://x.com/AlexTselegidis/status/2127718531743494601
   - 链接: https://github.com/ComposioHQ/awesome-claude-skills · https://github.com/coreyhaines31/marketingskills
-- 首次 / 最近出现: 2026-11-07T18:44:20Z / 2026-11-30T10:06:12Z (UTC)
+- 首次 / 最近出现: 2026-11-07T18:44:20Z / 2026-12-01T10:56:43Z (UTC)
+
+## 4. Agentic Awesome Skills (sickn33, 2,955+ skills)
+
+- **用途**：超大技能合集，覆盖开发、安全、SEO、SQL、数据、科研、商业等。
+- **描述**：2955+ 个可复用技能，支持 Claude Code、Codex、Cursor、Gemini CLI。
+- **热度**：37.55 (#30 总榜)
+- **X 引用**：1 条提及帖子 · X 7 天总帖数: 20 · 点赞: 3 · 转发: 0 · 引用: 0 · 回复: 2 · 收藏: 0 · 曝光: 191
+- **GitHub 使用量**：[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) · ⭐ 49,711 · Forks: 7,191
+- **来源**:
+  - https://x.com/0xzouzou/status/2127696711669915961
+  - 链接: https://github.com/sickn33/agentic-awesome-skills
+- 首次 / 最近出现: 2026-11-08T09:46:57Z / 2026-12-01T09:30:01Z (UTC)

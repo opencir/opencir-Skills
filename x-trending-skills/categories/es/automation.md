@@ -2,7 +2,7 @@
 
 # Automatización e infraestructura
 
-Puesto de la categoría: **#9** · Popularidad: **53.91** · Instantánea: 2026-11-30
+Puesto de la categoría: **#9** · Popularidad: **55.37** · Instantánea: 2026-12-01
 
 [← Volver al resumen](../../README.es.md)
 
@@ -10,13 +10,14 @@ Puesto de la categoría: **#9** · Popularidad: **53.91** · Instantánea: 2026-
 
 - **Uso**: Enseña a los agentes a usar correctamente la API y el SDK de Gemini.
 - **Descripción**: Skills para la API de Gemini, el SDK y las interacciones entre modelo y agente.
-- **Popularidad**: 53.91 (#20 general)
-- **Referencias en X**: 4 posts que la mencionan · posts en X en 7 días: — · Me gusta: 7 · Reposts: 3 · citas: 0 · respuestas: 2 · guardados: 4 · Impresiones: 498
+- **Popularidad**: 55.37 (#20 general)
+- **Referencias en X**: 5 posts que la mencionan · posts en X en 7 días: — · Me gusta: 7 · Reposts: 3 · citas: 0 · respuestas: 2 · guardados: 4 · Impresiones: 499
 - **Uso en GitHub**: [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) · ⭐ 4,925 · Forks: 539
 - **Fuente**:
   - https://x.com/X1Kafadzhy/status/2126339767138660809
   - https://x.com/AIAgentUseCase/status/2126364910619873466
   - https://x.com/ItsvectorX/status/2126276662514127161
   - https://x.com/grok/status/2126374885391831118
-  - Enlaces: https://aistudio.google.com/docs/cli · https://raw.githubusercontent.com/google-gemini/gemini-api-cli/main/scripts/install.sh
-- Primera / última aparición: 2026-11-10T08:30:16Z / 2026-11-27T17:57:33Z (UTC)
+  - https://x.com/rakuraku2ai/status/2127701699620139108
+  - Enlaces: https://aistudio.google.com/docs/cli · https://aistudio.google.com/learn/rebuilding-the-gemini-api-docs-for-agents · https://gemini-api-docs-mcp.dev · https://gemini-api-docs-mcp.dev/ · https://github.com/google-gemini/gemini-skills · https://raw.githubusercontent.com/google-gemini/gemini-api-cli/main/scripts/install.sh
+- Primera / última aparición: 2026-11-10T08:30:16Z / 2026-12-01T09:49:50Z (UTC)

@@ -2,7 +2,7 @@
 
 # 视频/图像/多媒体创作
 
-分类排名: **#3** · 热度: **282.55** · 快照日期: 2026-11-30
+分类排名: **#4** · 热度: **247.02** · 快照日期: 2026-12-01
 
 [← 返回总览](../../README.zh.md)
 
@@ -25,34 +25,31 @@
 
 - **用途**：通过 42 个 FFmpeg 工具让编程智能体在本地剪辑视频。
 - **描述**：面向编程智能体的本地视频编辑器，带机器可读接口。
-- **热度**：79.72 (#14 总榜)
-- **X 引用**：11 条提及帖子 · X 7 天总帖数: — · 点赞: 58 · 转发: 4 · 引用: 0 · 回复: 17 · 收藏: 32 · 曝光: 48,771
+- **热度**：76.23 (#14 总榜)
+- **X 引用**：8 条提及帖子 · X 7 天总帖数: — · 点赞: 51 · 转发: 4 · 引用: 0 · 回复: 13 · 收藏: 30 · 曝光: 48,334
 - **GitHub 使用量**：[kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) · ⭐ 12,629 · Forks: 1,034
 - **来源**:
   - https://x.com/RoundtableSpace/status/2125790397137932624
-  - https://x.com/RichardJiang04/status/2125449281112785115
   - https://x.com/YilmazcimUyar/status/2125858991813341499
   - https://x.com/MarcusLee0619/status/2126452257709306088
-  - https://x.com/opensourcelab9/status/2125358803428487413
   - https://x.com/netkreatives/status/2126346627526832541
   - https://x.com/facaishijia/status/2126448985233817934
-  - https://x.com/kelvin2070156/status/2125334918372704428
+  - https://x.com/Market4App/status/2125919153009594383
+  - https://x.com/zhnglyng385641/status/2126451457704812730
+  - https://x.com/triedfirst/status/2127801178490831035
   - 链接: https://github.com/kajisho5/ffmpeg-skill
-- 首次 / 最近出现: 2026-11-12T01:56:30Z / 2026-11-27T23:05:00Z (UTC)
+- 首次 / 最近出现: 2026-11-12T01:56:30Z / 2026-12-01T16:25:08Z (UTC)
 
 ## 3. Remotion skills (remotion-dev/skills & community Remotion skills)
 
 - **用途**：让智能体用 Remotion（React 视频框架）程序化制作视频。
 - **描述**：Remotion 官方 Agent Skills 及 X 上分享的社区 Remotion 技能。
-- **热度**：71.75 (#18 总榜)
-- **X 引用**：6 条提及帖子 · X 7 天总帖数: — · 点赞: 26 · 转发: 4 · 引用: 1 · 回复: 2 · 收藏: 45 · 曝光: 1,902
+- **热度**：45.87 (#24 总榜)
+- **X 引用**：3 条提及帖子 · X 7 天总帖数: — · 点赞: 3 · 转发: 0 · 引用: 0 · 回复: 2 · 收藏: 4 · 曝光: 603
 - **GitHub 使用量**：[remotion-dev/skills](https://github.com/remotion-dev/skills) · ⭐ 8,270 · Forks: 919
 - **来源**:
-  - https://x.com/renproton/status/2125337633593422101
   - https://x.com/alex_verem/status/2127139460005728560
   - https://x.com/alex_verem/status/2127139518725955756
-  - https://x.com/0xSynapz/status/2125294772059361691
-  - https://x.com/drops609/status/2125320760776339705
   - https://x.com/LauraHall18887/status/2127099568148103533
   - 链接: https://github.com/JDhruv14/line-art-animation · https://github.com/fahniazz/claude-shorts-skills · https://github.com/remotion-dev/skills
 - 首次 / 最近出现: 2026-11-11T12:09:52Z / 2026-11-29T20:35:56Z (UTC)
@@ -61,11 +58,10 @@
 
 - **用途**：在编程智能体中生成图片和视频（商品图、品牌套件、视频）。
 - **描述**：Higgsfield 为 Claude Code、Cursor、Codex 提供的技能。
-- **热度**：45.10 (#25 总榜)
-- **X 引用**：5 条提及帖子 · X 7 天总帖数: — · 点赞: 4 · 转发: 0 · 引用: 0 · 回复: 2 · 收藏: 1 · 曝光: 125
+- **热度**：38.94 (#28 总榜)
+- **X 引用**：4 条提及帖子 · X 7 天总帖数: — · 点赞: 1 · 转发: 0 · 引用: 0 · 回复: 2 · 收藏: 1 · 曝光: 42
 - **GitHub 使用量**：[higgsfield-ai/skills](https://github.com/higgsfield-ai/skills) · ⭐ 2,100 · Forks: 373
 - **来源**:
-  - https://x.com/whatsjohn_/status/2125349119615176891
   - https://x.com/ImSamHorton/status/2126360878266359910
   - https://x.com/ImSamHorton/status/2126360936969859364
   - https://x.com/higgsfield_ai/status/2126372641158357039

@@ -2,7 +2,7 @@
 
 # Automatisation et infrastructure
 
-Rang de la catégorie: **#9** · Popularité: **55.37** · Instantané: 2026-12-01
+Rang de la catégorie: **#9** · Popularité: **55.37** · Instantané: 2026-12-02
 
 [← Retour à la vue d'ensemble](../../README.fr.md)
 
@@ -10,7 +10,7 @@ Rang de la catégorie: **#9** · Popularité: **55.37** · Instantané: 2026-12-
 
 - **Usage**: Apprend aux agents à utiliser correctement l'API et le SDK Gemini.
 - **Description**: Skills pour l'API Gemini, le SDK et les interactions modèle/agent.
-- **Popularité**: 55.37 (#20 général)
+- **Popularité**: 55.37 (#19 général)
 - **Références X**: 5 posts mentionnant · posts X sur 7 jours: — · J'aime: 7 · Reposts: 3 · citations: 0 · réponses: 2 · signets: 4 · Impressions: 499
 - **Usage GitHub**: [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) · ⭐ 4,925 · Forks: 539
 - **Source**:

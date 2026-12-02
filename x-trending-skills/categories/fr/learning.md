@@ -2,7 +2,7 @@
 
 # Apprentissage et transformation de savoirs en skills
 
-Rang de la catégorie: **#10** · Popularité: **5.55** · Instantané: 2026-12-01
+Rang de la catégorie: **#10** · Popularité: **5.55** · Instantané: 2026-12-02
 
 [← Retour à la vue d'ensemble](../../README.fr.md)
 

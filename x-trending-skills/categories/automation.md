@@ -2,7 +2,7 @@
 
 # Automation & infrastructure
 
-Category rank: **#9** · Heat: **55.37** · Snapshot: 2026-12-01
+Category rank: **#9** · Heat: **55.37** · Snapshot: 2026-12-02
 
 [← Back to overview](../README.md)
 
@@ -10,7 +10,7 @@ Category rank: **#9** · Heat: **55.37** · Snapshot: 2026-12-01
 
 - **Purpose**: Teaches agents to use the Gemini API/SDK correctly.
 - **Description**: Skills for the Gemini API, SDK and model/agent interactions.
-- **Heat**: 55.37 (#20 overall)
+- **Heat**: 55.37 (#19 overall)
 - **X references**: 5 mention posts · X posts in 7 days: — · Likes: 7 · Reposts: 3 · quotes: 0 · replies: 2 · bookmarks: 4 · Impressions: 499
 - **GitHub usage**: [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) · ⭐ 4,925 · Forks: 539
 - **Source**:

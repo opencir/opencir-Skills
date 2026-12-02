@@ -2,25 +2,11 @@
 
 # Web data & research
 
-Category rank: **#5** · Heat: **154.61** · Snapshot: 2026-12-01
+Category rank: **#8** · Heat: **92.23** · Snapshot: 2026-12-02
 
 [← Back to overview](../README.md)
 
-## 1. Oxylabs web-api-skills
-
-- **Purpose**: Gives agents search and scrape tools through the Oxylabs Web API.
-- **Description**: Claude Code plugin and agent skills for the Oxylabs Web API.
-- **Heat**: 71.54 (#15 overall)
-- **X references**: 3 mention posts · X posts in 7 days: — · Likes: 111 · Reposts: 69 · quotes: 0 · replies: 31 · bookmarks: 13 · Impressions: 3,636
-- **GitHub usage**: [oxylabs/web-api-skills](https://github.com/oxylabs/web-api-skills) · ⭐ 15 · Forks: 1
-- **Source**:
-  - https://x.com/Hey_GraceWilson/status/2125817966482931960
-  - https://x.com/Tech_Naomi_Ai/status/2125819598775935366
-  - https://x.com/Alex_Logan006/status/2126200598299353379
-  - Links: https://github.com/oxylabs/web-ap · https://github.com/oxylabs/web-api-skills
-- First / last seen: 2026-11-06T21:44:01Z / 2026-11-27T06:25:00Z (UTC)
-
-## 2. agent-browser (vercel-labs)
+## 1. agent-browser (vercel-labs)
 
 - **Purpose**: Browser automation CLI + skills so agents can operate real web pages.
 - **Description**: Browser automation CLI for AI agents with version-matched skills.
@@ -35,12 +21,12 @@ Category rank: **#5** · Heat: **154.61** · Snapshot: 2026-12-01
   - Links: https://github.com/D4Vinci/Scrapling · https://github.com/HKUDS/CLI-Anything · https://github.com/firecrawl/firecrawl · https://github.com/jingyaogong/minimind · https://github.com/obra/superpowers · https://github.com/thedotmack/claude-mem
 - First / last seen: 2026-11-07T22:15:00Z / 2026-11-29T22:24:47Z (UTC)
 
-## 3. Firecrawl (skill + MCP)
+## 2. Firecrawl (skill + MCP)
 
 - **Purpose**: Turns live web pages into clean text/data an agent can use (scrape, crawl, search).
 - **Description**: Web-data library with agent skill and MCP server integrations.
-- **Heat**: 38.06 (#29 overall)
-- **X references**: 3 mention posts · X posts in 7 days: 146 · Likes: 1 · Reposts: 0 · quotes: 0 · replies: 1 · bookmarks: 0 · Impressions: 80
+- **Heat**: 38.06 (#28 overall)
+- **X references**: 3 mention posts · X posts in 7 days: 157 · Likes: 1 · Reposts: 0 · quotes: 0 · replies: 1 · bookmarks: 0 · Impressions: 80
 - **GitHub usage**: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 212,931 · Forks: 11,310
 - **Source**:
   - https://x.com/flexitube/status/2126048605391790383
@@ -48,3 +34,15 @@ Category rank: **#5** · Heat: **154.61** · Snapshot: 2026-12-01
   - https://x.com/rishabhxAi/status/2126409349107220793
   - Links: https://github.com/D4Vinci/Scrapling · https://github.com/HKUDS/CLI-Anything · https://github.com/elementalsouls/Claude-BugHunter · https://github.com/firecrawl/firecrawl · https://github.com/jingyaogong/minimind · https://github.com/obra/superpowers
 - First / last seen: 2026-11-08T03:15:00Z / 2026-11-27T20:14:30Z (UTC)
+
+## 3. Oxylabs web-api-skills
+
+- **Purpose**: Gives agents search and scrape tools through the Oxylabs Web API.
+- **Description**: Claude Code plugin and agent skills for the Oxylabs Web API.
+- **Heat**: 9.16 (#30 overall)
+- **X references**: 1 mention posts · X posts in 7 days: — · Likes: 0 · Reposts: 0 · quotes: 0 · replies: 0 · bookmarks: 0 · Impressions: 19
+- **GitHub usage**: [oxylabs/web-api-skills](https://github.com/oxylabs/web-api-skills) · ⭐ 15 · Forks: 1
+- **Source**:
+  - https://x.com/Alex_Logan006/status/2126200598299353379
+  - Links: https://github.com/oxylabs/web-ap
+- First / last seen: 2026-11-06T21:44:01Z / 2026-11-27T06:25:00Z (UTC)

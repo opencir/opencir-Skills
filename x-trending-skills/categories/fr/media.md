@@ -2,7 +2,7 @@
 
 # Création vidéo, image et média
 
-Rang de la catégorie: **#4** · Popularité: **247.02** · Instantané: 2026-12-01
+Rang de la catégorie: **#4** · Popularité: **242.90** · Instantané: 2026-12-02
 
 [← Retour à la vue d'ensemble](../../README.fr.md)
 
@@ -10,26 +10,28 @@ Rang de la catégorie: **#4** · Popularité: **247.02** · Instantané: 2026-12
 
 - **Usage**: Images, vidéo, audio et 3D prêts pour la production depuis n'importe quel agent, via plus de 750 modèles, avec un devis avant toute dépense.
 - **Description**: 81 skills sous licence MIT qui choisissent le bon modèle et appellent le serveur MCP de Scenario.
-- **Popularité**: 85.98 (#12 général)
-- **Références X**: 4 posts mentionnant · posts X sur 7 jours: — · J'aime: 253 · Reposts: 16 · citations: 0 · réponses: 14 · signets: 204 · Impressions: 6,189
+- **Popularité**: 90.23 (#11 général)
+- **Références X**: 6 posts mentionnant · posts X sur 7 jours: — · J'aime: 289 · Reposts: 18 · citations: 0 · réponses: 20 · signets: 243 · Impressions: 8,239
 - **Usage GitHub**: [scenario-labs/skills](https://github.com/scenario-labs/skills) · ⭐ 4,219 · Forks: 386
 - **Source**:
   - https://x.com/nereasolenne/status/2126267288102011390
   - https://x.com/yuzzy_ai/status/2127425771400540312
+  - https://x.com/0xclayo/status/2128200841190375668
+  - https://x.com/Captain_D_Red/status/2127951307814363256
   - https://x.com/Airbagsooo/status/2126602748976361502
   - https://x.com/Mohamed41872747/status/2126743193584890014
   - Liens: https://github.com/scenario-labs/skills
-- Première / dernière apparition: 2026-11-09T06:42:15Z / 2026-11-30T15:33:24Z (UTC)
+- Première / dernière apparition: 2026-11-09T06:42:15Z / 2026-12-02T18:53:15Z (UTC)
 
 ## 2. ffmpeg-skill (kajisho5)
 
 - **Usage**: Montage vidéo en local pour les agents de code grâce à 42 outils FFmpeg.
 - **Description**: Éditeur vidéo local pour agents de code, avec un contrat lisible par machine.
-- **Popularité**: 76.23 (#14 général)
-- **Références X**: 8 posts mentionnant · posts X sur 7 jours: — · J'aime: 51 · Reposts: 4 · citations: 0 · réponses: 13 · signets: 30 · Impressions: 48,334
+- **Popularité**: 67.86 (#15 général)
+- **Références X**: 9 posts mentionnant · posts X sur 7 jours: — · J'aime: 16 · Reposts: 2 · citations: 0 · réponses: 8 · signets: 12 · Impressions: 2,173
 - **Usage GitHub**: [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) · ⭐ 12,629 · Forks: 1,034
 - **Source**:
-  - https://x.com/RoundtableSpace/status/2125790397137932624
+  - https://x.com/PythonHub/status/2128010090615537713
   - https://x.com/YilmazcimUyar/status/2125858991813341499
   - https://x.com/MarcusLee0619/status/2126452257709306088
   - https://x.com/netkreatives/status/2126346627526832541
@@ -38,7 +40,7 @@ Rang de la catégorie: **#4** · Popularité: **247.02** · Instantané: 2026-12
   - https://x.com/zhnglyng385641/status/2126451457704812730
   - https://x.com/triedfirst/status/2127801178490831035
   - Liens: https://github.com/kajisho5/ffmpeg-skill
-- Première / dernière apparition: 2026-11-12T01:56:30Z / 2026-12-01T16:25:08Z (UTC)
+- Première / dernière apparition: 2026-11-12T01:56:30Z / 2026-12-02T06:15:16Z (UTC)
 
 ## 3. Remotion skills (remotion-dev/skills & community Remotion skills)
 
@@ -58,7 +60,7 @@ Rang de la catégorie: **#4** · Popularité: **247.02** · Instantané: 2026-12
 
 - **Usage**: Ajoute la génération d'images et de vidéos (photos produit, kits de marque, vidéos) directement dans les agents de code.
 - **Description**: Skills de Higgsfield pour Claude Code, Cursor et Codex.
-- **Popularité**: 38.94 (#28 général)
+- **Popularité**: 38.94 (#27 général)
 - **Références X**: 4 posts mentionnant · posts X sur 7 jours: — · J'aime: 1 · Reposts: 0 · citations: 0 · réponses: 2 · signets: 1 · Impressions: 42
 - **Usage GitHub**: [higgsfield-ai/skills](https://github.com/higgsfield-ai/skills) · ⭐ 2,100 · Forks: 373
 - **Source**:

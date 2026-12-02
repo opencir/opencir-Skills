@@ -2,25 +2,11 @@
 
 # 网页数据与研究
 
-分类排名: **#5** · 热度: **154.61** · 快照日期: 2026-12-01
+分类排名: **#8** · 热度: **92.23** · 快照日期: 2026-12-02
 
 [← 返回总览](../../README.zh.md)
 
-## 1. Oxylabs web-api-skills
-
-- **用途**：通过 Oxylabs Web API 给智能体提供搜索与抓取工具。
-- **描述**：Oxylabs Web API 的 Claude Code 插件与技能。
-- **热度**：71.54 (#15 总榜)
-- **X 引用**：3 条提及帖子 · X 7 天总帖数: — · 点赞: 111 · 转发: 69 · 引用: 0 · 回复: 31 · 收藏: 13 · 曝光: 3,636
-- **GitHub 使用量**：[oxylabs/web-api-skills](https://github.com/oxylabs/web-api-skills) · ⭐ 15 · Forks: 1
-- **来源**:
-  - https://x.com/Hey_GraceWilson/status/2125817966482931960
-  - https://x.com/Tech_Naomi_Ai/status/2125819598775935366
-  - https://x.com/Alex_Logan006/status/2126200598299353379
-  - 链接: https://github.com/oxylabs/web-ap · https://github.com/oxylabs/web-api-skills
-- 首次 / 最近出现: 2026-11-06T21:44:01Z / 2026-11-27T06:25:00Z (UTC)
-
-## 2. agent-browser (vercel-labs)
+## 1. agent-browser (vercel-labs)
 
 - **用途**：浏览器自动化 CLI 与技能，让智能体操作真实网页。
 - **描述**：面向 AI 智能体的浏览器自动化 CLI，附带版本匹配的技能。
@@ -35,12 +21,12 @@
   - 链接: https://github.com/D4Vinci/Scrapling · https://github.com/HKUDS/CLI-Anything · https://github.com/firecrawl/firecrawl · https://github.com/jingyaogong/minimind · https://github.com/obra/superpowers · https://github.com/thedotmack/claude-mem
 - 首次 / 最近出现: 2026-11-07T22:15:00Z / 2026-11-29T22:24:47Z (UTC)
 
-## 3. Firecrawl (skill + MCP)
+## 2. Firecrawl (skill + MCP)
 
 - **用途**：把实时网页转成智能体可用的干净文本/数据（抓取、爬取、搜索）。
 - **描述**：网页数据库，提供智能体技能与 MCP 服务器集成。
-- **热度**：38.06 (#29 总榜)
-- **X 引用**：3 条提及帖子 · X 7 天总帖数: 146 · 点赞: 1 · 转发: 0 · 引用: 0 · 回复: 1 · 收藏: 0 · 曝光: 80
+- **热度**：38.06 (#28 总榜)
+- **X 引用**：3 条提及帖子 · X 7 天总帖数: 157 · 点赞: 1 · 转发: 0 · 引用: 0 · 回复: 1 · 收藏: 0 · 曝光: 80
 - **GitHub 使用量**：[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 212,931 · Forks: 11,310
 - **来源**:
   - https://x.com/flexitube/status/2126048605391790383
@@ -48,3 +34,15 @@
   - https://x.com/rishabhxAi/status/2126409349107220793
   - 链接: https://github.com/D4Vinci/Scrapling · https://github.com/HKUDS/CLI-Anything · https://github.com/elementalsouls/Claude-BugHunter · https://github.com/firecrawl/firecrawl · https://github.com/jingyaogong/minimind · https://github.com/obra/superpowers
 - 首次 / 最近出现: 2026-11-08T03:15:00Z / 2026-11-27T20:14:30Z (UTC)
+
+## 3. Oxylabs web-api-skills
+
+- **用途**：通过 Oxylabs Web API 给智能体提供搜索与抓取工具。
+- **描述**：Oxylabs Web API 的 Claude Code 插件与技能。
+- **热度**：9.16 (#30 总榜)
+- **X 引用**：1 条提及帖子 · X 7 天总帖数: — · 点赞: 0 · 转发: 0 · 引用: 0 · 回复: 0 · 收藏: 0 · 曝光: 19
+- **GitHub 使用量**：[oxylabs/web-api-skills](https://github.com/oxylabs/web-api-skills) · ⭐ 15 · Forks: 1
+- **来源**:
+  - https://x.com/Alex_Logan006/status/2126200598299353379
+  - 链接: https://github.com/oxylabs/web-ap
+- 首次 / 最近出现: 2026-11-06T21:44:01Z / 2026-11-27T06:25:00Z (UTC)

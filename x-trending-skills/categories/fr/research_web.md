@@ -2,25 +2,11 @@
 
 # Données web et recherche
 
-Rang de la catégorie: **#5** · Popularité: **154.61** · Instantané: 2026-12-01
+Rang de la catégorie: **#8** · Popularité: **92.23** · Instantané: 2026-12-02
 
 [← Retour à la vue d'ensemble](../../README.fr.md)
 
-## 1. Oxylabs web-api-skills
-
-- **Usage**: Fournit aux agents des outils de recherche et de scraping via l'API Web d'Oxylabs.
-- **Description**: Plugin Claude Code et skills pour l'API Web d'Oxylabs.
-- **Popularité**: 71.54 (#15 général)
-- **Références X**: 3 posts mentionnant · posts X sur 7 jours: — · J'aime: 111 · Reposts: 69 · citations: 0 · réponses: 31 · signets: 13 · Impressions: 3,636
-- **Usage GitHub**: [oxylabs/web-api-skills](https://github.com/oxylabs/web-api-skills) · ⭐ 15 · Forks: 1
-- **Source**:
-  - https://x.com/Hey_GraceWilson/status/2125817966482931960
-  - https://x.com/Tech_Naomi_Ai/status/2125819598775935366
-  - https://x.com/Alex_Logan006/status/2126200598299353379
-  - Liens: https://github.com/oxylabs/web-ap · https://github.com/oxylabs/web-api-skills
-- Première / dernière apparition: 2026-11-06T21:44:01Z / 2026-11-27T06:25:00Z (UTC)
-
-## 2. agent-browser (vercel-labs)
+## 1. agent-browser (vercel-labs)
 
 - **Usage**: CLI d'automatisation de navigateur + skills pour que les agents puissent piloter de vraies pages web.
 - **Description**: CLI d'automatisation de navigateur pour agents IA, avec des skills alignés sur chaque version.
@@ -35,12 +21,12 @@ Rang de la catégorie: **#5** · Popularité: **154.61** · Instantané: 2026-12
   - Liens: https://github.com/D4Vinci/Scrapling · https://github.com/HKUDS/CLI-Anything · https://github.com/firecrawl/firecrawl · https://github.com/jingyaogong/minimind · https://github.com/obra/superpowers · https://github.com/thedotmack/claude-mem
 - Première / dernière apparition: 2026-11-07T22:15:00Z / 2026-11-29T22:24:47Z (UTC)
 
-## 3. Firecrawl (skill + MCP)
+## 2. Firecrawl (skill + MCP)
 
 - **Usage**: Transforme des pages web en direct en texte et données propres exploitables par un agent (scraping, crawl, recherche).
 - **Description**: Bibliothèque de données web avec intégrations skill pour agents et serveur MCP.
-- **Popularité**: 38.06 (#29 général)
-- **Références X**: 3 posts mentionnant · posts X sur 7 jours: 146 · J'aime: 1 · Reposts: 0 · citations: 0 · réponses: 1 · signets: 0 · Impressions: 80
+- **Popularité**: 38.06 (#28 général)
+- **Références X**: 3 posts mentionnant · posts X sur 7 jours: 157 · J'aime: 1 · Reposts: 0 · citations: 0 · réponses: 1 · signets: 0 · Impressions: 80
 - **Usage GitHub**: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 212,931 · Forks: 11,310
 - **Source**:
   - https://x.com/flexitube/status/2126048605391790383
@@ -48,3 +34,15 @@ Rang de la catégorie: **#5** · Popularité: **154.61** · Instantané: 2026-12
   - https://x.com/rishabhxAi/status/2126409349107220793
   - Liens: https://github.com/D4Vinci/Scrapling · https://github.com/HKUDS/CLI-Anything · https://github.com/elementalsouls/Claude-BugHunter · https://github.com/firecrawl/firecrawl · https://github.com/jingyaogong/minimind · https://github.com/obra/superpowers
 - Première / dernière apparition: 2026-11-08T03:15:00Z / 2026-11-27T20:14:30Z (UTC)
+
+## 3. Oxylabs web-api-skills
+
+- **Usage**: Fournit aux agents des outils de recherche et de scraping via l'API Web d'Oxylabs.
+- **Description**: Plugin Claude Code et skills pour l'API Web d'Oxylabs.
+- **Popularité**: 9.16 (#30 général)
+- **Références X**: 1 posts mentionnant · posts X sur 7 jours: — · J'aime: 0 · Reposts: 0 · citations: 0 · réponses: 0 · signets: 0 · Impressions: 19
+- **Usage GitHub**: [oxylabs/web-api-skills](https://github.com/oxylabs/web-api-skills) · ⭐ 15 · Forks: 1
+- **Source**:
+  - https://x.com/Alex_Logan006/status/2126200598299353379
+  - Liens: https://github.com/oxylabs/web-ap
+- Première / dernière apparition: 2026-11-06T21:44:01Z / 2026-11-27T06:25:00Z (UTC)

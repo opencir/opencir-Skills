@@ -2,7 +2,7 @@
 
 # Documents et bureautique
 
-Rang de la catégorie: **#5** · Popularité: **140.08** · Instantané: 2026-12-02
+Rang de la catégorie: **#5** · Popularité: **140.83** · Instantané: 2026-12-03
 
 [← Retour à la vue d'ensemble](../../README.fr.md)
 
@@ -10,9 +10,9 @@ Rang de la catégorie: **#5** · Popularité: **140.08** · Instantané: 2026-12
 
 - **Usage**: Collection officielle de skills d'Anthropic ; les document-skills permettent à Claude de créer et modifier des fichiers Word, Excel, PowerPoint et PDF.
 - **Description**: Dépôt public d'Agent Skills (dossiers contenant un SKILL.md et des scripts). Installation dans Claude Code via /plugin marketplace add anthropics/skills, puis document-skills ou example-skills.
-- **Popularité**: 140.08 (#2 général)
-- **Références X**: 65 posts mentionnant · posts X sur 7 jours: 155 · J'aime: 3,385 · Reposts: 373 · citations: 13 · réponses: 196 · signets: 4,270 · Impressions: 410,684
-- **Usage GitHub**: [anthropics/skills](https://github.com/anthropics/skills) · ⭐ 203,632 · Forks: 23,841
+- **Popularité**: 140.83 (#2 général)
+- **Références X**: 71 posts mentionnant · posts X sur 7 jours: 159 · J'aime: 3,398 · Reposts: 377 · citations: 13 · réponses: 197 · signets: 4,292 · Impressions: 411,721
+- **Usage GitHub**: [anthropics/skills](https://github.com/anthropics/skills) · ⭐ 204,026 · Forks: 23,885
 - **Source**:
   - https://x.com/nikosolenne/status/2126435653214998621
   - https://x.com/falconhere1/status/2126610352011932144
@@ -23,4 +23,4 @@ Rang de la catégorie: **#5** · Popularité: **140.08** · Instantané: 2026-12
   - https://x.com/naka_1717/status/2128059231882596616
   - https://x.com/undefinedKi/status/2126754482943901933
   - Liens: http://impeccable.style · https://Claude.ai · https://affectui.com · https://affectui.com/ · https://benji.org/stageshow · https://claude.ai/
-- Première / dernière apparition: 2026-11-07T18:26:50Z / 2026-12-02T17:00:01Z (UTC)
+- Première / dernière apparition: 2026-11-07T18:26:50Z / 2026-12-03T22:32:09Z (UTC)

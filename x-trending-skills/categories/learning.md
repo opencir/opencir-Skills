@@ -2,7 +2,7 @@
 
 # Learning & knowledge-to-skill
 
-Category rank: **#10** · Heat: **5.55** · Snapshot: 2026-12-03
+Category rank: **#10** · Heat: **5.55** · Snapshot: 2026-12-04
 
 [← Back to overview](../README.md)
 

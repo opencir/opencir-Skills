@@ -2,7 +2,7 @@
 
 # Web data & research
 
-Category rank: **#7** · Heat: **95.22** · Snapshot: 2026-12-03
+Category rank: **#8** · Heat: **87.02** · Snapshot: 2026-12-04
 
 [← Back to overview](../README.md)
 
@@ -10,29 +10,24 @@ Category rank: **#7** · Heat: **95.22** · Snapshot: 2026-12-03
 
 - **Purpose**: Turns live web pages into clean text/data an agent can use (scrape, crawl, search).
 - **Description**: Web-data library with agent skill and MCP server integrations.
-- **Heat**: 46.80 (#24 overall)
-- **X references**: 4 mention posts · X posts in 7 days: 151 · Likes: 2 · Reposts: 0 · quotes: 0 · replies: 3 · bookmarks: 0 · Impressions: 269
-- **GitHub usage**: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 216,211 · Forks: 11,534
+- **Heat**: 40.89 (#24 overall)
+- **X references**: 2 mention posts · X posts in 7 days: 134 · Likes: 2 · Reposts: 0 · quotes: 0 · replies: 2 · bookmarks: 0 · Impressions: 231
+- **GitHub usage**: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 216,855 · Forks: 11,622
 - **Source**:
   - https://x.com/mokhames1987/status/2128287300249383034
-  - https://x.com/yaro360/status/2126386845529289202
-  - https://x.com/rishabhxAi/status/2126409349107220793
   - https://x.com/wjsz2070/status/2128445483081408881
-  - Links: https://github.com/D4Vinci/Scrapling · https://github.com/HKUDS/CLI-Anything · https://github.com/firecrawl/firecrawl · https://github.com/jingyaogong/minimind · https://github.com/obra/superpowers · https://github.com/thedotmack/claude-mem
 - First / last seen: 2026-11-08T03:15:00Z / 2026-12-03T11:05:22Z (UTC)
 
 ## 2. agent-browser (vercel-labs)
 
 - **Purpose**: Browser automation CLI + skills so agents can operate real web pages.
 - **Description**: Browser automation CLI for AI agents with version-matched skills.
-- **Heat**: 39.18 (#28 overall)
-- **X references**: 3 mention posts · X posts in 7 days: — · Likes: 1 · Reposts: 0 · quotes: 0 · replies: 2 · bookmarks: 0 · Impressions: 148
-- **GitHub usage**: [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) · ⭐ 55,331 · Forks: 3,861
+- **Heat**: 36.89 (#27 overall)
+- **X references**: 2 mention posts · X posts in 7 days: — · Likes: 1 · Reposts: 0 · quotes: 0 · replies: 2 · bookmarks: 0 · Impressions: 139
+- **GitHub usage**: [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) · ⭐ 55,519 · Forks: 3,871
 - **Source**:
   - https://x.com/LenardReads/status/2127163694861967568
-  - https://x.com/rishabhxAi/status/2126409349107220793
   - https://x.com/Mikael_Kuroinu/status/2127166913843490931
-  - Links: https://github.com/D4Vinci/Scrapling · https://github.com/HKUDS/CLI-Anything · https://github.com/firecrawl/firecrawl · https://github.com/jingyaogong/minimind · https://github.com/obra/superpowers · https://github.com/thedotmack/claude-mem
 - First / last seen: 2026-11-07T22:15:00Z / 2026-11-29T22:24:47Z (UTC)
 
 ## 3. Oxylabs web-api-skills

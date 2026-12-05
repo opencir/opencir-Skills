@@ -2,7 +2,7 @@
 
 # Colecciones, directorios y gestores de skills
 
-Puesto de la categoría: **#3** · Popularidad: **283.69** · Instantánea: 2026-12-04
+Puesto de la categoría: **#3** · Popularidad: **285.53** · Instantánea: 2026-12-05
 
 [← Volver al resumen](../../README.es.md)
 
@@ -10,20 +10,20 @@ Puesto de la categoría: **#3** · Popularidad: **283.69** · Instantánea: 2026
 
 - **Uso**: Instalador para varios agentes: npx skills add owner/repo instala una skill en Claude Code, Codex, Cursor, etc.
 - **Descripción**: La herramienta abierta de skills para agentes (npx skills), con el directorio skills.sh.
-- **Popularidad**: 137.42 (#1 general)
-- **Referencias en X**: 200 posts que la mencionan · posts en X en 7 días: 1,541 · Me gusta: 1,401 · Reposts: 101 · citas: 8 · respuestas: 146 · guardados: 1,558 · Impresiones: 69,102
-- **Uso en GitHub**: [vercel-labs/skills](https://github.com/vercel-labs/skills) · ⭐ 42,362 · Forks: 3,778
+- **Popularidad**: 136.01 (#1 general)
+- **Referencias en X**: 214 posts que la mencionan · posts en X en 7 días: 1,523 · Me gusta: 1,256 · Reposts: 81 · citas: 7 · respuestas: 160 · guardados: 1,140 · Impresiones: 55,297
+- **Uso en GitHub**: [vercel-labs/skills](https://github.com/vercel-labs/skills) · ⭐ 42,478 · Forks: 3,793
 - **Fuente**:
   - https://x.com/xikhar/status/2128263478398095670
-  - https://x.com/VaneAILab/status/2126627327635575200
+  - https://x.com/xikhar/status/2129317488941048166
   - https://x.com/Jimosax/status/2127275951155519683
   - https://x.com/0xWhitemon/status/2128147085845287298
   - https://x.com/Jimosax/status/2128708902212792332
-  - https://x.com/texelrun/status/2126627817798660346
+  - https://x.com/vladasanadev/status/2129186645039554759
   - https://x.com/Jimosax/status/2127763631140184408
   - https://x.com/CommunismHaruh1/status/2128421651167719919
-  - Enlaces: https://Claude.ai · https://aistudio.google.com/learn/rebuilding-the-gemini-api-docs-for-agents · https://beatra.ai/skills/ai-logo-maker?utm_source=x&utm_medium=social&utm_campaign=20261203_x_ai_logo_maker_w2 · https://beatra.ai/skills/ecommerce-listing-image-set?utm_source=x&utm_medium=social&utm_campaign=20261204_x_ecommerce_listing_image_w2 · https://beatra.ai/skills/talking-avatar-video?utm_source=x&utm_medium=social&utm_campaign=20261202_x_talking_avatar_video_w2 · https://beatra.ai/skills/voice-cloning-studio?utm_source=x&utm_medium=social&utm_campaign=20261202_x_voice_cloning_studio_w3
-- Primera / última aparición: 2026-11-06T08:54:48Z / 2026-12-04T23:06:53Z (UTC)
+  - Enlaces: https://Claude.ai · https://aistudio.google.com/learn/rebuilding-the-gemini-api-docs-for-agents · https://beatra.ai/skills/ai-image-generation-studio?utm_source=x&utm_medium=social&utm_campaign=20261205_x_ai_image_generation_stu_w2 · https://beatra.ai/skills/ai-logo-maker?utm_source=x&utm_medium=social&utm_campaign=20261203_x_ai_logo_maker_w2 · https://beatra.ai/skills/ecommerce-listing-image-set?utm_source=x&utm_medium=social&utm_campaign=20261204_x_ecommerce_listing_image_w2 · https://beatra.ai/skills/talking-avatar-video?utm_source=x&utm_medium=social&utm_campaign=20261202_x_talking_avatar_video_w2
+- Primera / última aparición: 2026-11-06T08:54:48Z / 2026-12-05T23:13:29Z (UTC)
 
 ## 2. Skill managers (Skills Hub / Prism)
 
@@ -46,7 +46,7 @@ Puesto de la categoría: **#3** · Popularidad: **283.69** · Instantánea: 2026
 - **Descripción**: Lista seleccionada de las mejores Claude Skills (más de 1.000 entradas).
 - **Popularidad**: 53.33 (#21 general)
 - **Referencias en X**: 7 posts que la mencionan · posts en X en 7 días: — · Me gusta: 3 · Reposts: 0 · citas: 0 · respuestas: 5 · guardados: 0 · Impresiones: 154
-- **Uso en GitHub**: [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) · ⭐ 81,008 · Forks: 10,056
+- **Uso en GitHub**: [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) · ⭐ 81,058 · Forks: 10,075
 - **Fuente**:
   - https://x.com/xxxdemo9/status/2128796121107517456
   - https://x.com/DailyAIObserver/status/2127254946773192704
@@ -62,10 +62,11 @@ Puesto de la categoría: **#3** · Popularidad: **283.69** · Instantánea: 2026
 
 - **Uso**: Enorme catálogo de skills reutilizables: desarrollo, seguridad, SEO, SQL, datos, ciencia y negocio.
 - **Descripción**: Más de 2.955 skills de IA reutilizables para Claude Code, Codex, Cursor y Gemini CLI.
-- **Popularidad**: 37.58 (#26 general)
-- **Referencias en X**: 1 posts que la mencionan · posts en X en 7 días: 29 · Me gusta: 3 · Reposts: 0 · citas: 0 · respuestas: 2 · guardados: 0 · Impresiones: 191
-- **Uso en GitHub**: [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) · ⭐ 50,838 · Forks: 7,382
+- **Popularidad**: 40.83 (#26 general)
+- **Referencias en X**: 2 posts que la mencionan · posts en X en 7 días: 32 · Me gusta: 3 · Reposts: 0 · citas: 0 · respuestas: 2 · guardados: 0 · Impresiones: 320
+- **Uso en GitHub**: [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) · ⭐ 50,880 · Forks: 7,391
 - **Fuente**:
   - https://x.com/0xzouzou/status/2127696711669915961
-  - Enlaces: https://github.com/sickn33/agentic-awesome-skills
-- Primera / última aparición: 2026-11-08T09:46:57Z / 2026-12-01T09:30:01Z (UTC)
+  - https://x.com/ai_hakase_/status/2129320916421153263
+  - Enlaces: https://github.com/google-gemini/demolab · https://github.com/google-gemini/gemini-skills · https://github.com/google/adk-python · https://github.com/sickn33/agentic-awesome-skills
+- Primera / última aparición: 2026-11-08T09:46:57Z / 2026-12-05T21:04:02Z (UTC)

@@ -2,7 +2,7 @@
 
 # Security audit & reverse engineering
 
-Category rank: **#6** · Heat: **105.85** · Snapshot: 2026-12-04
+Category rank: **#7** · Heat: **105.85** · Snapshot: 2026-12-05
 
 [← Back to overview](../README.md)
 
@@ -10,9 +10,9 @@ Category rank: **#6** · Heat: **105.85** · Snapshot: 2026-12-04
 
 - **Purpose**: Lets agents reverse-engineer apps from behaviour down to native binaries; widely discussed together with defences against it.
 - **Description**: "Reverse engineer anything with agents, from app behavior down to native binaries."
-- **Heat**: 64.36 (#16 overall)
-- **X references**: 5 mention posts · X posts in 7 days: 193 · Likes: 12 · Reposts: 0 · quotes: 0 · replies: 9 · bookmarks: 5 · Impressions: 1,313
-- **GitHub usage**: [morluto/rea](https://github.com/morluto/rea) · ⭐ 489,553 · Forks: 118,303
+- **Heat**: 64.36 (#18 overall)
+- **X references**: 5 mention posts · X posts in 7 days: 197 · Likes: 12 · Reposts: 0 · quotes: 0 · replies: 9 · bookmarks: 5 · Impressions: 1,313
+- **GitHub usage**: [morluto/rea](https://github.com/morluto/rea) · ⭐ 490,469 · Forks: 118,472
 - **Source**:
   - https://x.com/Lniosytest/status/2127418759686275178
   - https://x.com/Phoenix21ovo/status/2127329581892079846
@@ -26,9 +26,9 @@ Category rank: **#6** · Heat: **105.85** · Snapshot: 2026-12-04
 
 - **Purpose**: Multi-phase security audit where the agent that finds a vulnerability never verifies it; findings are independently proven.
 - **Description**: A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings.
-- **Heat**: 41.49 (#23 overall)
-- **X references**: 4 mention posts · X posts in 7 days: 99 · Likes: 1 · Reposts: 0 · quotes: 0 · replies: 2 · bookmarks: 0 · Impressions: 127
-- **GitHub usage**: [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) · ⭐ 82,325 · Forks: 5,610
+- **Heat**: 41.49 (#24 overall)
+- **X references**: 4 mention posts · X posts in 7 days: 101 · Likes: 1 · Reposts: 0 · quotes: 0 · replies: 2 · bookmarks: 0 · Impressions: 127
+- **GitHub usage**: [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) · ⭐ 82,540 · Forks: 5,625
 - **Source**:
   - https://x.com/UndercodeUpdate/status/2128237562317635995
   - https://x.com/CatOnShift/status/2127203615563550850

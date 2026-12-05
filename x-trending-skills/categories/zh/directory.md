@@ -2,7 +2,7 @@
 
 # 技能合集/目录/管理器
 
-分类排名: **#3** · 热度: **283.69** · 快照日期: 2026-12-04
+分类排名: **#3** · 热度: **285.53** · 快照日期: 2026-12-05
 
 [← 返回总览](../../README.zh.md)
 
@@ -10,20 +10,20 @@
 
 - **用途**：跨智能体技能安装器：npx skills add owner/repo 一键装到 Claude Code、Codex、Cursor 等。
 - **描述**：开放的智能体技能工具（npx skills）及 skills.sh 目录。
-- **热度**：137.42 (#1 总榜)
-- **X 引用**：200 条提及帖子 · X 7 天总帖数: 1,541 · 点赞: 1,401 · 转发: 101 · 引用: 8 · 回复: 146 · 收藏: 1,558 · 曝光: 69,102
-- **GitHub 使用量**：[vercel-labs/skills](https://github.com/vercel-labs/skills) · ⭐ 42,362 · Forks: 3,778
+- **热度**：136.01 (#1 总榜)
+- **X 引用**：214 条提及帖子 · X 7 天总帖数: 1,523 · 点赞: 1,256 · 转发: 81 · 引用: 7 · 回复: 160 · 收藏: 1,140 · 曝光: 55,297
+- **GitHub 使用量**：[vercel-labs/skills](https://github.com/vercel-labs/skills) · ⭐ 42,478 · Forks: 3,793
 - **来源**:
   - https://x.com/xikhar/status/2128263478398095670
-  - https://x.com/VaneAILab/status/2126627327635575200
+  - https://x.com/xikhar/status/2129317488941048166
   - https://x.com/Jimosax/status/2127275951155519683
   - https://x.com/0xWhitemon/status/2128147085845287298
   - https://x.com/Jimosax/status/2128708902212792332
-  - https://x.com/texelrun/status/2126627817798660346
+  - https://x.com/vladasanadev/status/2129186645039554759
   - https://x.com/Jimosax/status/2127763631140184408
   - https://x.com/CommunismHaruh1/status/2128421651167719919
-  - 链接: https://Claude.ai · https://aistudio.google.com/learn/rebuilding-the-gemini-api-docs-for-agents · https://beatra.ai/skills/ai-logo-maker?utm_source=x&utm_medium=social&utm_campaign=20261203_x_ai_logo_maker_w2 · https://beatra.ai/skills/ecommerce-listing-image-set?utm_source=x&utm_medium=social&utm_campaign=20261204_x_ecommerce_listing_image_w2 · https://beatra.ai/skills/talking-avatar-video?utm_source=x&utm_medium=social&utm_campaign=20261202_x_talking_avatar_video_w2 · https://beatra.ai/skills/voice-cloning-studio?utm_source=x&utm_medium=social&utm_campaign=20261202_x_voice_cloning_studio_w3
-- 首次 / 最近出现: 2026-11-06T08:54:48Z / 2026-12-04T23:06:53Z (UTC)
+  - 链接: https://Claude.ai · https://aistudio.google.com/learn/rebuilding-the-gemini-api-docs-for-agents · https://beatra.ai/skills/ai-image-generation-studio?utm_source=x&utm_medium=social&utm_campaign=20261205_x_ai_image_generation_stu_w2 · https://beatra.ai/skills/ai-logo-maker?utm_source=x&utm_medium=social&utm_campaign=20261203_x_ai_logo_maker_w2 · https://beatra.ai/skills/ecommerce-listing-image-set?utm_source=x&utm_medium=social&utm_campaign=20261204_x_ecommerce_listing_image_w2 · https://beatra.ai/skills/talking-avatar-video?utm_source=x&utm_medium=social&utm_campaign=20261202_x_talking_avatar_video_w2
+- 首次 / 最近出现: 2026-11-06T08:54:48Z / 2026-12-05T23:13:29Z (UTC)
 
 ## 2. Skill managers (Skills Hub / Prism)
 
@@ -46,7 +46,7 @@
 - **描述**：精选 Claude 技能清单（1000+ 条）。
 - **热度**：53.33 (#21 总榜)
 - **X 引用**：7 条提及帖子 · X 7 天总帖数: — · 点赞: 3 · 转发: 0 · 引用: 0 · 回复: 5 · 收藏: 0 · 曝光: 154
-- **GitHub 使用量**：[ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) · ⭐ 81,008 · Forks: 10,056
+- **GitHub 使用量**：[ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) · ⭐ 81,058 · Forks: 10,075
 - **来源**:
   - https://x.com/xxxdemo9/status/2128796121107517456
   - https://x.com/DailyAIObserver/status/2127254946773192704
@@ -62,10 +62,11 @@
 
 - **用途**：超大技能合集，覆盖开发、安全、SEO、SQL、数据、科研、商业等。
 - **描述**：2955+ 个可复用技能，支持 Claude Code、Codex、Cursor、Gemini CLI。
-- **热度**：37.58 (#26 总榜)
-- **X 引用**：1 条提及帖子 · X 7 天总帖数: 29 · 点赞: 3 · 转发: 0 · 引用: 0 · 回复: 2 · 收藏: 0 · 曝光: 191
-- **GitHub 使用量**：[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) · ⭐ 50,838 · Forks: 7,382
+- **热度**：40.83 (#26 总榜)
+- **X 引用**：2 条提及帖子 · X 7 天总帖数: 32 · 点赞: 3 · 转发: 0 · 引用: 0 · 回复: 2 · 收藏: 0 · 曝光: 320
+- **GitHub 使用量**：[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) · ⭐ 50,880 · Forks: 7,391
 - **来源**:
   - https://x.com/0xzouzou/status/2127696711669915961
-  - 链接: https://github.com/sickn33/agentic-awesome-skills
-- 首次 / 最近出现: 2026-11-08T09:46:57Z / 2026-12-01T09:30:01Z (UTC)
+  - https://x.com/ai_hakase_/status/2129320916421153263
+  - 链接: https://github.com/google-gemini/demolab · https://github.com/google-gemini/gemini-skills · https://github.com/google/adk-python · https://github.com/sickn33/agentic-awesome-skills
+- 首次 / 最近出现: 2026-11-08T09:46:57Z / 2026-12-05T21:04:02Z (UTC)

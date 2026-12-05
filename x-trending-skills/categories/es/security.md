@@ -2,7 +2,7 @@
 
 # Auditoría de seguridad e ingeniería inversa
 
-Puesto de la categoría: **#6** · Popularidad: **105.85** · Instantánea: 2026-12-04
+Puesto de la categoría: **#7** · Popularidad: **105.85** · Instantánea: 2026-12-05
 
 [← Volver al resumen](../../README.es.md)
 
@@ -10,9 +10,9 @@ Puesto de la categoría: **#6** · Popularidad: **105.85** · Instantánea: 2026
 
 - **Uso**: Permite a los agentes hacer ingeniería inversa de aplicaciones, desde su comportamiento hasta los binarios nativos; se comenta a menudo junto con cómo defenderse de ella.
 - **Descripción**: «Ingeniería inversa de cualquier cosa con agentes, desde el comportamiento de la app hasta los binarios nativos.»
-- **Popularidad**: 64.36 (#16 general)
-- **Referencias en X**: 5 posts que la mencionan · posts en X en 7 días: 193 · Me gusta: 12 · Reposts: 0 · citas: 0 · respuestas: 9 · guardados: 5 · Impresiones: 1,313
-- **Uso en GitHub**: [morluto/rea](https://github.com/morluto/rea) · ⭐ 489,553 · Forks: 118,303
+- **Popularidad**: 64.36 (#18 general)
+- **Referencias en X**: 5 posts que la mencionan · posts en X en 7 días: 197 · Me gusta: 12 · Reposts: 0 · citas: 0 · respuestas: 9 · guardados: 5 · Impresiones: 1,313
+- **Uso en GitHub**: [morluto/rea](https://github.com/morluto/rea) · ⭐ 490,469 · Forks: 118,472
 - **Fuente**:
   - https://x.com/Lniosytest/status/2127418759686275178
   - https://x.com/Phoenix21ovo/status/2127329581892079846
@@ -26,9 +26,9 @@ Puesto de la categoría: **#6** · Popularidad: **105.85** · Instantánea: 2026
 
 - **Uso**: Auditoría de seguridad en varias fases en la que el agente que encuentra una vulnerabilidad nunca la verifica; cada hallazgo se demuestra de forma independiente.
 - **Descripción**: Skill para agentes de programación que realiza auditorías de seguridad en varias fases, con hallazgos verificados de forma independiente y legibles por máquina.
-- **Popularidad**: 41.49 (#23 general)
-- **Referencias en X**: 4 posts que la mencionan · posts en X en 7 días: 99 · Me gusta: 1 · Reposts: 0 · citas: 0 · respuestas: 2 · guardados: 0 · Impresiones: 127
-- **Uso en GitHub**: [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) · ⭐ 82,325 · Forks: 5,610
+- **Popularidad**: 41.49 (#24 general)
+- **Referencias en X**: 4 posts que la mencionan · posts en X en 7 días: 101 · Me gusta: 1 · Reposts: 0 · citas: 0 · respuestas: 2 · guardados: 0 · Impresiones: 127
+- **Uso en GitHub**: [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) · ⭐ 82,540 · Forks: 5,625
 - **Fuente**:
   - https://x.com/UndercodeUpdate/status/2128237562317635995
   - https://x.com/CatOnShift/status/2127203615563550850

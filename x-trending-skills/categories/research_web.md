@@ -2,7 +2,7 @@
 
 # Web data & research
 
-Category rank: **#8** · Heat: **87.02** · Snapshot: 2026-12-04
+Category rank: **#8** · Heat: **87.02** · Snapshot: 2026-12-05
 
 [← Back to overview](../README.md)
 
@@ -10,9 +10,9 @@ Category rank: **#8** · Heat: **87.02** · Snapshot: 2026-12-04
 
 - **Purpose**: Turns live web pages into clean text/data an agent can use (scrape, crawl, search).
 - **Description**: Web-data library with agent skill and MCP server integrations.
-- **Heat**: 40.89 (#24 overall)
-- **X references**: 2 mention posts · X posts in 7 days: 134 · Likes: 2 · Reposts: 0 · quotes: 0 · replies: 2 · bookmarks: 0 · Impressions: 231
-- **GitHub usage**: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 216,855 · Forks: 11,622
+- **Heat**: 40.89 (#25 overall)
+- **X references**: 2 mention posts · X posts in 7 days: 135 · Likes: 2 · Reposts: 0 · quotes: 0 · replies: 2 · bookmarks: 0 · Impressions: 231
+- **GitHub usage**: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 217,232 · Forks: 11,644
 - **Source**:
   - https://x.com/mokhames1987/status/2128287300249383034
   - https://x.com/wjsz2070/status/2128445483081408881
@@ -24,7 +24,7 @@ Category rank: **#8** · Heat: **87.02** · Snapshot: 2026-12-04
 - **Description**: Browser automation CLI for AI agents with version-matched skills.
 - **Heat**: 36.89 (#27 overall)
 - **X references**: 2 mention posts · X posts in 7 days: — · Likes: 1 · Reposts: 0 · quotes: 0 · replies: 2 · bookmarks: 0 · Impressions: 139
-- **GitHub usage**: [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) · ⭐ 55,519 · Forks: 3,871
+- **GitHub usage**: [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) · ⭐ 55,650 · Forks: 3,878
 - **Source**:
   - https://x.com/LenardReads/status/2127163694861967568
   - https://x.com/Mikael_Kuroinu/status/2127166913843490931
@@ -34,7 +34,7 @@ Category rank: **#8** · Heat: **87.02** · Snapshot: 2026-12-04
 
 - **Purpose**: Gives agents search and scrape tools through the Oxylabs Web API.
 - **Description**: Claude Code plugin and agent skills for the Oxylabs Web API.
-- **Heat**: 9.24 (#31 overall)
+- **Heat**: 9.24 (#33 overall)
 - **X references**: 1 mention posts · X posts in 7 days: — · Likes: 0 · Reposts: 0 · quotes: 0 · replies: 0 · bookmarks: 0 · Impressions: 9
 - **GitHub usage**: [oxylabs/web-api-skills](https://github.com/oxylabs/web-api-skills) · ⭐ 16 · Forks: 2
 - **Source**:

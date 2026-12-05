@@ -2,7 +2,7 @@
 
 # Données web et recherche
 
-Rang de la catégorie: **#8** · Popularité: **87.02** · Instantané: 2026-12-04
+Rang de la catégorie: **#8** · Popularité: **87.02** · Instantané: 2026-12-05
 
 [← Retour à la vue d'ensemble](../../README.fr.md)
 
@@ -10,9 +10,9 @@ Rang de la catégorie: **#8** · Popularité: **87.02** · Instantané: 2026-12-
 
 - **Usage**: Transforme des pages web en direct en texte et données propres exploitables par un agent (scraping, crawl, recherche).
 - **Description**: Bibliothèque de données web avec intégrations skill pour agents et serveur MCP.
-- **Popularité**: 40.89 (#24 général)
-- **Références X**: 2 posts mentionnant · posts X sur 7 jours: 134 · J'aime: 2 · Reposts: 0 · citations: 0 · réponses: 2 · signets: 0 · Impressions: 231
-- **Usage GitHub**: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 216,855 · Forks: 11,622
+- **Popularité**: 40.89 (#25 général)
+- **Références X**: 2 posts mentionnant · posts X sur 7 jours: 135 · J'aime: 2 · Reposts: 0 · citations: 0 · réponses: 2 · signets: 0 · Impressions: 231
+- **Usage GitHub**: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 217,232 · Forks: 11,644
 - **Source**:
   - https://x.com/mokhames1987/status/2128287300249383034
   - https://x.com/wjsz2070/status/2128445483081408881
@@ -24,7 +24,7 @@ Rang de la catégorie: **#8** · Popularité: **87.02** · Instantané: 2026-12-
 - **Description**: CLI d'automatisation de navigateur pour agents IA, avec des skills alignés sur chaque version.
 - **Popularité**: 36.89 (#27 général)
 - **Références X**: 2 posts mentionnant · posts X sur 7 jours: — · J'aime: 1 · Reposts: 0 · citations: 0 · réponses: 2 · signets: 0 · Impressions: 139
-- **Usage GitHub**: [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) · ⭐ 55,519 · Forks: 3,871
+- **Usage GitHub**: [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) · ⭐ 55,650 · Forks: 3,878
 - **Source**:
   - https://x.com/LenardReads/status/2127163694861967568
   - https://x.com/Mikael_Kuroinu/status/2127166913843490931
@@ -34,7 +34,7 @@ Rang de la catégorie: **#8** · Popularité: **87.02** · Instantané: 2026-12-
 
 - **Usage**: Fournit aux agents des outils de recherche et de scraping via l'API Web d'Oxylabs.
 - **Description**: Plugin Claude Code et skills pour l'API Web d'Oxylabs.
-- **Popularité**: 9.24 (#31 général)
+- **Popularité**: 9.24 (#33 général)
 - **Références X**: 1 posts mentionnant · posts X sur 7 jours: — · J'aime: 0 · Reposts: 0 · citations: 0 · réponses: 0 · signets: 0 · Impressions: 9
 - **Usage GitHub**: [oxylabs/web-api-skills](https://github.com/oxylabs/web-api-skills) · ⭐ 16 · Forks: 2
 - **Source**:

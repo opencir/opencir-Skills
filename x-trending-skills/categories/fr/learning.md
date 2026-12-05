@@ -2,7 +2,7 @@
 
 # Apprentissage et transformation de savoirs en skills
 
-Rang de la catégorie: **#10** · Popularité: **5.55** · Instantané: 2026-12-04
+Rang de la catégorie: **#10** · Popularité: **19.78** · Instantané: 2026-12-05
 
 [← Retour à la vue d'ensemble](../../README.fr.md)
 
@@ -10,10 +10,11 @@ Rang de la catégorie: **#10** · Popularité: **5.55** · Instantané: 2026-12-
 
 - **Usage**: Transforme Claude, ChatGPT ou n'importe quel agent de code en professeur socratique exigeant qui refuse de donner la réponse.
 - **Description**: Premier skill pour agents publié en open source par Jane Street (selon des posts sur X) ; le lien du dépôt n'apparaît pas dans les posts échantillonnés.
-- **Popularité**: 5.55 (#32 général)
-- **Références X**: 1 posts mentionnant · posts X sur 7 jours: — · J'aime: 0 · Reposts: 0 · citations: 0 · réponses: 0 · signets: 0 · Impressions: 15
+- **Popularité**: 19.78 (#30 général)
+- **Références X**: 2 posts mentionnant · posts X sur 7 jours: — · J'aime: 1 · Reposts: 0 · citations: 0 · réponses: 1 · signets: 0 · Impressions: 18
 - **Usage GitHub**: — (aucun dépôt cité dans les posts)
 - **Source**:
-  - https://x.com/sea_two_go/status/2126714840165327056
+  - https://x.com/oludtech/status/2129237070979707373
+  - https://x.com/Riyashika_N/status/2129040654462603348
   - Liens: https://github.com/janestreet/agent_skills
-- Première / dernière apparition: 2026-11-09T17:04:57Z / 2026-11-28T16:28:25Z (UTC)
+- Première / dernière apparition: 2026-11-09T17:04:57Z / 2026-12-05T15:30:51Z (UTC)

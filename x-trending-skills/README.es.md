@@ -2,9 +2,9 @@
 
 # Skills de agentes de IA en tendencia en X
 
-> Instantánea: **2026-12-04** (se actualiza a diario a las 16:00 (hora de Vancouver))  
-> Ventana: posts de X de los últimos 7 días (2026-11-28T07:00:00Z → 2026-12-05T07:00:00Z UTC)  
-> Posts muestreados: 1724 · Skills: 32 · Categorías: 10
+> Instantánea: **2026-12-05** (se actualiza a diario a las 16:00 (hora de Vancouver))  
+> Ventana: posts de X de los últimos 7 días (2026-11-29T07:00:00Z → 2026-12-06T07:00:00Z UTC)  
+> Posts muestreados: 1944 · Skills: 33 · Categorías: 10
 
 Seguimiento de las skills reutilizables para agentes de IA más comentadas en X (Claude Agent Skills / SKILL.md, Codex, Cursor, paquetes de skills MCP y más), con fuente, uso, descripción y ranking de popularidad.
 
@@ -14,40 +14,40 @@ Seguimiento de las skills reutilizables para agentes de IA más comentadas en X 
 
 | # | Categoría | Popularidad | Skills | Posts que la mencionan | Me gusta |
 |---|---|---:|---:|---:|---:|
-| 1 | [Diseño e interfaz front-end](categories/es/design.md) | 731.78 | 7 | 253 | 4,265 |
-| 2 | [Programación y flujo de desarrollo](categories/es/coding.md) | 525.14 | 7 | 124 | 671 |
-| 3 | [Colecciones, directorios y gestores de skills](categories/es/directory.md) | 283.69 | 4 | 212 | 1,432 |
-| 4 | [Creación de vídeo, imagen y medios](categories/es/media.md) | 265.77 | 4 | 20 | 694 |
-| 5 | [Documentos y ofimática](categories/es/documents.md) | 136.80 | 1 | 73 | 2,157 |
-| 6 | [Auditoría de seguridad e ingeniería inversa](categories/es/security.md) | 105.85 | 2 | 9 | 13 |
-| 7 | [Marketing y crecimiento](categories/es/marketing.md) | 94.25 | 1 | 8 | 184 |
+| 1 | [Diseño e interfaz front-end](categories/es/design.md) | 734.85 | 7 | 266 | 4,418 |
+| 2 | [Programación y flujo de desarrollo](categories/es/coding.md) | 554.53 | 7 | 149 | 741 |
+| 3 | [Colecciones, directorios y gestores de skills](categories/es/directory.md) | 285.53 | 4 | 227 | 1,287 |
+| 4 | [Creación de vídeo, imagen y medios](categories/es/media.md) | 274.87 | 4 | 24 | 1,429 |
+| 5 | [Documentos y ofimática](categories/es/documents.md) | 131.77 | 1 | 78 | 1,301 |
+| 6 | [Marketing y crecimiento](categories/es/marketing.md) | 119.33 | 2 | 8 | 181 |
+| 7 | [Auditoría de seguridad e ingeniería inversa](categories/es/security.md) | 105.85 | 2 | 9 | 13 |
 | 8 | [Datos web e investigación](categories/es/research_web.md) | 87.02 | 3 | 5 | 3 |
-| 9 | [Automatización e infraestructura](categories/es/automation.md) | 49.69 | 2 | 5 | 0 |
-| 10 | [Aprendizaje y conocimiento convertido en skills](categories/es/learning.md) | 5.55 | 1 | 1 | 0 |
+| 9 | [Automatización e infraestructura](categories/es/automation.md) | 51.16 | 2 | 6 | 0 |
+| 10 | [Aprendizaje y conocimiento convertido en skills](categories/es/learning.md) | 19.78 | 1 | 2 | 1 |
 
 ## Top 20 general
 
 | # | Skill | Categoría | Popularidad | Posts muestreados | Posts en X (7 d) | Me gusta | Reposts | Impresiones | GitHub ⭐ | Forks |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | [skills CLI / skills.sh (vercel-labs/skills, npx skills)](https://github.com/vercel-labs/skills) | [Colecciones, directorios y gestores de skills](categories/es/directory.md) | 137.42 | 200 | 1,541 | 1,401 | 101 | 69,102 | 42,362 | 3,778 |
-| 2 | [Anthropic Agent Skills (anthropics/skills, incl. document-skills)](https://github.com/anthropics/skills) | [Documentos y ofimática](categories/es/documents.md) | 136.80 | 73 | 165 | 2,157 | 189 | 340,982 | 204,399 | 23,950 |
-| 3 | [Impeccable (pbakaus/impeccable)](https://github.com/pbakaus/impeccable) | [Diseño e interfaz front-end](categories/es/design.md) | 129.77 | 51 | 163 | 1,511 | 91 | 338,766 | 122,043 | 7,395 |
-| 4 | [UI UX Pro Max (nextlevelbuilder/ui-ux-pro-max-skill)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | [Diseño e interfaz front-end](categories/es/design.md) | 126.19 | 63 | 370 | 828 | 53 | 104,307 | 158,758 | 16,717 |
-| 5 | [Hallmark (Nutlope/hallmark)](https://github.com/Nutlope/hallmark) | [Diseño e interfaz front-end](categories/es/design.md) | 123.53 | 48 | — | 1,002 | 55 | 249,531 | 66,881 | 3,723 |
-| 6 | [Superpowers (obra/superpowers)](https://github.com/obra/superpowers) | [Programación y flujo de desarrollo](categories/es/coding.md) | 117.47 | 68 | 353 | 336 | 28 | 118,245 | 332,821 | 29,828 |
-| 7 | [Emil Kowalski skills (emilkowalski/skills)](https://github.com/emilkowalski/skills) | [Diseño e interfaz front-end](categories/es/design.md) | 113.07 | 19 | — | 608 | 39 | 92,572 | 62,752 | 3,774 |
-| 8 | [Matt Pocock skills (mattpocock/skills)](https://github.com/mattpocock/skills) | [Programación y flujo de desarrollo](categories/es/coding.md) | 108.60 | 28 | — | 275 | 23 | 105,478 | 339,495 | 28,680 |
-| 9 | [Taste skill (Leonxlnx/taste-skill)](https://github.com/Leonxlnx/taste-skill) | [Diseño e interfaz front-end](categories/es/design.md) | 104.15 | 43 | — | 142 | 4 | 8,702 | 125,607 | 8,506 |
-| 10 | [Remotion skills (remotion-dev/skills & community Remotion skills)](https://github.com/remotion-dev/skills) | [Creación de vídeo, imagen y medios](categories/es/media.md) | 103.84 | 8 | — | 587 | 38 | 91,568 | 8,762 | 982 |
-| 11 | [Marketing Skills (coreyhaines31/marketingskills)](https://github.com/coreyhaines31/marketingskills) | [Marketing y crecimiento](categories/es/marketing.md) | 94.25 | 8 | — | 184 | 17 | 13,145 | 64,363 | 9,518 |
-| 12 | frontend-design (Anthropic official) | [Diseño e interfaz front-end](categories/es/design.md) | 86.50 | 26 | — | 172 | 16 | 11,744 | — | — |
-| 13 | [Scenario skills (scenario-labs/skills)](https://github.com/scenario-labs/skills) | [Creación de vídeo, imagen y medios](categories/es/media.md) | 80.75 | 5 | — | 90 | 7 | 5,356 | 4,801 | 460 |
-| 14 | [Andrej Karpathy skills (forrestchang/andrej-karpathy-skills)](https://github.com/multica-ai/andrej-karpathy-skills) | [Programación y flujo de desarrollo](categories/es/coding.md) | 76.75 | 10 | 83 | 19 | 2 | 667 | 238,545 | 23,687 |
-| 15 | [ffmpeg-skill (kajisho5)](https://github.com/kajisho5/ffmpeg-skill) | [Creación de vídeo, imagen y medios](categories/es/media.md) | 65.64 | 6 | — | 17 | 2 | 2,103 | 14,269 | 1,113 |
-| 16 | [REA - Reverse Engineer Anything (morluto/rea)](https://github.com/morluto/rea) | [Auditoría de seguridad e ingeniería inversa](categories/es/security.md) | 64.36 | 5 | 193 | 12 | 0 | 1,313 | 489,553 | 118,303 |
-| 17 | [claude-mem (thedotmack/claude-mem)](https://github.com/thedotmack/claude-mem) | [Programación y flujo de desarrollo](categories/es/coding.md) | 61.37 | 5 | 173 | 12 | 0 | 866 | 121,756 | 10,611 |
-| 18 | [Addy Osmani agent-skills](https://github.com/addyosmani/agent-skills) | [Programación y flujo de desarrollo](categories/es/coding.md) | 60.70 | 3 | — | 13 | 0 | 653 | 122,639 | 12,756 |
-| 19 | [Context7 (upstash/context7)](https://github.com/upstash/context7) | [Programación y flujo de desarrollo](categories/es/coding.md) | 59.42 | 7 | — | 13 | 0 | 625 | 65,886 | 3,310 |
+| 1 | [skills CLI / skills.sh (vercel-labs/skills, npx skills)](https://github.com/vercel-labs/skills) | [Colecciones, directorios y gestores de skills](categories/es/directory.md) | 136.01 | 214 | 1,523 | 1,256 | 81 | 55,297 | 42,478 | 3,793 |
+| 2 | [Anthropic Agent Skills (anthropics/skills, incl. document-skills)](https://github.com/anthropics/skills) | [Documentos y ofimática](categories/es/documents.md) | 131.77 | 78 | 175 | 1,301 | 95 | 286,595 | 204,754 | 24,006 |
+| 3 | [Impeccable (pbakaus/impeccable)](https://github.com/pbakaus/impeccable) | [Diseño e interfaz front-end](categories/es/design.md) | 131.04 | 57 | 175 | 1,591 | 96 | 393,640 | 122,517 | 7,476 |
+| 4 | [UI UX Pro Max (nextlevelbuilder/ui-ux-pro-max-skill)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | [Diseño e interfaz front-end](categories/es/design.md) | 125.85 | 62 | 417 | 807 | 50 | 155,780 | 159,404 | 16,783 |
+| 5 | [Hallmark (Nutlope/hallmark)](https://github.com/Nutlope/hallmark) | [Diseño e interfaz front-end](categories/es/design.md) | 124.83 | 52 | — | 1,073 | 61 | 304,393 | 67,350 | 3,761 |
+| 6 | [Superpowers (obra/superpowers)](https://github.com/obra/superpowers) | [Programación y flujo de desarrollo](categories/es/coding.md) | 118.76 | 78 | 351 | 347 | 41 | 116,372 | 333,298 | 29,884 |
+| 7 | [Remotion skills (remotion-dev/skills & community Remotion skills)](https://github.com/remotion-dev/skills) | [Creación de vídeo, imagen y medios](categories/es/media.md) | 116.27 | 14 | — | 1,322 | 117 | 174,220 | 8,830 | 999 |
+| 8 | [Emil Kowalski skills (emilkowalski/skills)](https://github.com/emilkowalski/skills) | [Diseño e interfaz front-end](categories/es/design.md) | 113.48 | 20 | — | 610 | 39 | 92,641 | 63,005 | 3,796 |
+| 9 | [Matt Pocock skills (mattpocock/skills)](https://github.com/mattpocock/skills) | [Programación y flujo de desarrollo](categories/es/coding.md) | 112.56 | 42 | — | 300 | 23 | 106,745 | 340,443 | 28,889 |
+| 10 | [Taste skill (Leonxlnx/taste-skill)](https://github.com/Leonxlnx/taste-skill) | [Diseño e interfaz front-end](categories/es/design.md) | 108.72 | 49 | — | 209 | 8 | 63,502 | 125,967 | 8,548 |
+| 11 | [Marketing Skills (coreyhaines31/marketingskills)](https://github.com/coreyhaines31/marketingskills) | [Marketing y crecimiento](categories/es/marketing.md) | 93.13 | 7 | — | 179 | 17 | 11,988 | 64,567 | 9,552 |
+| 12 | frontend-design (Anthropic official) | [Diseño e interfaz front-end](categories/es/design.md) | 82.36 | 23 | — | 126 | 7 | 8,941 | — | — |
+| 13 | [Context7 (upstash/context7)](https://github.com/upstash/context7) | [Programación y flujo de desarrollo](categories/es/coding.md) | 77.54 | 9 | — | 36 | 18 | 1,186 | 65,942 | 3,311 |
+| 14 | [Scenario skills (scenario-labs/skills)](https://github.com/scenario-labs/skills) | [Creación de vídeo, imagen y medios](categories/es/media.md) | 77.40 | 3 | — | 90 | 7 | 5,288 | 4,833 | 462 |
+| 15 | [claude-mem (thedotmack/claude-mem)](https://github.com/thedotmack/claude-mem) | [Programación y flujo de desarrollo](categories/es/coding.md) | 76.26 | 6 | 169 | 35 | 18 | 1,400 | 121,873 | 10,627 |
+| 16 | [Andrej Karpathy skills (forrestchang/andrej-karpathy-skills)](https://github.com/multica-ai/andrej-karpathy-skills) | [Programación y flujo de desarrollo](categories/es/coding.md) | 66.09 | 7 | 79 | 7 | 1 | 268 | 238,773 | 23,710 |
+| 17 | [ffmpeg-skill (kajisho5)](https://github.com/kajisho5/ffmpeg-skill) | [Creación de vídeo, imagen y medios](categories/es/media.md) | 65.66 | 6 | — | 17 | 2 | 2,103 | 14,496 | 1,132 |
+| 18 | [REA - Reverse Engineer Anything (morluto/rea)](https://github.com/morluto/rea) | [Auditoría de seguridad e ingeniería inversa](categories/es/security.md) | 64.36 | 5 | 197 | 12 | 0 | 1,313 | 490,469 | 118,472 |
+| 19 | [Addy Osmani agent-skills](https://github.com/addyosmani/agent-skills) | [Programación y flujo de desarrollo](categories/es/coding.md) | 60.70 | 3 | — | 13 | 0 | 653 | 122,874 | 12,770 |
 | 20 | Skill managers (Skills Hub / Prism) | [Colecciones, directorios y gestores de skills](categories/es/directory.md) | 55.36 | 4 | — | 25 | 6 | 2,192 | — | — |
 
 ## Fórmula de popularidad

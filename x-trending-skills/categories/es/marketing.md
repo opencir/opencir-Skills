@@ -2,7 +2,7 @@
 
 # Marketing y crecimiento
 
-Puesto de la categoría: **#6** · Popularidad: **119.33** · Instantánea: 2026-12-05
+Puesto de la categoría: **#6** · Popularidad: **121.12** · Instantánea: 2026-12-06
 
 [← Volver al resumen](../../README.es.md)
 
@@ -10,9 +10,9 @@ Puesto de la categoría: **#6** · Popularidad: **119.33** · Instantánea: 2026
 
 - **Uso**: Skills de optimización de conversión (CRO), redacción publicitaria, SEO, analítica y crecimiento para agentes.
 - **Descripción**: Skills de marketing para Claude Code y agentes de IA.
-- **Popularidad**: 93.13 (#11 general)
-- **Referencias en X**: 7 posts que la mencionan · posts en X en 7 días: — · Me gusta: 179 · Reposts: 17 · citas: 2 · respuestas: 23 · guardados: 253 · Impresiones: 11,988
-- **Uso en GitHub**: [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · ⭐ 64,567 · Forks: 9,552
+- **Popularidad**: 94.92 (#11 general)
+- **Referencias en X**: 9 posts que la mencionan · posts en X en 7 días: — · Me gusta: 179 · Reposts: 17 · citas: 2 · respuestas: 23 · guardados: 253 · Impresiones: 11,999
+- **Uso en GitHub**: [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · ⭐ 64,783 · Forks: 9,600
 - **Fuente**:
   - https://x.com/PaulKlayVC/status/2128853595013492774
   - https://x.com/dwbdsg2023/status/2128694450792882413
@@ -21,8 +21,9 @@ Puesto de la categoría: **#6** · Popularidad: **119.33** · Instantánea: 2026
   - https://x.com/AIMonsoonX/status/2128459318039114015
   - https://x.com/ShubhamSharma_8/status/2128861218001789355
   - https://x.com/iHamadFahad7/status/2129156109458128973
+  - https://x.com/grok/status/2129548854374625653
   - Enlaces: https://github.com/ComposioHQ/awesome-claude-skills · https://github.com/anthropics/knowledge-work-plugins · https://github.com/coreyhaines31/marketingskills · https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/ · https://www.skills.sh/coreyhaines31/marketingskills/ai-seo · https://www.skills.sh/coreyhaines31/marketingskills/churn-prevention
-- Primera / última aparición: 2026-11-10T22:00:00Z / 2026-12-05T10:09:08Z (UTC)
+- Primera / última aparición: 2026-11-10T22:00:00Z / 2026-12-06T20:49:54Z (UTC)
 
 ## 2. youtube-agent-skill (utillayer)
 

@@ -2,7 +2,7 @@
 
 # Marketing & growth
 
-Category rank: **#6** · Heat: **119.33** · Snapshot: 2026-12-05
+Category rank: **#6** · Heat: **121.12** · Snapshot: 2026-12-06
 
 [← Back to overview](../README.md)
 
@@ -10,9 +10,9 @@ Category rank: **#6** · Heat: **119.33** · Snapshot: 2026-12-05
 
 - **Purpose**: CRO, copywriting, SEO, analytics and growth skills for agents.
 - **Description**: Marketing skills for Claude Code and AI agents.
-- **Heat**: 93.13 (#11 overall)
-- **X references**: 7 mention posts · X posts in 7 days: — · Likes: 179 · Reposts: 17 · quotes: 2 · replies: 23 · bookmarks: 253 · Impressions: 11,988
-- **GitHub usage**: [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · ⭐ 64,567 · Forks: 9,552
+- **Heat**: 94.92 (#11 overall)
+- **X references**: 9 mention posts · X posts in 7 days: — · Likes: 179 · Reposts: 17 · quotes: 2 · replies: 23 · bookmarks: 253 · Impressions: 11,999
+- **GitHub usage**: [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · ⭐ 64,783 · Forks: 9,600
 - **Source**:
   - https://x.com/PaulKlayVC/status/2128853595013492774
   - https://x.com/dwbdsg2023/status/2128694450792882413
@@ -21,8 +21,9 @@ Category rank: **#6** · Heat: **119.33** · Snapshot: 2026-12-05
   - https://x.com/AIMonsoonX/status/2128459318039114015
   - https://x.com/ShubhamSharma_8/status/2128861218001789355
   - https://x.com/iHamadFahad7/status/2129156109458128973
+  - https://x.com/grok/status/2129548854374625653
   - Links: https://github.com/ComposioHQ/awesome-claude-skills · https://github.com/anthropics/knowledge-work-plugins · https://github.com/coreyhaines31/marketingskills · https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/ · https://www.skills.sh/coreyhaines31/marketingskills/ai-seo · https://www.skills.sh/coreyhaines31/marketingskills/churn-prevention
-- First / last seen: 2026-11-10T22:00:00Z / 2026-12-05T10:09:08Z (UTC)
+- First / last seen: 2026-11-10T22:00:00Z / 2026-12-06T20:49:54Z (UTC)
 
 ## 2. youtube-agent-skill (utillayer)
 

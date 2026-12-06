@@ -2,7 +2,7 @@
 
 # Marketing et croissance
 
-Rang de la catégorie: **#6** · Popularité: **119.33** · Instantané: 2026-12-05
+Rang de la catégorie: **#6** · Popularité: **121.12** · Instantané: 2026-12-06
 
 [← Retour à la vue d'ensemble](../../README.fr.md)
 
@@ -10,9 +10,9 @@ Rang de la catégorie: **#6** · Popularité: **119.33** · Instantané: 2026-12
 
 - **Usage**: Skills d'optimisation de conversion (CRO), de rédaction, de SEO, d'analytics et de growth pour les agents.
 - **Description**: Skills marketing pour Claude Code et les agents IA.
-- **Popularité**: 93.13 (#11 général)
-- **Références X**: 7 posts mentionnant · posts X sur 7 jours: — · J'aime: 179 · Reposts: 17 · citations: 2 · réponses: 23 · signets: 253 · Impressions: 11,988
-- **Usage GitHub**: [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · ⭐ 64,567 · Forks: 9,552
+- **Popularité**: 94.92 (#11 général)
+- **Références X**: 9 posts mentionnant · posts X sur 7 jours: — · J'aime: 179 · Reposts: 17 · citations: 2 · réponses: 23 · signets: 253 · Impressions: 11,999
+- **Usage GitHub**: [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · ⭐ 64,783 · Forks: 9,600
 - **Source**:
   - https://x.com/PaulKlayVC/status/2128853595013492774
   - https://x.com/dwbdsg2023/status/2128694450792882413
@@ -21,8 +21,9 @@ Rang de la catégorie: **#6** · Popularité: **119.33** · Instantané: 2026-12
   - https://x.com/AIMonsoonX/status/2128459318039114015
   - https://x.com/ShubhamSharma_8/status/2128861218001789355
   - https://x.com/iHamadFahad7/status/2129156109458128973
+  - https://x.com/grok/status/2129548854374625653
   - Liens: https://github.com/ComposioHQ/awesome-claude-skills · https://github.com/anthropics/knowledge-work-plugins · https://github.com/coreyhaines31/marketingskills · https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/ · https://www.skills.sh/coreyhaines31/marketingskills/ai-seo · https://www.skills.sh/coreyhaines31/marketingskills/churn-prevention
-- Première / dernière apparition: 2026-11-10T22:00:00Z / 2026-12-05T10:09:08Z (UTC)
+- Première / dernière apparition: 2026-11-10T22:00:00Z / 2026-12-06T20:49:54Z (UTC)
 
 ## 2. youtube-agent-skill (utillayer)
 

@@ -2,7 +2,7 @@
 
 # Automation & infrastructure
 
-Category rank: **#8** · Heat: **56.71** · Snapshot: 2026-12-06
+Category rank: **#9** · Heat: **56.72** · Snapshot: 2026-12-07
 
 [← Back to overview](../README.md)
 
@@ -10,9 +10,9 @@ Category rank: **#8** · Heat: **56.71** · Snapshot: 2026-12-06
 
 - **Purpose**: Teaches agents to use the Gemini API/SDK correctly.
 - **Description**: Skills for the Gemini API, SDK and model/agent interactions.
-- **Heat**: 34.69 (#28 overall)
+- **Heat**: 34.70 (#27 overall)
 - **X references**: 7 mention posts · X posts in 7 days: — · Likes: 0 · Reposts: 0 · quotes: 0 · replies: 1 · bookmarks: 0 · Impressions: 217
-- **GitHub usage**: [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) · ⭐ 5,116 · Forks: 564
+- **GitHub usage**: [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) · ⭐ 5,144 · Forks: 570
 - **Source**:
   - https://x.com/rakuraku2ai/status/2127701699620139108
   - https://x.com/Abdulrahmanpz/status/2128905664533549536
@@ -28,9 +28,9 @@ Category rank: **#8** · Heat: **56.71** · Snapshot: 2026-12-06
 
 - **Purpose**: Official skills for Google products and Google Cloud.
 - **Description**: Agent Skills for Google products and technologies.
-- **Heat**: 22.02 (#30 overall)
+- **Heat**: 22.02 (#29 overall)
 - **X references**: 2 mention posts · X posts in 7 days: — · Likes: 0 · Reposts: 0 · quotes: 0 · replies: 0 · bookmarks: 0 · Impressions: 30
-- **GitHub usage**: [google/skills](https://github.com/google/skills) · ⭐ 25,692 · Forks: 2,124
+- **GitHub usage**: [google/skills](https://github.com/google/skills) · ⭐ 25,755 · Forks: 2,129
 - **Source**:
   - https://x.com/PixelSenpaiAI/status/2128467448089448635
   - https://x.com/lanyang_ai/status/2129539606358225188

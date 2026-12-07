@@ -2,7 +2,7 @@
 
 # 安全审计与逆向
 
-分类排名: **#7** · 热度: **106.74** · 快照日期: 2026-12-06
+分类排名: **#7** · 热度: **87.22** · 快照日期: 2026-12-07
 
 [← 返回总览](../../README.zh.md)
 
@@ -10,12 +10,10 @@
 
 - **用途**：让智能体从应用行为一直逆向到原生二进制；X 上常与“如何防御 REA”一起讨论。
 - **描述**：“用智能体逆向任何东西，从应用行为到原生二进制。”
-- **热度**：67.03 (#17 总榜)
-- **X 引用**：7 条提及帖子 · X 7 天总帖数: 185 · 点赞: 12 · 转发: 0 · 引用: 0 · 回复: 10 · 收藏: 5 · 曝光: 1,350
-- **GitHub 使用量**：[morluto/rea](https://github.com/morluto/rea) · ⭐ 491,392 · Forks: 118,597
+- **热度**：47.51 (#20 总榜)
+- **X 引用**：5 条提及帖子 · X 7 天总帖数: 166 · 点赞: 0 · 转发: 0 · 引用: 0 · 回复: 4 · 收藏: 0 · 曝光: 47
+- **GitHub 使用量**：[morluto/rea](https://github.com/morluto/rea) · ⭐ 492,487 · Forks: 118,791
 - **来源**:
-  - https://x.com/Lniosytest/status/2127418759686275178
-  - https://x.com/Phoenix21ovo/status/2127329581892079846
   - https://x.com/AgentSignalLab/status/2127749564127945198
   - https://x.com/AgentSignalLab/status/2128111950269956137
   - https://x.com/AgentSignalLab/status/2128474339016376659
@@ -28,9 +26,9 @@
 
 - **用途**：多阶段安全审计：发现漏洞的 AI 与验证漏洞的 AI 分离，每个发现都被独立证实。
 - **描述**：面向编程智能体的多阶段安全审计技能，输出经独立验证、机器可读的结果。
-- **热度**：39.71 (#27 总榜)
-- **X 引用**：3 条提及帖子 · X 7 天总帖数: 95 · 点赞: 1 · 转发: 0 · 引用: 0 · 回复: 2 · 收藏: 0 · 曝光: 98
-- **GitHub 使用量**：[cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) · ⭐ 82,788 · Forks: 5,650
+- **热度**：39.71 (#23 总榜)
+- **X 引用**：3 条提及帖子 · X 7 天总帖数: 85 · 点赞: 1 · 转发: 0 · 引用: 0 · 回复: 2 · 收藏: 0 · 曝光: 98
+- **GitHub 使用量**：[cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) · ⭐ 83,075 · Forks: 5,681
 - **来源**:
   - https://x.com/UndercodeUpdate/status/2128237562317635995
   - https://x.com/grok/status/2128251409816592704

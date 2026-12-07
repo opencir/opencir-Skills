@@ -2,7 +2,7 @@
 
 # Automatización e infraestructura
 
-Puesto de la categoría: **#8** · Popularidad: **56.71** · Instantánea: 2026-12-06
+Puesto de la categoría: **#9** · Popularidad: **56.72** · Instantánea: 2026-12-07
 
 [← Volver al resumen](../../README.es.md)
 
@@ -10,9 +10,9 @@ Puesto de la categoría: **#8** · Popularidad: **56.71** · Instantánea: 2026-
 
 - **Uso**: Enseña a los agentes a usar correctamente la API y el SDK de Gemini.
 - **Descripción**: Skills para la API de Gemini, el SDK y las interacciones entre modelo y agente.
-- **Popularidad**: 34.69 (#28 general)
+- **Popularidad**: 34.70 (#27 general)
 - **Referencias en X**: 7 posts que la mencionan · posts en X en 7 días: — · Me gusta: 0 · Reposts: 0 · citas: 0 · respuestas: 1 · guardados: 0 · Impresiones: 217
-- **Uso en GitHub**: [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) · ⭐ 5,116 · Forks: 564
+- **Uso en GitHub**: [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) · ⭐ 5,144 · Forks: 570
 - **Fuente**:
   - https://x.com/rakuraku2ai/status/2127701699620139108
   - https://x.com/Abdulrahmanpz/status/2128905664533549536
@@ -28,9 +28,9 @@ Puesto de la categoría: **#8** · Popularidad: **56.71** · Instantánea: 2026-
 
 - **Uso**: Skills oficiales para los productos de Google y Google Cloud.
 - **Descripción**: Agent Skills para productos y tecnologías de Google.
-- **Popularidad**: 22.02 (#30 general)
+- **Popularidad**: 22.02 (#29 general)
 - **Referencias en X**: 2 posts que la mencionan · posts en X en 7 días: — · Me gusta: 0 · Reposts: 0 · citas: 0 · respuestas: 0 · guardados: 0 · Impresiones: 30
-- **Uso en GitHub**: [google/skills](https://github.com/google/skills) · ⭐ 25,692 · Forks: 2,124
+- **Uso en GitHub**: [google/skills](https://github.com/google/skills) · ⭐ 25,755 · Forks: 2,129
 - **Fuente**:
   - https://x.com/PixelSenpaiAI/status/2128467448089448635
   - https://x.com/lanyang_ai/status/2129539606358225188

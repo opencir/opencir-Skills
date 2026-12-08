@@ -2,7 +2,7 @@
 
 # Données web et recherche
 
-Rang de la catégorie: **#8** · Popularité: **65.35** · Instantané: 2026-12-07
+Rang de la catégorie: **#8** · Popularité: **65.35** · Instantané: 2026-12-08
 
 [← Retour à la vue d'ensemble](../../README.fr.md)
 
@@ -11,8 +11,8 @@ Rang de la catégorie: **#8** · Popularité: **65.35** · Instantané: 2026-12-
 - **Usage**: Transforme des pages web en direct en texte et données propres exploitables par un agent (scraping, crawl, recherche).
 - **Description**: Bibliothèque de données web avec intégrations skill pour agents et serveur MCP.
 - **Popularité**: 55.97 (#17 général)
-- **Références X**: 4 posts mentionnant · posts X sur 7 jours: 129 · J'aime: 6 · Reposts: 1 · citations: 0 · réponses: 2 · signets: 4 · Impressions: 607
-- **Usage GitHub**: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 217,983 · Forks: 11,590
+- **Références X**: 4 posts mentionnant · posts X sur 7 jours: 131 · J'aime: 6 · Reposts: 1 · citations: 0 · réponses: 2 · signets: 4 · Impressions: 607
+- **Usage GitHub**: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 218,372 · Forks: 11,531
 - **Source**:
   - https://x.com/kevshaww/status/2129735757514375330
   - https://x.com/mokhames1987/status/2128287300249383034

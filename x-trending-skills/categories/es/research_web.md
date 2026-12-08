@@ -2,7 +2,7 @@
 
 # Datos web e investigación
 
-Puesto de la categoría: **#8** · Popularidad: **65.35** · Instantánea: 2026-12-07
+Puesto de la categoría: **#8** · Popularidad: **65.35** · Instantánea: 2026-12-08
 
 [← Volver al resumen](../../README.es.md)
 
@@ -11,8 +11,8 @@ Puesto de la categoría: **#8** · Popularidad: **65.35** · Instantánea: 2026-
 - **Uso**: Convierte páginas web en vivo en texto y datos limpios que un agente puede usar (scraping, rastreo, búsqueda).
 - **Descripción**: Biblioteca de datos web con integraciones de skill para agentes y servidor MCP.
 - **Popularidad**: 55.97 (#17 general)
-- **Referencias en X**: 4 posts que la mencionan · posts en X en 7 días: 129 · Me gusta: 6 · Reposts: 1 · citas: 0 · respuestas: 2 · guardados: 4 · Impresiones: 607
-- **Uso en GitHub**: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 217,983 · Forks: 11,590
+- **Referencias en X**: 4 posts que la mencionan · posts en X en 7 días: 131 · Me gusta: 6 · Reposts: 1 · citas: 0 · respuestas: 2 · guardados: 4 · Impresiones: 607
+- **Uso en GitHub**: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 218,372 · Forks: 11,531
 - **Fuente**:
   - https://x.com/kevshaww/status/2129735757514375330
   - https://x.com/mokhames1987/status/2128287300249383034

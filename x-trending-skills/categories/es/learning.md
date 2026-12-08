@@ -2,7 +2,7 @@
 
 # Aprendizaje y conocimiento convertido en skills
 
-Puesto de la categoría: **#10** · Popularidad: **19.78** · Instantánea: 2026-12-07
+Puesto de la categoría: **#10** · Popularidad: **19.78** · Instantánea: 2026-12-08
 
 [← Volver al resumen](../../README.es.md)
 

@@ -2,7 +2,7 @@
 
 # Web data & research
 
-Category rank: **#8** · Heat: **65.35** · Snapshot: 2026-12-07
+Category rank: **#8** · Heat: **65.35** · Snapshot: 2026-12-08
 
 [← Back to overview](../README.md)
 
@@ -11,8 +11,8 @@ Category rank: **#8** · Heat: **65.35** · Snapshot: 2026-12-07
 - **Purpose**: Turns live web pages into clean text/data an agent can use (scrape, crawl, search).
 - **Description**: Web-data library with agent skill and MCP server integrations.
 - **Heat**: 55.97 (#17 overall)
-- **X references**: 4 mention posts · X posts in 7 days: 129 · Likes: 6 · Reposts: 1 · quotes: 0 · replies: 2 · bookmarks: 4 · Impressions: 607
-- **GitHub usage**: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 217,983 · Forks: 11,590
+- **X references**: 4 mention posts · X posts in 7 days: 131 · Likes: 6 · Reposts: 1 · quotes: 0 · replies: 2 · bookmarks: 4 · Impressions: 607
+- **GitHub usage**: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 218,372 · Forks: 11,531
 - **Source**:
   - https://x.com/kevshaww/status/2129735757514375330
   - https://x.com/mokhames1987/status/2128287300249383034

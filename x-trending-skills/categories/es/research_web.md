@@ -2,7 +2,7 @@
 
 # Datos web e investigación
 
-Puesto de la categoría: **#8** · Popularidad: **65.35** · Instantánea: 2026-12-08
+Puesto de la categoría: **#5** · Popularidad: **187.32** · Instantánea: 2026-12-09
 
 [← Volver al resumen](../../README.es.md)
 
@@ -10,24 +10,38 @@ Puesto de la categoría: **#8** · Popularidad: **65.35** · Instantánea: 2026-
 
 - **Uso**: Convierte páginas web en vivo en texto y datos limpios que un agente puede usar (scraping, rastreo, búsqueda).
 - **Descripción**: Biblioteca de datos web con integraciones de skill para agentes y servidor MCP.
-- **Popularidad**: 55.97 (#17 general)
-- **Referencias en X**: 4 posts que la mencionan · posts en X en 7 días: 131 · Me gusta: 6 · Reposts: 1 · citas: 0 · respuestas: 2 · guardados: 4 · Impresiones: 607
-- **Uso en GitHub**: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 218,372 · Forks: 11,531
+- **Popularidad**: 87.01 (#15 general)
+- **Referencias en X**: 4 posts que la mencionan · posts en X en 7 días: — · Me gusta: 111 · Reposts: 13 · citas: 0 · respuestas: 3 · guardados: 193 · Impresiones: 5,009
+- **Uso en GitHub**: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 218,678 · Forks: 11,530
 - **Fuente**:
+  - https://x.com/edmar_neto/status/2130672566230720576
   - https://x.com/kevshaww/status/2129735757514375330
-  - https://x.com/mokhames1987/status/2128287300249383034
   - https://x.com/wjsz2070/status/2128445483081408881
   - https://x.com/cursorvers/status/2129908789063397598
-  - Enlaces: https://github.com/firecrawl/firecrawl
-- Primera / última aparición: 2026-11-08T03:15:00Z / 2026-12-07T12:00:01Z (UTC)
+  - Enlaces: https://github.com/anthropics/claude-for-legal · https://github.com/anthropics/skills · https://github.com/blader/humanizer · https://github.com/carloslimadv/biblioteca-prompts-juridicos · https://github.com/data-privacy-stack/presidio · https://github.com/emidio-trancoso/advocacia-aberta
+- Primera / última aparición: 2026-11-08T03:15:00Z / 2026-12-09T14:35:00Z (UTC)
 
-## 2. Oxylabs web-api-skills
+## 2. agent-browser (vercel-labs)
+
+- **Uso**: CLI de automatización de navegador + skills para que los agentes manejen páginas web reales.
+- **Descripción**: CLI de automatización de navegador para agentes de IA, con skills ajustadas a cada versión.
+- **Popularidad**: 71.47 (#19 general)
+- **Referencias en X**: 2 posts que la mencionan · posts en X en 7 días: — · Me gusta: 57 · Reposts: 4 · citas: 0 · respuestas: 11 · guardados: 50 · Impresiones: 2,631
+- **Uso en GitHub**: [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) · ⭐ 55,976 · Forks: 3,902
+- **Fuente**:
+  - https://x.com/kobaHUB/status/2130666499652173851
+  - https://x.com/mr_mofun/status/2130697732805296520
+  - Enlaces: https://github.com/JuliusBrussee/caveman · https://github.com/anthropics/claude-plugins-official · https://github.com/anthropics/skills · https://github.com/mattpocock/skills · https://github.com/obra/superpowers · https://github.com/vercel-labs/agent-browser
+- Primera / última aparición: 2026-11-07T22:15:00Z / 2026-12-09T16:15:00Z (UTC)
+
+## 3. Oxylabs web-api-skills
 
 - **Uso**: Da a los agentes herramientas de búsqueda y scraping a través de la Web API de Oxylabs.
 - **Descripción**: Plugin de Claude Code y skills para la Web API de Oxylabs.
-- **Popularidad**: 9.38 (#31 general)
-- **Referencias en X**: 1 posts que la mencionan · posts en X en 7 días: — · Me gusta: 0 · Reposts: 0 · citas: 0 · respuestas: 0 · guardados: 0 · Impresiones: 9
+- **Popularidad**: 28.84 (#29 general)
+- **Referencias en X**: 1 posts que la mencionan · posts en X en 7 días: — · Me gusta: 4 · Reposts: 0 · citas: 0 · respuestas: 2 · guardados: 0 · Impresiones: 5,079
 - **Uso en GitHub**: [oxylabs/web-api-skills](https://github.com/oxylabs/web-api-skills) · ⭐ 18 · Forks: 2
 - **Fuente**:
-  - https://x.com/MiraSynth0/status/2128241987505782935
-- Primera / última aparición: 2026-11-06T21:44:01Z / 2026-12-02T21:36:45Z (UTC)
+  - https://x.com/kadenscottai/status/2130661075502989777
+  - Enlaces: https://github.com/oxylabs/web-api-skills
+- Primera / última aparición: 2026-11-06T21:44:01Z / 2026-12-09T13:49:20Z (UTC)

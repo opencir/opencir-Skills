@@ -2,7 +2,7 @@
 
 # 网页数据与研究
 
-分类排名: **#8** · 热度: **65.35** · 快照日期: 2026-12-08
+分类排名: **#5** · 热度: **187.32** · 快照日期: 2026-12-09
 
 [← 返回总览](../../README.zh.md)
 
@@ -10,24 +10,38 @@
 
 - **用途**：把实时网页转成智能体可用的干净文本/数据（抓取、爬取、搜索）。
 - **描述**：网页数据库，提供智能体技能与 MCP 服务器集成。
-- **热度**：55.97 (#17 总榜)
-- **X 引用**：4 条提及帖子 · X 7 天总帖数: 131 · 点赞: 6 · 转发: 1 · 引用: 0 · 回复: 2 · 收藏: 4 · 曝光: 607
-- **GitHub 使用量**：[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 218,372 · Forks: 11,531
+- **热度**：87.01 (#15 总榜)
+- **X 引用**：4 条提及帖子 · X 7 天总帖数: — · 点赞: 111 · 转发: 13 · 引用: 0 · 回复: 3 · 收藏: 193 · 曝光: 5,009
+- **GitHub 使用量**：[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 218,678 · Forks: 11,530
 - **来源**:
+  - https://x.com/edmar_neto/status/2130672566230720576
   - https://x.com/kevshaww/status/2129735757514375330
-  - https://x.com/mokhames1987/status/2128287300249383034
   - https://x.com/wjsz2070/status/2128445483081408881
   - https://x.com/cursorvers/status/2129908789063397598
-  - 链接: https://github.com/firecrawl/firecrawl
-- 首次 / 最近出现: 2026-11-08T03:15:00Z / 2026-12-07T12:00:01Z (UTC)
+  - 链接: https://github.com/anthropics/claude-for-legal · https://github.com/anthropics/skills · https://github.com/blader/humanizer · https://github.com/carloslimadv/biblioteca-prompts-juridicos · https://github.com/data-privacy-stack/presidio · https://github.com/emidio-trancoso/advocacia-aberta
+- 首次 / 最近出现: 2026-11-08T03:15:00Z / 2026-12-09T14:35:00Z (UTC)
 
-## 2. Oxylabs web-api-skills
+## 2. agent-browser (vercel-labs)
+
+- **用途**：浏览器自动化 CLI 与技能，让智能体操作真实网页。
+- **描述**：面向 AI 智能体的浏览器自动化 CLI，附带版本匹配的技能。
+- **热度**：71.47 (#19 总榜)
+- **X 引用**：2 条提及帖子 · X 7 天总帖数: — · 点赞: 57 · 转发: 4 · 引用: 0 · 回复: 11 · 收藏: 50 · 曝光: 2,631
+- **GitHub 使用量**：[vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) · ⭐ 55,976 · Forks: 3,902
+- **来源**:
+  - https://x.com/kobaHUB/status/2130666499652173851
+  - https://x.com/mr_mofun/status/2130697732805296520
+  - 链接: https://github.com/JuliusBrussee/caveman · https://github.com/anthropics/claude-plugins-official · https://github.com/anthropics/skills · https://github.com/mattpocock/skills · https://github.com/obra/superpowers · https://github.com/vercel-labs/agent-browser
+- 首次 / 最近出现: 2026-11-07T22:15:00Z / 2026-12-09T16:15:00Z (UTC)
+
+## 3. Oxylabs web-api-skills
 
 - **用途**：通过 Oxylabs Web API 给智能体提供搜索与抓取工具。
 - **描述**：Oxylabs Web API 的 Claude Code 插件与技能。
-- **热度**：9.38 (#31 总榜)
-- **X 引用**：1 条提及帖子 · X 7 天总帖数: — · 点赞: 0 · 转发: 0 · 引用: 0 · 回复: 0 · 收藏: 0 · 曝光: 9
+- **热度**：28.84 (#29 总榜)
+- **X 引用**：1 条提及帖子 · X 7 天总帖数: — · 点赞: 4 · 转发: 0 · 引用: 0 · 回复: 2 · 收藏: 0 · 曝光: 5,079
 - **GitHub 使用量**：[oxylabs/web-api-skills](https://github.com/oxylabs/web-api-skills) · ⭐ 18 · Forks: 2
 - **来源**:
-  - https://x.com/MiraSynth0/status/2128241987505782935
-- 首次 / 最近出现: 2026-11-06T21:44:01Z / 2026-12-02T21:36:45Z (UTC)
+  - https://x.com/kadenscottai/status/2130661075502989777
+  - 链接: https://github.com/oxylabs/web-api-skills
+- 首次 / 最近出现: 2026-11-06T21:44:01Z / 2026-12-09T13:49:20Z (UTC)

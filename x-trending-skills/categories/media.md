@@ -2,7 +2,7 @@
 
 # Video, image & media creation
 
-Category rank: **#3** · Heat: **297.32** · Snapshot: 2026-12-08
+Category rank: **#3** · Heat: **316.85** · Snapshot: 2026-12-09
 
 [← Back to overview](../README.md)
 
@@ -10,9 +10,9 @@ Category rank: **#3** · Heat: **297.32** · Snapshot: 2026-12-08
 
 - **Purpose**: Lets agents build programmatic videos with Remotion (React video).
 - **Description**: Official Remotion Agent Skills plus community Remotion skills shared on X.
-- **Heat**: 119.43 (#4 overall)
-- **X references**: 20 mention posts · X posts in 7 days: — · Likes: 1,401 · Reposts: 121 · quotes: 4 · replies: 49 · bookmarks: 2,404 · Impressions: 178,289
-- **GitHub usage**: [remotion-dev/skills](https://github.com/remotion-dev/skills) · ⭐ 9,016 · Forks: 1,025
+- **Heat**: 119.05 (#6 overall)
+- **X references**: 19 mention posts · X posts in 7 days: — · Likes: 1,401 · Reposts: 121 · quotes: 4 · replies: 49 · bookmarks: 2,404 · Impressions: 178,283
+- **GitHub usage**: [remotion-dev/skills](https://github.com/remotion-dev/skills) · ⭐ 9,068 · Forks: 1,029
 - **Source**:
   - https://x.com/okapi_fukugyo/status/2129051702498394287
   - https://x.com/samuelbushii/status/2128508141612519484
@@ -25,45 +25,46 @@ Category rank: **#3** · Heat: **297.32** · Snapshot: 2026-12-08
   - Links: https://github.com/Comfy-Org/ComfyUI · https://github.com/Leonxlnx/taste-skill · https://github.com/MengTo/Skills · https://github.com/Nutlope/hallmark · https://github.com/coreyhaines31/marketingskills · https://github.com/emilkowalski/s
 - First / last seen: 2026-11-11T12:09:52Z / 2026-12-08T08:59:22Z (UTC)
 
-## 2. Scenario skills (scenario-labs/skills)
+## 2. Higgsfield skills (higgsfield-ai/skills)
 
-- **Purpose**: Production images, video, audio and 3D from any agent via 750+ models, with price quotes before spending.
-- **Description**: 81 MIT-licensed agent skills that pick the right model and call Scenario's MCP.
-- **Heat**: 67.71 (#15 overall)
-- **X references**: 3 mention posts · X posts in 7 days: — · Likes: 42 · Reposts: 2 · quotes: 0 · replies: 6 · bookmarks: 42 · Impressions: 2,506
-- **GitHub usage**: [scenario-labs/skills](https://github.com/scenario-labs/skills) · ⭐ 4,921 · Forks: 474
+- **Purpose**: Adds image and video generation (product photos, brand kits, videos) inside coding agents.
+- **Description**: Higgsfield's skills for Claude Code, Cursor and Codex.
+- **Heat**: 80.68 (#17 overall)
+- **X references**: 3 mention posts · X posts in 7 days: — · Likes: 137 · Reposts: 107 · quotes: 0 · replies: 14 · bookmarks: 21 · Impressions: 4,778
+- **GitHub usage**: [higgsfield-ai/skills](https://github.com/higgsfield-ai/skills) · ⭐ 2,170 · Forks: 383
 - **Source**:
-  - https://x.com/0xclayo/status/2128200841190375668
-  - https://x.com/dkare1009/status/2129640170161107385
-  - https://x.com/ImTimothyVang/status/2130370202990989780
-  - Links: https://github.com/scenario-labs/skills
-- First / last seen: 2026-11-09T06:42:15Z / 2026-12-08T18:33:31Z (UTC)
+  - https://x.com/CuiMao/status/2130776893523923260
+  - https://x.com/MUMUAI66/status/2129438900309651568
+  - https://x.com/4am_bat/status/2128502828503351351
+- First / last seen: 2026-11-06T07:49:05Z / 2026-12-09T21:29:33Z (UTC)
 
 ## 3. ffmpeg-skill (kajisho5)
 
 - **Purpose**: Local video editing for coding agents through 42 FFmpeg tools.
 - **Description**: Local video editor for coding agents with a machine-readable contract.
-- **Heat**: 65.73 (#16 overall)
-- **X references**: 6 mention posts · X posts in 7 days: — · Likes: 15 · Reposts: 1 · quotes: 0 · replies: 13 · bookmarks: 12 · Impressions: 1,272
-- **GitHub usage**: [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) · ⭐ 15,216 · Forks: 1,160
+- **Heat**: 68.91 (#20 overall)
+- **X references**: 7 mention posts · X posts in 7 days: — · Likes: 19 · Reposts: 1 · quotes: 0 · replies: 18 · bookmarks: 13 · Impressions: 1,463
+- **GitHub usage**: [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) · ⭐ 15,488 · Forks: 1,178
 - **Source**:
   - https://x.com/p12bbbb/status/2128687143208063024
   - https://x.com/yiyirats/status/2129538850368475210
+  - https://x.com/CosmicUndercurr/status/2130732836890272057
   - https://x.com/OwnYourCompute/status/2128957521562136728
   - https://x.com/grok/status/2130126060108783925
   - https://x.com/weny2024/status/2129694511429558780
   - https://x.com/aa_zs26152/status/2128730049574474231
   - Links: https://github.com/heygen-com/hyperframes · https://github.com/kajisho5/ffmpeg-skill · https://github.com/remotion-dev/skills
-- First / last seen: 2026-11-12T01:56:30Z / 2026-12-08T02:23:23Z (UTC)
+- First / last seen: 2026-11-12T01:56:30Z / 2026-12-09T18:34:30Z (UTC)
 
-## 4. Higgsfield skills (higgsfield-ai/skills)
+## 4. Scenario skills (scenario-labs/skills)
 
-- **Purpose**: Adds image and video generation (product photos, brand kits, videos) inside coding agents.
-- **Description**: Higgsfield's skills for Claude Code, Cursor and Codex.
-- **Heat**: 44.45 (#21 overall)
-- **X references**: 2 mention posts · X posts in 7 days: — · Likes: 6 · Reposts: 0 · quotes: 0 · replies: 5 · bookmarks: 1 · Impressions: 407
-- **GitHub usage**: [higgsfield-ai/skills](https://github.com/higgsfield-ai/skills) · ⭐ 2,167 · Forks: 383
+- **Purpose**: Production images, video, audio and 3D from any agent via 750+ models, with price quotes before spending.
+- **Description**: 81 MIT-licensed agent skills that pick the right model and call Scenario's MCP.
+- **Heat**: 48.21 (#26 overall)
+- **X references**: 2 mention posts · X posts in 7 days: — · Likes: 8 · Reposts: 0 · quotes: 0 · replies: 3 · bookmarks: 5 · Impressions: 638
+- **GitHub usage**: [scenario-labs/skills](https://github.com/scenario-labs/skills) · ⭐ 4,973 · Forks: 480
 - **Source**:
-  - https://x.com/MUMUAI66/status/2129438900309651568
-  - https://x.com/4am_bat/status/2128502828503351351
-- First / last seen: 2026-11-06T07:49:05Z / 2026-12-06T04:52:51Z (UTC)
+  - https://x.com/dkare1009/status/2129640170161107385
+  - https://x.com/ImTimothyVang/status/2130370202990989780
+  - Links: https://github.com/scenario-labs/skills
+- First / last seen: 2026-11-09T06:42:15Z / 2026-12-08T18:33:31Z (UTC)

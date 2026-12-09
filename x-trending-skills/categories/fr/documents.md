@@ -2,7 +2,7 @@
 
 # Documents et bureautique
 
-Rang de la catégorie: **#6** · Popularité: **115.75** · Instantané: 2026-12-08
+Rang de la catégorie: **#8** · Popularité: **123.90** · Instantané: 2026-12-09
 
 [← Retour à la vue d'ensemble](../../README.fr.md)
 
@@ -10,17 +10,17 @@ Rang de la catégorie: **#6** · Popularité: **115.75** · Instantané: 2026-12
 
 - **Usage**: Collection officielle de skills d'Anthropic ; les document-skills permettent à Claude de créer et modifier des fichiers Word, Excel, PowerPoint et PDF.
 - **Description**: Dépôt public d'Agent Skills (dossiers contenant un SKILL.md et des scripts). Installation dans Claude Code via /plugin marketplace add anthropics/skills, puis document-skills ou example-skills.
-- **Popularité**: 115.75 (#6 général)
-- **Références X**: 71 posts mentionnant · posts X sur 7 jours: 188 · J'aime: 298 · Reposts: 24 · citations: 4 · réponses: 96 · signets: 251 · Impressions: 20,479
-- **Usage GitHub**: [anthropics/skills](https://github.com/anthropics/skills) · ⭐ 205,901 · Forks: 24,121
+- **Popularité**: 123.90 (#4 général)
+- **Références X**: 72 posts mentionnant · posts X sur 7 jours: — · J'aime: 589 · Reposts: 98 · citations: 2 · réponses: 136 · signets: 649 · Impressions: 33,375
+- **Usage GitHub**: [anthropics/skills](https://github.com/anthropics/skills) · ⭐ 206,362 · Forks: 24,157
 - **Source**:
-  - https://x.com/naka_1717/status/2128059231882596616
+  - https://x.com/AbirOnAI/status/2130591624912834566
+  - https://x.com/edmar_neto/status/2130672566230720576
+  - https://x.com/crlaze/status/2130734648644800998
+  - https://x.com/kobaHUB/status/2130666499652173851
   - https://x.com/shmidtqq/status/2129683882807300210
   - https://x.com/yurshevv/status/2130068497426268212
+  - https://x.com/0xBurdete/status/2130696561000620458
   - https://x.com/czmbt666/status/2129560425100628277
-  - https://x.com/hexobuilds/status/2129641135878373625
-  - https://x.com/0xkurt/status/2128046575817478546
-  - https://x.com/achxvi/status/2128398845021425690
-  - https://x.com/kuroqnt/status/2128875590165905460
-  - Liens: https://Claude.ai · https://claude.ai/ · https://claude.ai/install · https://github.com/Leonxlnx/taste-skill · https://github.com/Nutlope/hallmark · https://github.com/alirezarezvani/claude-skills
-- Première / dernière apparition: 2026-11-07T18:26:50Z / 2026-12-08T20:02:01Z (UTC)
+  - Liens: https://agentskills.io/ · https://aistudio.google.com/docs/prompting-strategies · https://anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills · https://claude.ai/install · https://claude.com/product/design · https://claude.com/resources/articles/improving-frontend-design-through-skills
+- Première / dernière apparition: 2026-11-07T18:26:50Z / 2026-12-09T21:09:12Z (UTC)

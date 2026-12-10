@@ -2,7 +2,7 @@
 
 # Automation & infrastructure
 
-Category rank: **#6** · Heat: **151.24** · Snapshot: 2026-12-09
+Category rank: **#6** · Heat: **149.47** · Snapshot: 2026-12-10
 
 [← Back to overview](../README.md)
 
@@ -10,9 +10,9 @@ Category rank: **#6** · Heat: **151.24** · Snapshot: 2026-12-09
 
 - **Purpose**: Teaches agents to use the Gemini API/SDK correctly.
 - **Description**: Skills for the Gemini API, SDK and model/agent interactions.
-- **Heat**: 92.17 (#13 overall)
+- **Heat**: 92.18 (#12 overall)
 - **X references**: 11 mention posts · X posts in 7 days: — · Likes: 160 · Reposts: 11 · quotes: 1 · replies: 11 · bookmarks: 255 · Impressions: 10,287
-- **GitHub usage**: [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) · ⭐ 5,222 · Forks: 581
+- **GitHub usage**: [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) · ⭐ 5,260 · Forks: 585
 - **Source**:
   - https://x.com/m4lkxx/status/2130683964381643202
   - https://x.com/FaridaNever/status/2130738109620896043
@@ -29,13 +29,12 @@ Category rank: **#6** · Heat: **151.24** · Snapshot: 2026-12-09
 
 - **Purpose**: Official skills for Google products and Google Cloud.
 - **Description**: Agent Skills for Google products and technologies.
-- **Heat**: 59.07 (#23 overall)
-- **X references**: 4 mention posts · X posts in 7 days: — · Likes: 12 · Reposts: 0 · quotes: 0 · replies: 1 · bookmarks: 13 · Impressions: 386
-- **GitHub usage**: [google/skills](https://github.com/google/skills) · ⭐ 25,855 · Forks: 2,132
+- **Heat**: 57.29 (#24 overall)
+- **X references**: 3 mention posts · X posts in 7 days: — · Likes: 12 · Reposts: 0 · quotes: 0 · replies: 1 · bookmarks: 13 · Impressions: 386
+- **GitHub usage**: [google/skills](https://github.com/google/skills) · ⭐ 25,911 · Forks: 2,137
 - **Source**:
   - https://x.com/mosquitexe/status/2130771828444397887
   - https://x.com/FaridaNever/status/2130738109620896043
-  - https://x.com/PixelSenpaiAI/status/2128467448089448635
   - https://x.com/lanyang_ai/status/2129539606358225188
   - Links: https://github.com/0xsline/StoryGen-Atelier · https://github.com/ChromeDevTools/chrome-devtools-mcp · https://github.com/GoogleChrome/modern-web-guidance · https://github.com/GoogleCloudPlatform/genmedia-creative-studio · https://github.com/VoltAgent/awesome-agent-skills · https://github.com/a2aproject/A2A
 - First / last seen: 2026-11-06T09:33:38Z / 2026-12-09T21:09:26Z (UTC)

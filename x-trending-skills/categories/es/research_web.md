@@ -2,7 +2,7 @@
 
 # Datos web e investigación
 
-Puesto de la categoría: **#5** · Popularidad: **187.32** · Instantánea: 2026-12-09
+Puesto de la categoría: **#5** · Popularidad: **188.07** · Instantánea: 2026-12-10
 
 [← Volver al resumen](../../README.es.md)
 
@@ -10,13 +10,12 @@ Puesto de la categoría: **#5** · Popularidad: **187.32** · Instantánea: 2026
 
 - **Uso**: Convierte páginas web en vivo en texto y datos limpios que un agente puede usar (scraping, rastreo, búsqueda).
 - **Descripción**: Biblioteca de datos web con integraciones de skill para agentes y servidor MCP.
-- **Popularidad**: 87.01 (#15 general)
-- **Referencias en X**: 4 posts que la mencionan · posts en X en 7 días: — · Me gusta: 111 · Reposts: 13 · citas: 0 · respuestas: 3 · guardados: 193 · Impresiones: 5,009
-- **Uso en GitHub**: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 218,678 · Forks: 11,530
+- **Popularidad**: 85.22 (#16 general)
+- **Referencias en X**: 3 posts que la mencionan · posts en X en 7 días: 19 · Me gusta: 111 · Reposts: 13 · citas: 0 · respuestas: 3 · guardados: 193 · Impresiones: 4,934
+- **Uso en GitHub**: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 219,023 · Forks: 11,545
 - **Fuente**:
   - https://x.com/edmar_neto/status/2130672566230720576
   - https://x.com/kevshaww/status/2129735757514375330
-  - https://x.com/wjsz2070/status/2128445483081408881
   - https://x.com/cursorvers/status/2129908789063397598
   - Enlaces: https://github.com/anthropics/claude-for-legal · https://github.com/anthropics/skills · https://github.com/blader/humanizer · https://github.com/carloslimadv/biblioteca-prompts-juridicos · https://github.com/data-privacy-stack/presidio · https://github.com/emidio-trancoso/advocacia-aberta
 - Primera / última aparición: 2026-11-08T03:15:00Z / 2026-12-09T14:35:00Z (UTC)
@@ -25,14 +24,15 @@ Puesto de la categoría: **#5** · Popularidad: **187.32** · Instantánea: 2026
 
 - **Uso**: CLI de automatización de navegador + skills para que los agentes manejen páginas web reales.
 - **Descripción**: CLI de automatización de navegador para agentes de IA, con skills ajustadas a cada versión.
-- **Popularidad**: 71.47 (#19 general)
-- **Referencias en X**: 2 posts que la mencionan · posts en X en 7 días: — · Me gusta: 57 · Reposts: 4 · citas: 0 · respuestas: 11 · guardados: 50 · Impresiones: 2,631
-- **Uso en GitHub**: [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) · ⭐ 55,976 · Forks: 3,902
+- **Popularidad**: 74.01 (#20 general)
+- **Referencias en X**: 3 posts que la mencionan · posts en X en 7 días: — · Me gusta: 59 · Reposts: 4 · citas: 0 · respuestas: 12 · guardados: 50 · Impresiones: 2,751
+- **Uso en GitHub**: [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) · ⭐ 56,052 · Forks: 3,907
 - **Fuente**:
   - https://x.com/kobaHUB/status/2130666499652173851
   - https://x.com/mr_mofun/status/2130697732805296520
-  - Enlaces: https://github.com/JuliusBrussee/caveman · https://github.com/anthropics/claude-plugins-official · https://github.com/anthropics/skills · https://github.com/mattpocock/skills · https://github.com/obra/superpowers · https://github.com/vercel-labs/agent-browser
-- Primera / última aparición: 2026-11-07T22:15:00Z / 2026-12-09T16:15:00Z (UTC)
+  - https://x.com/studio_0percent/status/2131105680878915946
+  - Enlaces: https://antigravity.google · https://antigravity.google/ · https://github.com/JuliusBrussee/caveman · https://github.com/ahujasid/mcp-for-blender · https://github.com/anthropics/claude-plugins-official · https://github.com/anthropics/skills
+- Primera / última aparición: 2026-11-07T22:15:00Z / 2026-12-10T19:16:03Z (UTC)
 
 ## 3. Oxylabs web-api-skills
 

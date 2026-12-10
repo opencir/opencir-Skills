@@ -2,7 +2,7 @@
 
 # Automatización e infraestructura
 
-Puesto de la categoría: **#6** · Popularidad: **151.24** · Instantánea: 2026-12-09
+Puesto de la categoría: **#6** · Popularidad: **149.47** · Instantánea: 2026-12-10
 
 [← Volver al resumen](../../README.es.md)
 
@@ -10,9 +10,9 @@ Puesto de la categoría: **#6** · Popularidad: **151.24** · Instantánea: 2026
 
 - **Uso**: Enseña a los agentes a usar correctamente la API y el SDK de Gemini.
 - **Descripción**: Skills para la API de Gemini, el SDK y las interacciones entre modelo y agente.
-- **Popularidad**: 92.17 (#13 general)
+- **Popularidad**: 92.18 (#12 general)
 - **Referencias en X**: 11 posts que la mencionan · posts en X en 7 días: — · Me gusta: 160 · Reposts: 11 · citas: 1 · respuestas: 11 · guardados: 255 · Impresiones: 10,287
-- **Uso en GitHub**: [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) · ⭐ 5,222 · Forks: 581
+- **Uso en GitHub**: [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) · ⭐ 5,260 · Forks: 585
 - **Fuente**:
   - https://x.com/m4lkxx/status/2130683964381643202
   - https://x.com/FaridaNever/status/2130738109620896043
@@ -29,13 +29,12 @@ Puesto de la categoría: **#6** · Popularidad: **151.24** · Instantánea: 2026
 
 - **Uso**: Skills oficiales para los productos de Google y Google Cloud.
 - **Descripción**: Agent Skills para productos y tecnologías de Google.
-- **Popularidad**: 59.07 (#23 general)
-- **Referencias en X**: 4 posts que la mencionan · posts en X en 7 días: — · Me gusta: 12 · Reposts: 0 · citas: 0 · respuestas: 1 · guardados: 13 · Impresiones: 386
-- **Uso en GitHub**: [google/skills](https://github.com/google/skills) · ⭐ 25,855 · Forks: 2,132
+- **Popularidad**: 57.29 (#24 general)
+- **Referencias en X**: 3 posts que la mencionan · posts en X en 7 días: — · Me gusta: 12 · Reposts: 0 · citas: 0 · respuestas: 1 · guardados: 13 · Impresiones: 386
+- **Uso en GitHub**: [google/skills](https://github.com/google/skills) · ⭐ 25,911 · Forks: 2,137
 - **Fuente**:
   - https://x.com/mosquitexe/status/2130771828444397887
   - https://x.com/FaridaNever/status/2130738109620896043
-  - https://x.com/PixelSenpaiAI/status/2128467448089448635
   - https://x.com/lanyang_ai/status/2129539606358225188
   - Enlaces: https://github.com/0xsline/StoryGen-Atelier · https://github.com/ChromeDevTools/chrome-devtools-mcp · https://github.com/GoogleChrome/modern-web-guidance · https://github.com/GoogleCloudPlatform/genmedia-creative-studio · https://github.com/VoltAgent/awesome-agent-skills · https://github.com/a2aproject/A2A
 - Primera / última aparición: 2026-11-06T09:33:38Z / 2026-12-09T21:09:26Z (UTC)

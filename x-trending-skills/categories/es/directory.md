@@ -2,7 +2,7 @@
 
 # Colecciones, directorios y gestores de skills
 
-Puesto de la categoría: **#4** · Popularidad: **308.72** · Instantánea: 2026-12-09
+Puesto de la categoría: **#4** · Popularidad: **306.60** · Instantánea: 2026-12-10
 
 [← Volver al resumen](../../README.es.md)
 
@@ -10,28 +10,28 @@ Puesto de la categoría: **#4** · Popularidad: **308.72** · Instantánea: 2026
 
 - **Uso**: Instalador para varios agentes: npx skills add owner/repo instala una skill en Claude Code, Codex, Cursor, etc.
 - **Descripción**: La herramienta abierta de skills para agentes (npx skills), con el directorio skills.sh.
-- **Popularidad**: 133.33 (#1 general)
-- **Referencias en X**: 238 posts que la mencionan · posts en X en 7 días: — · Me gusta: 813 · Reposts: 80 · citas: 11 · respuestas: 173 · guardados: 744 · Impresiones: 41,227
-- **Uso en GitHub**: [vercel-labs/skills](https://github.com/vercel-labs/skills) · ⭐ 42,970 · Forks: 3,831
+- **Popularidad**: 133.00 (#1 general)
+- **Referencias en X**: 240 posts que la mencionan · posts en X en 7 días: 266 · Me gusta: 791 · Reposts: 84 · citas: 11 · respuestas: 191 · guardados: 664 · Impresiones: 43,510
+- **Uso en GitHub**: [vercel-labs/skills](https://github.com/vercel-labs/skills) · ⭐ 43,129 · Forks: 3,844
 - **Fuente**:
   - https://x.com/xikhar/status/2129317488941048166
   - https://x.com/kobaHUB/status/2130666499652173851
   - https://x.com/JackWoth98/status/2130720579183689770
-  - https://x.com/Jimosax/status/2128708902212792332
   - https://x.com/mikehostetler/status/2129683293234938330
   - https://x.com/vladasanadev/status/2129186645039554759
   - https://x.com/hodu382759/status/2129752900801081577
-  - https://x.com/CommunismHaruh1/status/2128421651167719919
+  - https://x.com/CommunismHaruh1/status/2130234224259248456
+  - https://x.com/kirisando/status/2130707065010073793
   - Enlaces: https://Claude.ai · https://arktype.io/docs/precompile/size-at-scale · https://atskills.one/ · https://beatra.ai/skills/ai-image-generation-studio?utm_source=x&utm_medium=social&utm_campaign=20261205_x_ai_image_generation_stu_w2 · https://beatra.ai/skills/ai-logo-maker?utm_source=x&utm_medium=social&utm_campaign=20261208_x_ai_logo_maker · https://beatra.ai/skills/ai-storyboard-generator?utm_source=x&utm_medium=social&utm_campaign=20261206_x_ai_storyboard_generator_w3
-- Primera / última aparición: 2026-11-06T08:54:48Z / 2026-12-09T23:07:37Z (UTC)
+- Primera / última aparición: 2026-11-06T08:54:48Z / 2026-12-10T22:16:47Z (UTC)
 
 ## 2. Agentic Awesome Skills (sickn33, 2,955+ skills)
 
 - **Uso**: Enorme catálogo de skills reutilizables: desarrollo, seguridad, SEO, SQL, datos, ciencia y negocio.
 - **Descripción**: Más de 2.955 skills de IA reutilizables para Claude Code, Codex, Cursor y Gemini CLI.
-- **Popularidad**: 88.01 (#14 general)
-- **Referencias en X**: 4 posts que la mencionan · posts en X en 7 días: — · Me gusta: 158 · Reposts: 11 · citas: 1 · respuestas: 9 · guardados: 253 · Impresiones: 10,096
-- **Uso en GitHub**: [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) · ⭐ 51,239 · Forks: 7,439
+- **Popularidad**: 88.01 (#15 general)
+- **Referencias en X**: 4 posts que la mencionan · posts en X en 7 días: 10 · Me gusta: 158 · Reposts: 11 · citas: 1 · respuestas: 9 · guardados: 253 · Impresiones: 10,096
+- **Uso en GitHub**: [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) · ⭐ 51,308 · Forks: 7,462
 - **Fuente**:
   - https://x.com/m4lkxx/status/2130683964381643202
   - https://x.com/ai_hakase_/status/2129320916421153263
@@ -44,13 +44,12 @@ Puesto de la categoría: **#4** · Popularidad: **308.72** · Instantánea: 2026
 
 - **Uso**: Lista seleccionada de Claude Skills, recursos y herramientas.
 - **Descripción**: Lista seleccionada de las mejores Claude Skills (más de 1.000 entradas).
-- **Popularidad**: 53.26 (#24 general)
-- **Referencias en X**: 4 posts que la mencionan · posts en X en 7 días: — · Me gusta: 6 · Reposts: 0 · citas: 0 · respuestas: 6 · guardados: 0 · Impresiones: 238
-- **Uso en GitHub**: [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) · ⭐ 81,329 · Forks: 10,180
+- **Popularidad**: 51.47 (#25 general)
+- **Referencias en X**: 3 posts que la mencionan · posts en X en 7 días: — · Me gusta: 6 · Reposts: 0 · citas: 0 · respuestas: 6 · guardados: 0 · Impresiones: 238
+- **Uso en GitHub**: [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) · ⭐ 81,394 · Forks: 10,213
 - **Fuente**:
   - https://x.com/xxxdemo9/status/2128796121107517456
   - https://x.com/Future2030728/status/2129557897281728752
-  - https://x.com/buildswithabdul/status/2128519775244427743
   - https://x.com/vitraga00000/status/2130708397112848458
   - Enlaces: https://academy.vitraga.com/courses · https://youtube.com/@VitragaAcademy
 - Primera / última aparición: 2026-11-07T18:44:20Z / 2026-12-09T16:57:23Z (UTC)
@@ -71,7 +70,7 @@ Puesto de la categoría: **#4** · Popularidad: **308.72** · Instantánea: 2026
 - **Uso**: Sitio web que clasifica las skills para agentes de GitHub por especialidad, popularidad y velocidad de crecimiento.
 - **Descripción**: Reúne las Agent Skills de GitHub; permite buscar por programación, diseño, seguridad y más.
 - **Popularidad**: 12.48 (#33 general)
-- **Referencias en X**: 1 posts que la mencionan · posts en X en 7 días: — · Me gusta: 0 · Reposts: 0 · citas: 0 · respuestas: 1 · guardados: 0 · Impresiones: 4
+- **Referencias en X**: 1 posts que la mencionan · posts en X en 7 días: 0 · Me gusta: 0 · Reposts: 0 · citas: 0 · respuestas: 1 · guardados: 0 · Impresiones: 4
 - **Uso en GitHub**: — (ningún repositorio enlazado en los posts)
 - **Fuente**:
   - https://x.com/snelstack/status/2130724917490438407

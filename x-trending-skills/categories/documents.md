@@ -2,7 +2,7 @@
 
 # Documents & office
 
-Category rank: **#8** · Heat: **123.90** · Snapshot: 2026-12-09
+Category rank: **#8** · Heat: **123.63** · Snapshot: 2026-12-10
 
 [← Back to overview](../README.md)
 
@@ -10,9 +10,9 @@ Category rank: **#8** · Heat: **123.90** · Snapshot: 2026-12-09
 
 - **Purpose**: Official Anthropic skill collection; document-skills let Claude create/edit Word, Excel, PowerPoint and PDF files.
 - **Description**: Public repository of Agent Skills (folders with SKILL.md + scripts). Install in Claude Code via /plugin marketplace add anthropics/skills, then document-skills or example-skills.
-- **Heat**: 123.90 (#4 overall)
-- **X references**: 72 mention posts · X posts in 7 days: — · Likes: 589 · Reposts: 98 · quotes: 2 · replies: 136 · bookmarks: 649 · Impressions: 33,375
-- **GitHub usage**: [anthropics/skills](https://github.com/anthropics/skills) · ⭐ 206,362 · Forks: 24,157
+- **Heat**: 123.63 (#2 overall)
+- **X references**: 71 mention posts · X posts in 7 days: 30 · Likes: 584 · Reposts: 94 · quotes: 1 · replies: 136 · bookmarks: 640 · Impressions: 33,418
+- **GitHub usage**: [anthropics/skills](https://github.com/anthropics/skills) · ⭐ 206,744 · Forks: 24,203
 - **Source**:
   - https://x.com/AbirOnAI/status/2130591624912834566
   - https://x.com/edmar_neto/status/2130672566230720576
@@ -23,4 +23,4 @@ Category rank: **#8** · Heat: **123.90** · Snapshot: 2026-12-09
   - https://x.com/0xBurdete/status/2130696561000620458
   - https://x.com/czmbt666/status/2129560425100628277
   - Links: https://agentskills.io/ · https://aistudio.google.com/docs/prompting-strategies · https://anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills · https://claude.ai/install · https://claude.com/product/design · https://claude.com/resources/articles/improving-frontend-design-through-skills
-- First / last seen: 2026-11-07T18:26:50Z / 2026-12-09T21:09:12Z (UTC)
+- First / last seen: 2026-11-07T18:26:50Z / 2026-12-10T19:30:00Z (UTC)

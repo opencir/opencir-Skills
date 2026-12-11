@@ -2,7 +2,7 @@
 
 # Marketing & growth
 
-Category rank: **#7** · Heat: **128.27** · Snapshot: 2026-12-10
+Category rank: **#9** · Heat: **113.88** · Snapshot: 2026-12-11
 
 [← Back to overview](../README.md)
 
@@ -10,11 +10,10 @@ Category rank: **#7** · Heat: **128.27** · Snapshot: 2026-12-10
 
 - **Purpose**: CRO, copywriting, SEO, analytics and growth skills for agents.
 - **Description**: Marketing skills for Claude Code and AI agents.
-- **Heat**: 101.96 (#10 overall)
-- **X references**: 16 mention posts · X posts in 7 days: — · Likes: 257 · Reposts: 20 · quotes: 2 · replies: 37 · bookmarks: 314 · Impressions: 14,915
-- **GitHub usage**: [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · ⭐ 65,641 · Forks: 9,764
+- **Heat**: 87.57 (#15 overall)
+- **X references**: 15 mention posts · X posts in 7 days: — · Likes: 79 · Reposts: 3 · quotes: 0 · replies: 15 · bookmarks: 62 · Impressions: 3,330
+- **GitHub usage**: [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · ⭐ 65,810 · Forks: 9,801
 - **Source**:
-  - https://x.com/PaulKlayVC/status/2128853595013492774
   - https://x.com/falconhere1/status/2130698247207276569
   - https://x.com/TiagerBao/status/2129722132246724676
   - https://x.com/0xClodex/status/2130758948131328347
@@ -22,8 +21,9 @@ Category rank: **#7** · Heat: **128.27** · Snapshot: 2026-12-10
   - https://x.com/navahc09/status/2130153024387792956
   - https://x.com/wanliyao661/status/2129788645959680195
   - https://x.com/htvXman/status/2130813452520149066
-  - Links: https://github.com/AgriciDaniel/claude-seo · https://github.com/Comfy-Org/ComfyUI · https://github.com/PostHog/posthog · https://github.com/Ryze-AI-Adgent/marketing-engineering-skills · https://github.com/ScrapeCreators/social-media-research-skills · https://github.com/anthropics/knowledge-work-plugins
-- First / last seen: 2026-11-10T22:00:00Z / 2026-12-10T18:00:14Z (UTC)
+  - https://x.com/iHamadFahad7/status/2129156109458128973
+  - Links: https://github.com/AgriciDaniel/claude-seo · https://github.com/Comfy-Org/ComfyUI · https://github.com/PostHog/posthog · https://github.com/Ryze-AI-Adgent/marketing-engineering-skills · https://github.com/ScrapeCreators/social-media-research-skills · https://github.com/blader/humanizer
+- First / last seen: 2026-11-10T22:00:00Z / 2026-12-11T04:17:38Z (UTC)
 
 ## 2. youtube-agent-skill (utillayer)
 

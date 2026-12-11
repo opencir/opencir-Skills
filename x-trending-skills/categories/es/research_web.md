@@ -2,7 +2,7 @@
 
 # Datos web e investigación
 
-Puesto de la categoría: **#5** · Popularidad: **188.07** · Instantánea: 2026-12-10
+Puesto de la categoría: **#5** · Popularidad: **189.87** · Instantánea: 2026-12-11
 
 [← Volver al resumen](../../README.es.md)
 
@@ -10,9 +10,9 @@ Puesto de la categoría: **#5** · Popularidad: **188.07** · Instantánea: 2026
 
 - **Uso**: Convierte páginas web en vivo en texto y datos limpios que un agente puede usar (scraping, rastreo, búsqueda).
 - **Descripción**: Biblioteca de datos web con integraciones de skill para agentes y servidor MCP.
-- **Popularidad**: 85.22 (#16 general)
-- **Referencias en X**: 3 posts que la mencionan · posts en X en 7 días: 19 · Me gusta: 111 · Reposts: 13 · citas: 0 · respuestas: 3 · guardados: 193 · Impresiones: 4,934
-- **Uso en GitHub**: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 219,023 · Forks: 11,545
+- **Popularidad**: 85.23 (#17 general)
+- **Referencias en X**: 3 posts que la mencionan · posts en X en 7 días: 120 · Me gusta: 111 · Reposts: 13 · citas: 0 · respuestas: 3 · guardados: 193 · Impresiones: 4,934
+- **Uso en GitHub**: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 219,457 · Forks: 11,567
 - **Fuente**:
   - https://x.com/edmar_neto/status/2130672566230720576
   - https://x.com/kevshaww/status/2129735757514375330
@@ -24,15 +24,16 @@ Puesto de la categoría: **#5** · Popularidad: **188.07** · Instantánea: 2026
 
 - **Uso**: CLI de automatización de navegador + skills para que los agentes manejen páginas web reales.
 - **Descripción**: CLI de automatización de navegador para agentes de IA, con skills ajustadas a cada versión.
-- **Popularidad**: 74.01 (#20 general)
-- **Referencias en X**: 3 posts que la mencionan · posts en X en 7 días: — · Me gusta: 59 · Reposts: 4 · citas: 0 · respuestas: 12 · guardados: 50 · Impresiones: 2,751
-- **Uso en GitHub**: [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) · ⭐ 56,052 · Forks: 3,907
+- **Popularidad**: 75.80 (#21 general)
+- **Referencias en X**: 4 posts que la mencionan · posts en X en 7 días: — · Me gusta: 59 · Reposts: 4 · citas: 0 · respuestas: 12 · guardados: 50 · Impresiones: 2,811
+- **Uso en GitHub**: [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) · ⭐ 56,119 · Forks: 3,916
 - **Fuente**:
   - https://x.com/kobaHUB/status/2130666499652173851
   - https://x.com/mr_mofun/status/2130697732805296520
   - https://x.com/studio_0percent/status/2131105680878915946
+  - https://x.com/Claude_Digest/status/2131450806981533809
   - Enlaces: https://antigravity.google · https://antigravity.google/ · https://github.com/JuliusBrussee/caveman · https://github.com/ahujasid/mcp-for-blender · https://github.com/anthropics/claude-plugins-official · https://github.com/anthropics/skills
-- Primera / última aparición: 2026-11-07T22:15:00Z / 2026-12-10T19:16:03Z (UTC)
+- Primera / última aparición: 2026-11-07T22:15:00Z / 2026-12-11T18:07:27Z (UTC)
 
 ## 3. Oxylabs web-api-skills
 

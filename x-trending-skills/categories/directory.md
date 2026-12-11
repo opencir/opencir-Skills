@@ -2,7 +2,7 @@
 
 # Skill collections, directories & managers
 
-Category rank: **#4** · Heat: **306.60** · Snapshot: 2026-12-10
+Category rank: **#3** · Heat: **305.01** · Snapshot: 2026-12-11
 
 [← Back to overview](../README.md)
 
@@ -10,49 +10,50 @@ Category rank: **#4** · Heat: **306.60** · Snapshot: 2026-12-10
 
 - **Purpose**: Cross-agent installer: npx skills add owner/repo installs a skill into Claude Code, Codex, Cursor, etc.
 - **Description**: The open agent skills tool (npx skills) with the skills.sh directory.
-- **Heat**: 133.00 (#1 overall)
-- **X references**: 240 mention posts · X posts in 7 days: 266 · Likes: 791 · Reposts: 84 · quotes: 11 · replies: 191 · bookmarks: 664 · Impressions: 43,510
-- **GitHub usage**: [vercel-labs/skills](https://github.com/vercel-labs/skills) · ⭐ 43,129 · Forks: 3,844
+- **Heat**: 133.60 (#1 overall)
+- **X references**: 237 mention posts · X posts in 7 days: 1,512 · Likes: 845 · Reposts: 96 · quotes: 11 · replies: 182 · bookmarks: 729 · Impressions: 55,485
+- **GitHub usage**: [vercel-labs/skills](https://github.com/vercel-labs/skills) · ⭐ 43,256 · Forks: 3,861
 - **Source**:
   - https://x.com/xikhar/status/2129317488941048166
   - https://x.com/kobaHUB/status/2130666499652173851
   - https://x.com/JackWoth98/status/2130720579183689770
   - https://x.com/mikehostetler/status/2129683293234938330
   - https://x.com/vladasanadev/status/2129186645039554759
+  - https://x.com/pie6k/status/2131151167757455706
   - https://x.com/hodu382759/status/2129752900801081577
   - https://x.com/CommunismHaruh1/status/2130234224259248456
-  - https://x.com/kirisando/status/2130707065010073793
-  - Links: https://Claude.ai · https://arktype.io/docs/precompile/size-at-scale · https://atskills.one/ · https://beatra.ai/skills/ai-image-generation-studio?utm_source=x&utm_medium=social&utm_campaign=20261205_x_ai_image_generation_stu_w2 · https://beatra.ai/skills/ai-logo-maker?utm_source=x&utm_medium=social&utm_campaign=20261208_x_ai_logo_maker · https://beatra.ai/skills/ai-storyboard-generator?utm_source=x&utm_medium=social&utm_campaign=20261206_x_ai_storyboard_generator_w3
-- First / last seen: 2026-11-06T08:54:48Z / 2026-12-10T22:16:47Z (UTC)
+  - Links: https://arktype.io/docs/precompile/size-at-scale · https://atskills.one/ · https://beatra.ai/skills/ai-logo-maker?utm_source=x&utm_medium=social&utm_campaign=20261208_x_ai_logo_maker · https://beatra.ai/skills/ai-storyboard-generator?utm_source=x&utm_medium=social&utm_campaign=20261206_x_ai_storyboard_generator_w3 · https://beatra.ai/skills/beatra-ai-video-studio?utm_source=x&utm_medium=social&utm_campaign=20261208_x_happywan_physics_ab · https://beatra.ai/skills/poster-design-studio?utm_source=x&utm_medium=social&utm_campaign=20261206_x_poster_design_studio
+- First / last seen: 2026-11-06T08:54:48Z / 2026-12-11T19:37:52Z (UTC)
 
 ## 2. Agentic Awesome Skills (sickn33, 2,955+ skills)
 
 - **Purpose**: Huge catalog of reusable agent skills across development, security, SEO, SQL, data, science and business.
 - **Description**: 2,955+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI.
-- **Heat**: 88.01 (#15 overall)
-- **X references**: 4 mention posts · X posts in 7 days: 10 · Likes: 158 · Reposts: 11 · quotes: 1 · replies: 9 · bookmarks: 253 · Impressions: 10,096
-- **GitHub usage**: [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) · ⭐ 51,308 · Forks: 7,462
+- **Heat**: 89.49 (#13 overall)
+- **X references**: 5 mention posts · X posts in 7 days: 55 · Likes: 158 · Reposts: 11 · quotes: 1 · replies: 10 · bookmarks: 253 · Impressions: 10,097
+- **GitHub usage**: [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) · ⭐ 51,357 · Forks: 7,483
 - **Source**:
   - https://x.com/m4lkxx/status/2130683964381643202
   - https://x.com/ai_hakase_/status/2129320916421153263
   - https://x.com/TrendFeedHQ/status/2130028544042709108
   - https://x.com/xxxdemo9/status/2130347605934616868
-  - Links: https://atskills.one/ · https://github.com/Anionex/banana-slides · https://github.com/BIT-DataLab/Edit-Banana · https://github.com/HisMax/RedInk · https://github.com/PicoTrex/Awesome-Nano-Banana-images · https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts
-- First / last seen: 2026-11-08T09:46:57Z / 2026-12-09T15:20:17Z (UTC)
+  - https://x.com/Indraono1990/status/2131372837902647372
+  - Links: https://atskills.one/ · https://github.com/Anionex/banana-slides · https://github.com/BIT-DataLab/Edit-Banana · https://github.com/ComposioHQ/awesome-claude-skills · https://github.com/HisMax/RedInk · https://github.com/PicoTrex/Awesome-Nano-Banana-images
+- First / last seen: 2026-11-08T09:46:57Z / 2026-12-11T12:57:38Z (UTC)
 
 ## 3. awesome-claude-skills (ComposioHQ)
 
 - **Purpose**: Curated list of Claude Skills, resources and tools.
 - **Description**: A curated list of awesome Claude Skills (1,000+ entries).
-- **Heat**: 51.47 (#25 overall)
-- **X references**: 3 mention posts · X posts in 7 days: — · Likes: 6 · Reposts: 0 · quotes: 0 · replies: 6 · bookmarks: 0 · Impressions: 238
-- **GitHub usage**: [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) · ⭐ 81,394 · Forks: 10,213
+- **Heat**: 47.80 (#27 overall)
+- **X references**: 3 mention posts · X posts in 7 days: — · Likes: 3 · Reposts: 0 · quotes: 0 · replies: 5 · bookmarks: 0 · Impressions: 138
+- **GitHub usage**: [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) · ⭐ 81,467 · Forks: 10,248
 - **Source**:
-  - https://x.com/xxxdemo9/status/2128796121107517456
   - https://x.com/Future2030728/status/2129557897281728752
   - https://x.com/vitraga00000/status/2130708397112848458
-  - Links: https://academy.vitraga.com/courses · https://youtube.com/@VitragaAcademy
-- First / last seen: 2026-11-07T18:44:20Z / 2026-12-09T16:57:23Z (UTC)
+  - https://x.com/Indraono1990/status/2131372837902647372
+  - Links: https://academy.vitraga.com/courses · https://github.com/ComposioHQ/awesome-claude-skills · https://github.com/anthropics/claude-plugins-official · https://github.com/hesreallyhim/awesome-claude-code · https://github.com/sickn33/agentic-awesome-skills · https://youtube.com/@VitragaAcademy
+- First / last seen: 2026-11-07T18:44:20Z / 2026-12-11T12:57:38Z (UTC)
 
 ## 4. Skill managers (Skills Hub / Prism)
 
@@ -70,7 +71,7 @@ Category rank: **#4** · Heat: **306.60** · Snapshot: 2026-12-10
 - **Purpose**: Website ranking agent skills from GitHub by specialty, popularity and growth speed.
 - **Description**: Aggregates Agent Skills from GitHub; search across coding, design, security and more.
 - **Heat**: 12.48 (#33 overall)
-- **X references**: 1 mention posts · X posts in 7 days: 0 · Likes: 0 · Reposts: 0 · quotes: 0 · replies: 1 · bookmarks: 0 · Impressions: 4
+- **X references**: 1 mention posts · X posts in 7 days: 4 · Likes: 0 · Reposts: 0 · quotes: 0 · replies: 1 · bookmarks: 0 · Impressions: 4
 - **GitHub usage**: — (no repository linked in posts)
 - **Source**:
   - https://x.com/snelstack/status/2130724917490438407

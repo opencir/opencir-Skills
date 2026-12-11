@@ -2,7 +2,7 @@
 
 # Web data & research
 
-Category rank: **#5** · Heat: **188.07** · Snapshot: 2026-12-10
+Category rank: **#5** · Heat: **189.87** · Snapshot: 2026-12-11
 
 [← Back to overview](../README.md)
 
@@ -10,9 +10,9 @@ Category rank: **#5** · Heat: **188.07** · Snapshot: 2026-12-10
 
 - **Purpose**: Turns live web pages into clean text/data an agent can use (scrape, crawl, search).
 - **Description**: Web-data library with agent skill and MCP server integrations.
-- **Heat**: 85.22 (#16 overall)
-- **X references**: 3 mention posts · X posts in 7 days: 19 · Likes: 111 · Reposts: 13 · quotes: 0 · replies: 3 · bookmarks: 193 · Impressions: 4,934
-- **GitHub usage**: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 219,023 · Forks: 11,545
+- **Heat**: 85.23 (#17 overall)
+- **X references**: 3 mention posts · X posts in 7 days: 120 · Likes: 111 · Reposts: 13 · quotes: 0 · replies: 3 · bookmarks: 193 · Impressions: 4,934
+- **GitHub usage**: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 219,457 · Forks: 11,567
 - **Source**:
   - https://x.com/edmar_neto/status/2130672566230720576
   - https://x.com/kevshaww/status/2129735757514375330
@@ -24,15 +24,16 @@ Category rank: **#5** · Heat: **188.07** · Snapshot: 2026-12-10
 
 - **Purpose**: Browser automation CLI + skills so agents can operate real web pages.
 - **Description**: Browser automation CLI for AI agents with version-matched skills.
-- **Heat**: 74.01 (#20 overall)
-- **X references**: 3 mention posts · X posts in 7 days: — · Likes: 59 · Reposts: 4 · quotes: 0 · replies: 12 · bookmarks: 50 · Impressions: 2,751
-- **GitHub usage**: [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) · ⭐ 56,052 · Forks: 3,907
+- **Heat**: 75.80 (#21 overall)
+- **X references**: 4 mention posts · X posts in 7 days: — · Likes: 59 · Reposts: 4 · quotes: 0 · replies: 12 · bookmarks: 50 · Impressions: 2,811
+- **GitHub usage**: [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) · ⭐ 56,119 · Forks: 3,916
 - **Source**:
   - https://x.com/kobaHUB/status/2130666499652173851
   - https://x.com/mr_mofun/status/2130697732805296520
   - https://x.com/studio_0percent/status/2131105680878915946
+  - https://x.com/Claude_Digest/status/2131450806981533809
   - Links: https://antigravity.google · https://antigravity.google/ · https://github.com/JuliusBrussee/caveman · https://github.com/ahujasid/mcp-for-blender · https://github.com/anthropics/claude-plugins-official · https://github.com/anthropics/skills
-- First / last seen: 2026-11-07T22:15:00Z / 2026-12-10T19:16:03Z (UTC)
+- First / last seen: 2026-11-07T22:15:00Z / 2026-12-11T18:07:27Z (UTC)
 
 ## 3. Oxylabs web-api-skills
 

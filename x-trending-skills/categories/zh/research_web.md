@@ -2,7 +2,7 @@
 
 # 网页数据与研究
 
-分类排名: **#5** · 热度: **188.07** · 快照日期: 2026-12-10
+分类排名: **#5** · 热度: **189.87** · 快照日期: 2026-12-11
 
 [← 返回总览](../../README.zh.md)
 
@@ -10,9 +10,9 @@
 
 - **用途**：把实时网页转成智能体可用的干净文本/数据（抓取、爬取、搜索）。
 - **描述**：网页数据库，提供智能体技能与 MCP 服务器集成。
-- **热度**：85.22 (#16 总榜)
-- **X 引用**：3 条提及帖子 · X 7 天总帖数: 19 · 点赞: 111 · 转发: 13 · 引用: 0 · 回复: 3 · 收藏: 193 · 曝光: 4,934
-- **GitHub 使用量**：[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 219,023 · Forks: 11,545
+- **热度**：85.23 (#17 总榜)
+- **X 引用**：3 条提及帖子 · X 7 天总帖数: 120 · 点赞: 111 · 转发: 13 · 引用: 0 · 回复: 3 · 收藏: 193 · 曝光: 4,934
+- **GitHub 使用量**：[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 219,457 · Forks: 11,567
 - **来源**:
   - https://x.com/edmar_neto/status/2130672566230720576
   - https://x.com/kevshaww/status/2129735757514375330
@@ -24,15 +24,16 @@
 
 - **用途**：浏览器自动化 CLI 与技能，让智能体操作真实网页。
 - **描述**：面向 AI 智能体的浏览器自动化 CLI，附带版本匹配的技能。
-- **热度**：74.01 (#20 总榜)
-- **X 引用**：3 条提及帖子 · X 7 天总帖数: — · 点赞: 59 · 转发: 4 · 引用: 0 · 回复: 12 · 收藏: 50 · 曝光: 2,751
-- **GitHub 使用量**：[vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) · ⭐ 56,052 · Forks: 3,907
+- **热度**：75.80 (#21 总榜)
+- **X 引用**：4 条提及帖子 · X 7 天总帖数: — · 点赞: 59 · 转发: 4 · 引用: 0 · 回复: 12 · 收藏: 50 · 曝光: 2,811
+- **GitHub 使用量**：[vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) · ⭐ 56,119 · Forks: 3,916
 - **来源**:
   - https://x.com/kobaHUB/status/2130666499652173851
   - https://x.com/mr_mofun/status/2130697732805296520
   - https://x.com/studio_0percent/status/2131105680878915946
+  - https://x.com/Claude_Digest/status/2131450806981533809
   - 链接: https://antigravity.google · https://antigravity.google/ · https://github.com/JuliusBrussee/caveman · https://github.com/ahujasid/mcp-for-blender · https://github.com/anthropics/claude-plugins-official · https://github.com/anthropics/skills
-- 首次 / 最近出现: 2026-11-07T22:15:00Z / 2026-12-10T19:16:03Z (UTC)
+- 首次 / 最近出现: 2026-11-07T22:15:00Z / 2026-12-11T18:07:27Z (UTC)
 
 ## 3. Oxylabs web-api-skills
 

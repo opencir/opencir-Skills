@@ -2,7 +2,7 @@
 
 # Marketing y crecimiento
 
-Puesto de la categoría: **#7** · Popularidad: **128.27** · Instantánea: 2026-12-10
+Puesto de la categoría: **#9** · Popularidad: **113.88** · Instantánea: 2026-12-11
 
 [← Volver al resumen](../../README.es.md)
 
@@ -10,11 +10,10 @@ Puesto de la categoría: **#7** · Popularidad: **128.27** · Instantánea: 2026
 
 - **Uso**: Skills de optimización de conversión (CRO), redacción publicitaria, SEO, analítica y crecimiento para agentes.
 - **Descripción**: Skills de marketing para Claude Code y agentes de IA.
-- **Popularidad**: 101.96 (#10 general)
-- **Referencias en X**: 16 posts que la mencionan · posts en X en 7 días: — · Me gusta: 257 · Reposts: 20 · citas: 2 · respuestas: 37 · guardados: 314 · Impresiones: 14,915
-- **Uso en GitHub**: [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · ⭐ 65,641 · Forks: 9,764
+- **Popularidad**: 87.57 (#15 general)
+- **Referencias en X**: 15 posts que la mencionan · posts en X en 7 días: — · Me gusta: 79 · Reposts: 3 · citas: 0 · respuestas: 15 · guardados: 62 · Impresiones: 3,330
+- **Uso en GitHub**: [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · ⭐ 65,810 · Forks: 9,801
 - **Fuente**:
-  - https://x.com/PaulKlayVC/status/2128853595013492774
   - https://x.com/falconhere1/status/2130698247207276569
   - https://x.com/TiagerBao/status/2129722132246724676
   - https://x.com/0xClodex/status/2130758948131328347
@@ -22,8 +21,9 @@ Puesto de la categoría: **#7** · Popularidad: **128.27** · Instantánea: 2026
   - https://x.com/navahc09/status/2130153024387792956
   - https://x.com/wanliyao661/status/2129788645959680195
   - https://x.com/htvXman/status/2130813452520149066
-  - Enlaces: https://github.com/AgriciDaniel/claude-seo · https://github.com/Comfy-Org/ComfyUI · https://github.com/PostHog/posthog · https://github.com/Ryze-AI-Adgent/marketing-engineering-skills · https://github.com/ScrapeCreators/social-media-research-skills · https://github.com/anthropics/knowledge-work-plugins
-- Primera / última aparición: 2026-11-10T22:00:00Z / 2026-12-10T18:00:14Z (UTC)
+  - https://x.com/iHamadFahad7/status/2129156109458128973
+  - Enlaces: https://github.com/AgriciDaniel/claude-seo · https://github.com/Comfy-Org/ComfyUI · https://github.com/PostHog/posthog · https://github.com/Ryze-AI-Adgent/marketing-engineering-skills · https://github.com/ScrapeCreators/social-media-research-skills · https://github.com/blader/humanizer
+- Primera / última aparición: 2026-11-10T22:00:00Z / 2026-12-11T04:17:38Z (UTC)
 
 ## 2. youtube-agent-skill (utillayer)
 

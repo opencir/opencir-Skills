@@ -2,7 +2,7 @@
 
 # Automatisation et infrastructure
 
-Rang de la catégorie: **#6** · Popularité: **149.47** · Instantané: 2026-12-10
+Rang de la catégorie: **#6** · Popularité: **147.15** · Instantané: 2026-12-11
 
 [← Retour à la vue d'ensemble](../../README.fr.md)
 
@@ -10,18 +10,18 @@ Rang de la catégorie: **#6** · Popularité: **149.47** · Instantané: 2026-12
 
 - **Usage**: Apprend aux agents à utiliser correctement l'API et le SDK Gemini.
 - **Description**: Skills pour l'API Gemini, le SDK et les interactions modèle/agent.
-- **Popularité**: 92.18 (#12 général)
-- **Références X**: 11 posts mentionnant · posts X sur 7 jours: — · J'aime: 160 · Reposts: 11 · citations: 1 · réponses: 11 · signets: 255 · Impressions: 10,287
-- **Usage GitHub**: [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) · ⭐ 5,260 · Forks: 585
+- **Popularité**: 89.86 (#12 général)
+- **Références X**: 8 posts mentionnant · posts X sur 7 jours: — · J'aime: 160 · Reposts: 11 · citations: 1 · réponses: 10 · signets: 255 · Impressions: 10,282
+- **Usage GitHub**: [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) · ⭐ 5,273 · Forks: 589
 - **Source**:
   - https://x.com/m4lkxx/status/2130683964381643202
   - https://x.com/FaridaNever/status/2130738109620896043
   - https://x.com/result404/status/2130701511730606514
-  - https://x.com/Abdulrahmanpz/status/2128905664533549536
-  - https://x.com/grok/status/2128952669330977093
-  - https://x.com/grok/status/2128952117305995499
   - https://x.com/ai_hakase_/status/2129320916421153263
   - https://x.com/AKhomssi/status/2129681787525775864
+  - https://x.com/fngly343149/status/2129523483642355823
+  - https://x.com/grok/status/2130222536902185129
+  - https://x.com/terra_checks/status/2130771185126527230
   - Liens: https://github.com/Anionex/banana-slides · https://github.com/BIT-DataLab/Edit-Banana · https://github.com/ChromeDevTools/chrome-devtools-mcp · https://github.com/GoogleChrome/modern-web-guidance · https://github.com/Graphify-Labs/graphify · https://github.com/HisMax/RedInk
 - Première / dernière apparition: 2026-11-10T08:30:16Z / 2026-12-09T21:06:53Z (UTC)
 
@@ -29,9 +29,9 @@ Rang de la catégorie: **#6** · Popularité: **149.47** · Instantané: 2026-12
 
 - **Usage**: Skills officiels pour les produits Google et Google Cloud.
 - **Description**: Agent Skills pour les produits et technologies Google.
-- **Popularité**: 57.29 (#24 général)
+- **Popularité**: 57.29 (#25 général)
 - **Références X**: 3 posts mentionnant · posts X sur 7 jours: — · J'aime: 12 · Reposts: 0 · citations: 0 · réponses: 1 · signets: 13 · Impressions: 386
-- **Usage GitHub**: [google/skills](https://github.com/google/skills) · ⭐ 25,911 · Forks: 2,137
+- **Usage GitHub**: [google/skills](https://github.com/google/skills) · ⭐ 25,968 · Forks: 2,141
 - **Source**:
   - https://x.com/mosquitexe/status/2130771828444397887
   - https://x.com/FaridaNever/status/2130738109620896043

@@ -2,7 +2,7 @@
 
 # Marketing y crecimiento
 
-Puesto de la categoría: **#9** · Popularidad: **113.88** · Instantánea: 2026-12-11
+Puesto de la categoría: **#9** · Popularidad: **90.00** · Instantánea: 2026-12-12
 
 [← Volver al resumen](../../README.es.md)
 
@@ -10,28 +10,17 @@ Puesto de la categoría: **#9** · Popularidad: **113.88** · Instantánea: 2026
 
 - **Uso**: Skills de optimización de conversión (CRO), redacción publicitaria, SEO, analítica y crecimiento para agentes.
 - **Descripción**: Skills de marketing para Claude Code y agentes de IA.
-- **Popularidad**: 87.57 (#15 general)
-- **Referencias en X**: 15 posts que la mencionan · posts en X en 7 días: — · Me gusta: 79 · Reposts: 3 · citas: 0 · respuestas: 15 · guardados: 62 · Impresiones: 3,330
-- **Uso en GitHub**: [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · ⭐ 65,810 · Forks: 9,801
+- **Popularidad**: 90.00 (#12 general)
+- **Referencias en X**: 17 posts que la mencionan · posts en X en 7 días: — · Me gusta: 86 · Reposts: 4 · citas: 0 · respuestas: 18 · guardados: 76 · Impresiones: 3,466
+- **Uso en GitHub**: [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · ⭐ 65,968 · Forks: 9,826
 - **Fuente**:
   - https://x.com/falconhere1/status/2130698247207276569
   - https://x.com/TiagerBao/status/2129722132246724676
   - https://x.com/0xClodex/status/2130758948131328347
   - https://x.com/SkadooshGG/status/2131086602319597601
+  - https://x.com/r0ktech/status/2131562183175647300
   - https://x.com/navahc09/status/2130153024387792956
+  - https://x.com/grok/status/2131557569936192000
   - https://x.com/wanliyao661/status/2129788645959680195
-  - https://x.com/htvXman/status/2130813452520149066
-  - https://x.com/iHamadFahad7/status/2129156109458128973
-  - Enlaces: https://github.com/AgriciDaniel/claude-seo · https://github.com/Comfy-Org/ComfyUI · https://github.com/PostHog/posthog · https://github.com/Ryze-AI-Adgent/marketing-engineering-skills · https://github.com/ScrapeCreators/social-media-research-skills · https://github.com/blader/humanizer
-- Primera / última aparición: 2026-11-10T22:00:00Z / 2026-12-11T04:17:38Z (UTC)
-
-## 2. youtube-agent-skill (utillayer)
-
-- **Uso**: Revisa un vídeo de YouTube antes de publicarlo: puntuación del gancho, coherencia entre título y miniatura y controles de retención.
-- **Descripción**: 12 skills de Claude y 9 pequeñas herramientas en Python; licencia MIT, sin clave de API.
-- **Popularidad**: 26.31 (#30 general)
-- **Referencias en X**: 1 posts que la mencionan · posts en X en 7 días: — · Me gusta: 2 · Reposts: 0 · citas: 0 · respuestas: 2 · guardados: 0 · Impresiones: 55
-- **Uso en GitHub**: [utillayer/youtube-agent-skill](https://github.com/utillayer/youtube-agent-skill) · ⭐ 35 · Forks: 4
-- **Fuente**:
-  - https://x.com/AIchanyi/status/2129282155012391410
-- Primera / última aparición: 2026-11-07T13:38:26Z / 2026-12-05T18:30:00Z (UTC)
+  - Enlaces: https://github.com/AgriciDaniel/claude-seo · https://github.com/Comfy-Org/ComfyUI · https://github.com/PostHog/posthog · https://github.com/Ryze-AI-Adgent/marketing-engineering-skills · https://github.com/ScrapeCreators/social-media-research-skills · https://github.com/alirezarezvani/claude-skills
+- Primera / última aparición: 2026-11-10T22:00:00Z / 2026-12-12T03:11:21Z (UTC)

@@ -2,7 +2,7 @@
 
 # Apprentissage et transformation de savoirs en skills
 
-Rang de la catégorie: **#10** · Popularité: **22.65** · Instantané: 2026-12-11
+Rang de la catégorie: **#10** · Popularité: **12.48** · Instantané: 2026-12-12
 
 [← Retour à la vue d'ensemble](../../README.fr.md)
 
@@ -10,10 +10,9 @@ Rang de la catégorie: **#10** · Popularité: **22.65** · Instantané: 2026-12
 
 - **Usage**: Transforme Claude, ChatGPT ou n'importe quel agent de code en professeur socratique exigeant qui refuse de donner la réponse.
 - **Description**: Premier skill pour agents publié en open source par Jane Street (selon des posts sur X) ; le lien du dépôt n'apparaît pas dans les posts échantillonnés.
-- **Popularité**: 22.65 (#31 général)
-- **Références X**: 2 posts mentionnant · posts X sur 7 jours: — · J'aime: 1 · Reposts: 0 · citations: 0 · réponses: 2 · signets: 0 · Impressions: 15
+- **Popularité**: 12.48 (#32 général)
+- **Références X**: 1 posts mentionnant · posts X sur 7 jours: — · J'aime: 0 · Reposts: 0 · citations: 0 · réponses: 1 · signets: 0 · Impressions: 10
 - **Usage GitHub**: — (aucun dépôt cité dans les posts)
 - **Source**:
-  - https://x.com/oludtech/status/2129237070979707373
   - https://x.com/SamZoloth/status/2130797999437816304
 - Première / dernière apparition: 2026-11-09T17:04:57Z / 2026-12-09T22:53:26Z (UTC)

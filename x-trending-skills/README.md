@@ -2,9 +2,9 @@
 
 # X Trending AI Agent Skills
 
-> Snapshot: **2026-12-12** (updated daily at 4 PM America/Vancouver)  
-> Window: trailing 7 days of X posts (2026-12-06T07:00:00Z → 2026-12-13T07:00:00Z UTC)  
-> Sampled posts: 2361 · Skills: 32 · Categories: 10
+> Snapshot: **2026-12-13** (updated daily at 4 PM America/Vancouver)  
+> Window: trailing 7 days of X posts (2026-12-07T07:00:00Z → 2026-12-14T07:00:00Z UTC)  
+> Sampled posts: 2362 · Skills: 32 · Categories: 10
 
 Tracks the most-discussed reusable AI agent skills on X (Claude Agent Skills / SKILL.md, Codex, Cursor, MCP skill packs and more), with source, purpose, description and a heat ranking.
 
@@ -14,41 +14,41 @@ Tracks the most-discussed reusable AI agent skills on X (Claude Agent Skills / S
 
 | # | Category | Heat | Skills | Mention posts | Likes |
 |---|---|---:|---:|---:|---:|
-| 1 | [Design & frontend UI](categories/design.md) | 639.56 | 6 | 243 | 2,197 |
-| 2 | [Coding & dev workflow](categories/coding.md) | 605.19 | 7 | 130 | 1,323 |
-| 3 | [Skill collections, directories & managers](categories/directory.md) | 328.09 | 5 | 241 | 705 |
-| 4 | [Video, image & media creation](categories/media.md) | 257.21 | 4 | 18 | 168 |
-| 5 | [Web data & research](categories/research_web.md) | 191.65 | 3 | 9 | 174 |
-| 6 | [Security audit & reverse engineering](categories/security.md) | 151.63 | 2 | 38 | 243 |
-| 7 | [Automation & infrastructure](categories/automation.md) | 147.15 | 2 | 11 | 172 |
-| 8 | [Documents & office](categories/documents.md) | 124.59 | 1 | 59 | 772 |
-| 9 | [Marketing & growth](categories/marketing.md) | 90.00 | 1 | 17 | 86 |
+| 1 | [Design & frontend UI](categories/design.md) | 624.01 | 6 | 224 | 1,606 |
+| 2 | [Coding & dev workflow](categories/coding.md) | 587.02 | 7 | 134 | 1,469 |
+| 3 | [Skill collections, directories & managers](categories/directory.md) | 322.66 | 5 | 242 | 699 |
+| 4 | [Web data & research](categories/research_web.md) | 224.12 | 3 | 10 | 251 |
+| 5 | [Video, image & media creation](categories/media.md) | 218.72 | 4 | 12 | 152 |
+| 6 | [Security audit & reverse engineering](categories/security.md) | 150.27 | 2 | 49 | 267 |
+| 7 | [Automation & infrastructure](categories/automation.md) | 142.85 | 2 | 8 | 172 |
+| 8 | [Documents & office](categories/documents.md) | 123.12 | 1 | 54 | 693 |
+| 9 | [Marketing & growth](categories/marketing.md) | 88.49 | 1 | 16 | 78 |
 | 10 | [Learning & knowledge-to-skill](categories/learning.md) | 12.48 | 1 | 1 | 0 |
 
 ## Overall top 20
 
 | # | Skill | Category | Heat | Sampled posts | X posts (7d) | Likes | Reposts | Impressions | GitHub ⭐ | Forks |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | [skills CLI / skills.sh (vercel-labs/skills, npx skills)](https://github.com/vercel-labs/skills) | [Skill collections, directories & managers](categories/directory.md) | 129.59 | 229 | 1,586 | 530 | 88 | 47,415 | 43,387 | 3,887 |
-| 2 | [Anthropic Agent Skills (anthropics/skills, incl. document-skills)](https://github.com/anthropics/skills) | [Documents & office](categories/documents.md) | 124.59 | 59 | 200 | 772 | 109 | 40,610 | 207,418 | 24,294 |
-| 3 | [Superpowers (obra/superpowers)](https://github.com/obra/superpowers) | [Coding & dev workflow](categories/coding.md) | 123.51 | 72 | 243 | 620 | 45 | 35,175 | 336,862 | 30,071 |
-| 4 | [UI UX Pro Max (nextlevelbuilder/ui-ux-pro-max-skill)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | [Design & frontend UI](categories/design.md) | 120.85 | 60 | 380 | 609 | 45 | 32,385 | 162,964 | 17,111 |
-| 5 | [Impeccable (pbakaus/impeccable)](https://github.com/pbakaus/impeccable) | [Design & frontend UI](categories/design.md) | 118.68 | 61 | 175 | 540 | 27 | 31,713 | 125,785 | 7,662 |
-| 6 | [Taste skill (Leonxlnx/taste-skill)](https://github.com/Leonxlnx/taste-skill) | [Design & frontend UI](categories/design.md) | 113.26 | 40 | — | 431 | 29 | 21,372 | 128,689 | 8,727 |
-| 7 | [Matt Pocock skills (mattpocock/skills)](https://github.com/mattpocock/skills) | [Coding & dev workflow](categories/coding.md) | 111.44 | 29 | — | 360 | 29 | 16,814 | 345,622 | 29,366 |
-| 8 | [Cloudflare security-audit-skill](https://github.com/cloudflare/security-audit-skill) | [Security audit & reverse engineering](categories/security.md) | 107.83 | 36 | 295 | 242 | 23 | 15,160 | 86,262 | 6,256 |
-| 9 | [Hallmark (Nutlope/hallmark)](https://github.com/Nutlope/hallmark) | [Design & frontend UI](categories/design.md) | 104.62 | 31 | — | 219 | 27 | 6,061 | 69,766 | 3,957 |
-| 10 | frontend-design (Anthropic official) | [Design & frontend UI](categories/design.md) | 97.47 | 41 | — | 335 | 20 | 69,576 | — | — |
-| 11 | [Addy Osmani agent-skills](https://github.com/addyosmani/agent-skills) | [Coding & dev workflow](categories/coding.md) | 94.71 | 9 | — | 186 | 18 | 7,408 | 124,372 | 12,946 |
-| 12 | [Marketing Skills (coreyhaines31/marketingskills)](https://github.com/coreyhaines31/marketingskills) | [Marketing & growth](categories/marketing.md) | 90.00 | 17 | — | 86 | 4 | 3,466 | 65,968 | 9,826 |
-| 13 | [Gemini API skills (google-gemini/gemini-skills)](https://github.com/google-gemini/gemini-skills) | [Automation & infrastructure](categories/automation.md) | 89.86 | 8 | — | 160 | 11 | 10,153 | 5,286 | 591 |
-| 14 | [Agentic Awesome Skills (sickn33, 2,955+ skills)](https://github.com/sickn33/agentic-awesome-skills) | [Skill collections, directories & managers](categories/directory.md) | 88.03 | 4 | 49 | 158 | 11 | 9,968 | 51,405 | 7,489 |
-| 15 | [Firecrawl (skill + MCP)](https://github.com/firecrawl/firecrawl) | [Web data & research](categories/research_web.md) | 87.01 | 4 | 127 | 111 | 13 | 5,043 | 219,760 | 11,585 |
-| 16 | [Emil Kowalski skills (emilkowalski/skills)](https://github.com/emilkowalski/skills) | [Design & frontend UI](categories/design.md) | 84.68 | 10 | — | 63 | 3 | 3,656 | 64,969 | 3,915 |
-| 17 | [Context7 (upstash/context7)](https://github.com/upstash/context7) | [Coding & dev workflow](categories/coding.md) | 83.97 | 4 | — | 121 | 6 | 8,288 | 66,307 | 3,350 |
-| 18 | [Higgsfield skills (higgsfield-ai/skills)](https://github.com/higgsfield-ai/skills) | [Video, image & media creation](categories/media.md) | 80.69 | 3 | — | 137 | 108 | 4,875 | 2,184 | 385 |
-| 19 | [agent-browser (vercel-labs)](https://github.com/vercel-labs/agent-browser) | [Web data & research](categories/research_web.md) | 75.80 | 4 | — | 59 | 4 | 2,811 | 56,175 | 3,918 |
-| 20 | [Vercel agent-skills (vercel-labs/agent-skills)](https://github.com/vercel-labs/agent-skills) | [Coding & dev workflow](categories/coding.md) | 67.07 | 6 | — | 11 | 0 | 1,243 | 35,856 | 3,143 |
+| 1 | [skills CLI / skills.sh (vercel-labs/skills, npx skills)](https://github.com/vercel-labs/skills) | [Skill collections, directories & managers](categories/directory.md) | 129.18 | 228 | 1,518 | 518 | 91 | 45,167 | 43,548 | 3,899 |
+| 2 | [Superpowers (obra/superpowers)](https://github.com/obra/superpowers) | [Coding & dev workflow](categories/coding.md) | 127.42 | 74 | 245 | 841 | 87 | 48,870 | 337,304 | 30,112 |
+| 3 | [Anthropic Agent Skills (anthropics/skills, incl. document-skills)](https://github.com/anthropics/skills) | [Documents & office](categories/documents.md) | 123.12 | 54 | 202 | 693 | 106 | 36,236 | 207,739 | 24,337 |
+| 4 | [UI UX Pro Max (nextlevelbuilder/ui-ux-pro-max-skill)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | [Design & frontend UI](categories/design.md) | 118.64 | 60 | 378 | 439 | 45 | 23,501 | 163,324 | 17,152 |
+| 5 | [Impeccable (pbakaus/impeccable)](https://github.com/pbakaus/impeccable) | [Design & frontend UI](categories/design.md) | 115.44 | 60 | 155 | 355 | 20 | 22,729 | 126,131 | 7,689 |
+| 6 | [Cloudflare security-audit-skill](https://github.com/cloudflare/security-audit-skill) | [Security audit & reverse engineering](categories/security.md) | 111.54 | 48 | 394 | 266 | 29 | 17,249 | 86,993 | 6,364 |
+| 7 | [Matt Pocock skills (mattpocock/skills)](https://github.com/mattpocock/skills) | [Coding & dev workflow](categories/coding.md) | 110.63 | 27 | — | 350 | 29 | 16,524 | 346,289 | 29,415 |
+| 8 | [Taste skill (Leonxlnx/taste-skill)](https://github.com/Leonxlnx/taste-skill) | [Design & frontend UI](categories/design.md) | 107.54 | 34 | — | 243 | 22 | 11,418 | 128,963 | 8,750 |
+| 9 | [Hallmark (Nutlope/hallmark)](https://github.com/Nutlope/hallmark) | [Design & frontend UI](categories/design.md) | 101.71 | 24 | — | 203 | 26 | 4,956 | 70,008 | 3,978 |
+| 10 | [Addy Osmani agent-skills](https://github.com/addyosmani/agent-skills) | [Coding & dev workflow](categories/coding.md) | 98.76 | 12 | — | 229 | 33 | 9,117 | 124,573 | 12,979 |
+| 11 | frontend-design (Anthropic official) | [Design & frontend UI](categories/design.md) | 95.30 | 35 | — | 303 | 18 | 68,256 | — | — |
+| 12 | [Agentic Awesome Skills (sickn33, 2,955+ skills)](https://github.com/sickn33/agentic-awesome-skills) | [Skill collections, directories & managers](categories/directory.md) | 90.99 | 6 | 55 | 166 | 11 | 10,138 | 51,456 | 7,491 |
+| 13 | [Marketing Skills (coreyhaines31/marketingskills)](https://github.com/coreyhaines31/marketingskills) | [Marketing & growth](categories/marketing.md) | 88.49 | 16 | — | 78 | 4 | 3,019 | 66,140 | 9,860 |
+| 14 | [Gemini API skills (google-gemini/gemini-skills)](https://github.com/google-gemini/gemini-skills) | [Automation & infrastructure](categories/automation.md) | 87.86 | 6 | — | 160 | 11 | 10,071 | 5,314 | 595 |
+| 15 | [agent-browser (vercel-labs)](https://github.com/vercel-labs/agent-browser) | [Web data & research](categories/research_web.md) | 85.39 | 5 | — | 122 | 7 | 5,809 | 56,227 | 3,924 |
+| 16 | [Emil Kowalski skills (emilkowalski/skills)](https://github.com/emilkowalski/skills) | [Design & frontend UI](categories/design.md) | 85.38 | 11 | — | 63 | 2 | 3,996 | 65,143 | 3,930 |
+| 17 | [Firecrawl (skill + MCP)](https://github.com/firecrawl/firecrawl) | [Web data & research](categories/research_web.md) | 84.93 | 3 | 134 | 107 | 12 | 4,833 | 220,055 | 11,603 |
+| 18 | [Higgsfield skills (higgsfield-ai/skills)](https://github.com/higgsfield-ai/skills) | [Video, image & media creation](categories/media.md) | 80.69 | 3 | — | 137 | 108 | 4,875 | 2,187 | 386 |
+| 19 | [Context7 (upstash/context7)](https://github.com/upstash/context7) | [Coding & dev workflow](categories/coding.md) | 67.90 | 3 | — | 27 | 2 | 2,942 | 66,362 | 3,357 |
+| 20 | [awesome-claude-skills (ComposioHQ)](https://github.com/ComposioHQ/awesome-claude-skills) | [Skill collections, directories & managers](categories/directory.md) | 67.36 | 5 | — | 13 | 4 | 1,306 | 81,592 | 10,293 |
 
 ## Heat formula
 

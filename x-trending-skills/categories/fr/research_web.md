@@ -2,17 +2,32 @@
 
 # Données web et recherche
 
-Rang de la catégorie: **#4** · Popularité: **224.12** · Instantané: 2026-12-13
+Rang de la catégorie: **#4** · Popularité: **227.76** · Instantané: 2026-12-14
 
 [← Retour à la vue d'ensemble](../../README.fr.md)
 
-## 1. agent-browser (vercel-labs)
+## 1. Firecrawl (skill + MCP)
+
+- **Usage**: Transforme des pages web en direct en texte et données propres exploitables par un agent (scraping, crawl, recherche).
+- **Description**: Bibliothèque de données web avec intégrations skill pour agents et serveur MCP.
+- **Popularité**: 88.57 (#15 général)
+- **Références X**: 4 posts mentionnant · posts X sur 7 jours: 135 · J'aime: 136 · Reposts: 12 · citations: 0 · réponses: 18 · signets: 211 · Impressions: 6,924
+- **Usage GitHub**: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 220,405 · Forks: 11,621
+- **Source**:
+  - https://x.com/edmar_neto/status/2130672566230720576
+  - https://x.com/Voxyz_ai/status/2132460609266766128
+  - https://x.com/stretchcloud/status/2131526694016266660
+  - https://x.com/gldgab/status/2132502629171228983
+  - Liens: https://github.com/anthropics/claude-for-legal · https://github.com/anthropics/skills · https://github.com/blader/humanizer · https://github.com/carloslimadv/biblioteca-prompts-juridicos · https://github.com/data-privacy-stack/presidio · https://github.com/emidio-trancoso/advocacia-aberta
+- Première / dernière apparition: 2026-11-08T03:15:00Z / 2026-12-14T15:47:01Z (UTC)
+
+## 2. agent-browser (vercel-labs)
 
 - **Usage**: CLI d'automatisation de navigateur + skills pour que les agents puissent piloter de vraies pages web.
 - **Description**: CLI d'automatisation de navigateur pour agents IA, avec des skills alignés sur chaque version.
-- **Popularité**: 85.39 (#15 général)
+- **Popularité**: 85.39 (#17 général)
 - **Références X**: 5 posts mentionnant · posts X sur 7 jours: — · J'aime: 122 · Reposts: 7 · citations: 0 · réponses: 13 · signets: 143 · Impressions: 5,809
-- **Usage GitHub**: [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) · ⭐ 56,227 · Forks: 3,924
+- **Usage GitHub**: [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) · ⭐ 56,282 · Forks: 3,931
 - **Source**:
   - https://x.com/Abdullah_Ops1/status/2132189086597435574
   - https://x.com/kobaHUB/status/2130666499652173851
@@ -21,20 +36,6 @@ Rang de la catégorie: **#4** · Popularité: **224.12** · Instantané: 2026-12
   - https://x.com/Claude_Digest/status/2131450806981533809
   - Liens: https://antigravity.google · https://antigravity.google/ · https://github.com/JuliusBrussee/caveman · https://github.com/ahujasid/mcp-for-blender · https://github.com/anthropics/claude-plugins-official · https://github.com/anthropics/skills
 - Première / dernière apparition: 2026-11-07T22:15:00Z / 2026-12-13T19:01:07Z (UTC)
-
-## 2. Firecrawl (skill + MCP)
-
-- **Usage**: Transforme des pages web en direct en texte et données propres exploitables par un agent (scraping, crawl, recherche).
-- **Description**: Bibliothèque de données web avec intégrations skill pour agents et serveur MCP.
-- **Popularité**: 84.93 (#17 général)
-- **Références X**: 3 posts mentionnant · posts X sur 7 jours: 134 · J'aime: 107 · Reposts: 12 · citations: 0 · réponses: 3 · signets: 189 · Impressions: 4,833
-- **Usage GitHub**: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 220,055 · Forks: 11,603
-- **Source**:
-  - https://x.com/edmar_neto/status/2130672566230720576
-  - https://x.com/cursorvers/status/2129908789063397598
-  - https://x.com/stretchcloud/status/2131526694016266660
-  - Liens: https://github.com/anthropics/claude-for-legal · https://github.com/anthropics/skills · https://github.com/blader/humanizer · https://github.com/carloslimadv/biblioteca-prompts-juridicos · https://github.com/data-privacy-stack/presidio · https://github.com/emidio-trancoso/advocacia-aberta
-- Première / dernière apparition: 2026-11-08T03:15:00Z / 2026-12-11T23:09:00Z (UTC)
 
 ## 3. Oxylabs web-api-skills
 

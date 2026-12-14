@@ -2,17 +2,32 @@
 
 # Web data & research
 
-Category rank: **#4** · Heat: **224.12** · Snapshot: 2026-12-13
+Category rank: **#4** · Heat: **227.76** · Snapshot: 2026-12-14
 
 [← Back to overview](../README.md)
 
-## 1. agent-browser (vercel-labs)
+## 1. Firecrawl (skill + MCP)
+
+- **Purpose**: Turns live web pages into clean text/data an agent can use (scrape, crawl, search).
+- **Description**: Web-data library with agent skill and MCP server integrations.
+- **Heat**: 88.57 (#15 overall)
+- **X references**: 4 mention posts · X posts in 7 days: 135 · Likes: 136 · Reposts: 12 · quotes: 0 · replies: 18 · bookmarks: 211 · Impressions: 6,924
+- **GitHub usage**: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 220,405 · Forks: 11,621
+- **Source**:
+  - https://x.com/edmar_neto/status/2130672566230720576
+  - https://x.com/Voxyz_ai/status/2132460609266766128
+  - https://x.com/stretchcloud/status/2131526694016266660
+  - https://x.com/gldgab/status/2132502629171228983
+  - Links: https://github.com/anthropics/claude-for-legal · https://github.com/anthropics/skills · https://github.com/blader/humanizer · https://github.com/carloslimadv/biblioteca-prompts-juridicos · https://github.com/data-privacy-stack/presidio · https://github.com/emidio-trancoso/advocacia-aberta
+- First / last seen: 2026-11-08T03:15:00Z / 2026-12-14T15:47:01Z (UTC)
+
+## 2. agent-browser (vercel-labs)
 
 - **Purpose**: Browser automation CLI + skills so agents can operate real web pages.
 - **Description**: Browser automation CLI for AI agents with version-matched skills.
-- **Heat**: 85.39 (#15 overall)
+- **Heat**: 85.39 (#17 overall)
 - **X references**: 5 mention posts · X posts in 7 days: — · Likes: 122 · Reposts: 7 · quotes: 0 · replies: 13 · bookmarks: 143 · Impressions: 5,809
-- **GitHub usage**: [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) · ⭐ 56,227 · Forks: 3,924
+- **GitHub usage**: [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) · ⭐ 56,282 · Forks: 3,931
 - **Source**:
   - https://x.com/Abdullah_Ops1/status/2132189086597435574
   - https://x.com/kobaHUB/status/2130666499652173851
@@ -21,20 +36,6 @@ Category rank: **#4** · Heat: **224.12** · Snapshot: 2026-12-13
   - https://x.com/Claude_Digest/status/2131450806981533809
   - Links: https://antigravity.google · https://antigravity.google/ · https://github.com/JuliusBrussee/caveman · https://github.com/ahujasid/mcp-for-blender · https://github.com/anthropics/claude-plugins-official · https://github.com/anthropics/skills
 - First / last seen: 2026-11-07T22:15:00Z / 2026-12-13T19:01:07Z (UTC)
-
-## 2. Firecrawl (skill + MCP)
-
-- **Purpose**: Turns live web pages into clean text/data an agent can use (scrape, crawl, search).
-- **Description**: Web-data library with agent skill and MCP server integrations.
-- **Heat**: 84.93 (#17 overall)
-- **X references**: 3 mention posts · X posts in 7 days: 134 · Likes: 107 · Reposts: 12 · quotes: 0 · replies: 3 · bookmarks: 189 · Impressions: 4,833
-- **GitHub usage**: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 220,055 · Forks: 11,603
-- **Source**:
-  - https://x.com/edmar_neto/status/2130672566230720576
-  - https://x.com/cursorvers/status/2129908789063397598
-  - https://x.com/stretchcloud/status/2131526694016266660
-  - Links: https://github.com/anthropics/claude-for-legal · https://github.com/anthropics/skills · https://github.com/blader/humanizer · https://github.com/carloslimadv/biblioteca-prompts-juridicos · https://github.com/data-privacy-stack/presidio · https://github.com/emidio-trancoso/advocacia-aberta
-- First / last seen: 2026-11-08T03:15:00Z / 2026-12-11T23:09:00Z (UTC)
 
 ## 3. Oxylabs web-api-skills
 

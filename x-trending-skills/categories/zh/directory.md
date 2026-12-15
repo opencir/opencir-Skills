@@ -2,7 +2,7 @@
 
 # 技能合集/目录/管理器
 
-分类排名: **#3** · 热度: **324.67** · 快照日期: 2026-12-14
+分类排名: **#3** · 热度: **329.75** · 快照日期: 2026-12-15
 
 [← 返回总览](../../README.zh.md)
 
@@ -10,45 +10,46 @@
 
 - **用途**：跨智能体技能安装器：npx skills add owner/repo 一键装到 Claude Code、Codex、Cursor 等。
 - **描述**：开放的智能体技能工具（npx skills）及 skills.sh 目录。
-- **热度**：129.33 (#2 总榜)
-- **X 引用**：238 条提及帖子 · X 7 天总帖数: 1,505 · 点赞: 523 · 转发: 84 · 引用: 5 · 回复: 164 · 收藏: 416 · 曝光: 47,471
-- **GitHub 使用量**：[vercel-labs/skills](https://github.com/vercel-labs/skills) · ⭐ 43,689 · Forks: 3,920
+- **热度**：130.95 (#2 总榜)
+- **X 引用**：260 条提及帖子 · X 7 天总帖数: 1,496 · 点赞: 596 · 转发: 89 · 引用: 5 · 回复: 171 · 收藏: 448 · 曝光: 52,726
+- **GitHub 使用量**：[vercel-labs/skills](https://github.com/vercel-labs/skills) · ⭐ 43,819 · Forks: 3,935
 - **来源**:
+  - https://x.com/xikhar/status/2132896429563879722
   - https://x.com/kobaHUB/status/2130666499652173851
   - https://x.com/JackWoth98/status/2130720579183689770
   - https://x.com/opengameio/status/2131956925525078402
   - https://x.com/pie6k/status/2131151167757455706
   - https://x.com/0xRishi/status/2131956619864907987
   - https://x.com/half_of_snow/status/2132408176889008584
-  - https://x.com/CommunismHaruh1/status/2130234224259248456
   - https://x.com/kirisando/status/2130707065010073793
-  - 链接: https://Claude.ai · https://arktype.io/docs/precompile/size-at-scale · https://beatra.ai/skills/beatra-ai-video-studio?utm_source=x&utm_medium=social&utm_campaign=20261208_x_happywan_physics_ab · https://claude.ai/ · https://cloud.picgo.app/pages · https://dev.to/pinguxx/governing-autonomous-coding-agents-without-killing-developer-velocity-4975
-- 首次 / 最近出现: 2026-11-06T08:54:48Z / 2026-12-14T23:03:53Z (UTC)
+  - 链接: https://Claude.ai · https://app.monid.ai · https://app.monid.ai/ · https://arktype.io/docs/precompile/size-at-scale · https://be-creative.prayush.dev/ · https://bruh-take-notes.vibecoding.icu/
+- 首次 / 最近出现: 2026-11-06T08:54:48Z / 2026-12-15T22:47:27Z (UTC)
 
 ## 2. Agentic Awesome Skills (sickn33, 2,955+ skills)
 
 - **用途**：超大技能合集，覆盖开发、安全、SEO、SQL、数据、科研、商业等。
 - **描述**：2955+ 个可复用技能，支持 Claude Code、Codex、Cursor、Gemini CLI。
-- **热度**：90.99 (#13 总榜)
-- **X 引用**：6 条提及帖子 · X 7 天总帖数: 42 · 点赞: 166 · 转发: 11 · 引用: 1 · 回复: 14 · 收藏: 253 · 曝光: 10,158
-- **GitHub 使用量**：[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) · ⭐ 51,509 · Forks: 7,502
+- **热度**：92.24 (#14 总榜)
+- **X 引用**：7 条提及帖子 · X 7 天总帖数: 39 · 点赞: 168 · 转发: 11 · 引用: 1 · 回复: 18 · 收藏: 255 · 曝光: 10,720
+- **GitHub 使用量**：[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) · ⭐ 51,558 · Forks: 7,515
 - **来源**:
   - https://x.com/m4lkxx/status/2130683964381643202
   - https://x.com/yuqiongxi/status/2132066264436953565
   - https://x.com/yuqiongxi/status/2132066236850716738
-  - https://x.com/xxxdemo9/status/2130347605934616868
+  - https://x.com/ShuaiMilo/status/2132817341251793293
   - https://x.com/Indraono1990/status/2131372837902647372
   - https://x.com/noesisvoid7/status/2132520109927219455
+  - https://x.com/y4151256523687/status/2132821674718552069
   - 链接: https://github.com/Anionex/banana-slides · https://github.com/BIT-DataLab/Edit-Banana · https://github.com/ComposioHQ/awesome-claude-skills · https://github.com/HisMax/RedInk · https://github.com/PicoTrex/Awesome-Nano-Banana-images · https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts
-- 首次 / 最近出现: 2026-11-08T09:46:57Z / 2026-12-14T16:56:29Z (UTC)
+- 首次 / 最近出现: 2026-11-08T09:46:57Z / 2026-12-15T12:54:47Z (UTC)
 
 ## 3. awesome-claude-skills (ComposioHQ)
 
 - **用途**：精选 Claude Skills、资源与工具清单。
 - **描述**：精选 Claude 技能清单（1000+ 条）。
-- **热度**：69.22 (#20 总榜)
-- **X 引用**：6 条提及帖子 · X 7 天总帖数: — · 点赞: 13 · 转发: 4 · 引用: 1 · 回复: 7 · 收藏: 17 · 曝光: 1,323
-- **GitHub 使用量**：[ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) · ⭐ 81,650 · Forks: 10,309
+- **热度**：71.43 (#22 总榜)
+- **X 引用**：8 条提及帖子 · X 7 天总帖数: — · 点赞: 13 · 转发: 4 · 引用: 1 · 回复: 8 · 收藏: 17 · 曝光: 1,331
+- **GitHub 使用量**：[ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) · ⭐ 81,705 · Forks: 10,328
 - **来源**:
   - https://x.com/alifcoder/status/2131808549038927877
   - https://x.com/yulan666/status/2131948525395329369
@@ -56,8 +57,10 @@
   - https://x.com/Indraono1990/status/2131372837902647372
   - https://x.com/Code_XS/status/2132227239341363685
   - https://x.com/noesisvoid7/status/2132580662553026706
+  - https://x.com/JumperMCP/status/2132643285550190893
+  - https://x.com/dong066511/status/2132719131749400864
   - 链接: https://academy.vitraga.com/courses · https://github.com/ComposioHQ/awesome-claude-skills · https://github.com/anthropics/claude-plugins-official · https://github.com/hesreallyhim/awesome-claude-code · https://github.com/sickn33/agentic-awesome-skills · https://youtube.com/@VitragaAcademy
-- 首次 / 最近出现: 2026-11-07T18:44:20Z / 2026-12-14T20:57:06Z (UTC)
+- 首次 / 最近出现: 2026-11-07T18:44:20Z / 2026-12-15T06:07:19Z (UTC)
 
 ## 4. Skill managers (Skills Hub / Prism)
 

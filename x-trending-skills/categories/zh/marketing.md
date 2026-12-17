@@ -2,7 +2,7 @@
 
 # 营销与增长
 
-分类排名: **#10** · 热度: **83.88** · 快照日期: 2026-12-16
+分类排名: **#10** · 热度: **83.27** · 快照日期: 2026-12-17
 
 [← 返回总览](../../README.zh.md)
 
@@ -10,11 +10,10 @@
 
 - **用途**：转化率优化、文案、SEO、数据分析和增长类技能。
 - **描述**：面向 Claude Code 和 AI 智能体的营销技能。
-- **热度**：73.67 (#17 总榜)
-- **X 引用**：11 条提及帖子 · X 7 天总帖数: — · 点赞: 21 · 转发: 2 · 引用: 0 · 回复: 5 · 收藏: 20 · 曝光: 957
-- **GitHub 使用量**：[coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · ⭐ 66,741 · Forks: 9,978
+- **热度**：73.06 (#19 总榜)
+- **X 引用**：12 条提及帖子 · X 7 天总帖数: — · 点赞: 17 · 转发: 2 · 引用: 0 · 回复: 7 · 收藏: 16 · 曝光: 676
+- **GitHub 使用量**：[coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · ⭐ 66,909 · Forks: 9,999
 - **来源**:
-  - https://x.com/SkadooshGG/status/2131086602319597601
   - https://x.com/r0ktech/status/2131562183175647300
   - https://x.com/ChinasaFavour10/status/2131995261538898418
   - https://x.com/grok/status/2131557569936192000
@@ -22,8 +21,9 @@
   - https://x.com/dtempestx/status/2132383667213279479
   - https://x.com/prakul__sharma/status/2132761876929118474
   - https://x.com/AYUSHKUMAR82274/status/2133183816470778172
-  - 链接: https://github.com/AgriciDaniel/claude-seo · https://github.com/DietrichGebert/ponytail · https://github.com/alirezarezvani/claude-skills · https://github.com/ayghri/i-have-adhd · https://github.com/boringmarketer/boring-marketing-skills · https://github.com/cofoundy/brand-skills
-- 首次 / 最近出现: 2026-11-10T22:00:00Z / 2026-12-16T12:53:49Z (UTC)
+  - https://x.com/arhanahmadkhan_/status/2133601461351424393
+  - 链接: https://github.com/DietrichGebert/ponytail · https://github.com/Hitendra1632/skillworld/blob/main/LEADERBOARD.md · https://github.com/alirezarezvani/claude-skills · https://github.com/ayghri/i-have-adhd · https://github.com/boringmarketer/boring-marketing-skills · https://github.com/cofoundy/brand-skills
+- 首次 / 最近出现: 2026-11-10T22:00:00Z / 2026-12-17T23:01:43Z (UTC)
 
 ## 2. youtube-agent-skill (utillayer)
 

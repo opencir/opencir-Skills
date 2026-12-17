@@ -2,7 +2,7 @@
 
 # Marketing et croissance
 
-Rang de la catégorie: **#10** · Popularité: **83.88** · Instantané: 2026-12-16
+Rang de la catégorie: **#10** · Popularité: **83.27** · Instantané: 2026-12-17
 
 [← Retour à la vue d'ensemble](../../README.fr.md)
 
@@ -10,11 +10,10 @@ Rang de la catégorie: **#10** · Popularité: **83.88** · Instantané: 2026-12
 
 - **Usage**: Skills d'optimisation de conversion (CRO), de rédaction, de SEO, d'analytics et de growth pour les agents.
 - **Description**: Skills marketing pour Claude Code et les agents IA.
-- **Popularité**: 73.67 (#17 général)
-- **Références X**: 11 posts mentionnant · posts X sur 7 jours: — · J'aime: 21 · Reposts: 2 · citations: 0 · réponses: 5 · signets: 20 · Impressions: 957
-- **Usage GitHub**: [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · ⭐ 66,741 · Forks: 9,978
+- **Popularité**: 73.06 (#19 général)
+- **Références X**: 12 posts mentionnant · posts X sur 7 jours: — · J'aime: 17 · Reposts: 2 · citations: 0 · réponses: 7 · signets: 16 · Impressions: 676
+- **Usage GitHub**: [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · ⭐ 66,909 · Forks: 9,999
 - **Source**:
-  - https://x.com/SkadooshGG/status/2131086602319597601
   - https://x.com/r0ktech/status/2131562183175647300
   - https://x.com/ChinasaFavour10/status/2131995261538898418
   - https://x.com/grok/status/2131557569936192000
@@ -22,8 +21,9 @@ Rang de la catégorie: **#10** · Popularité: **83.88** · Instantané: 2026-12
   - https://x.com/dtempestx/status/2132383667213279479
   - https://x.com/prakul__sharma/status/2132761876929118474
   - https://x.com/AYUSHKUMAR82274/status/2133183816470778172
-  - Liens: https://github.com/AgriciDaniel/claude-seo · https://github.com/DietrichGebert/ponytail · https://github.com/alirezarezvani/claude-skills · https://github.com/ayghri/i-have-adhd · https://github.com/boringmarketer/boring-marketing-skills · https://github.com/cofoundy/brand-skills
-- Première / dernière apparition: 2026-11-10T22:00:00Z / 2026-12-16T12:53:49Z (UTC)
+  - https://x.com/arhanahmadkhan_/status/2133601461351424393
+  - Liens: https://github.com/DietrichGebert/ponytail · https://github.com/Hitendra1632/skillworld/blob/main/LEADERBOARD.md · https://github.com/alirezarezvani/claude-skills · https://github.com/ayghri/i-have-adhd · https://github.com/boringmarketer/boring-marketing-skills · https://github.com/cofoundy/brand-skills
+- Première / dernière apparition: 2026-11-10T22:00:00Z / 2026-12-17T23:01:43Z (UTC)
 
 ## 2. youtube-agent-skill (utillayer)
 

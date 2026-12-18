@@ -2,7 +2,7 @@
 
 # Aprendizaje y conocimiento convertido en skills
 
-Puesto de la categoría: **#9** · Popularidad: **110.39** · Instantánea: 2026-12-17
+Puesto de la categoría: **#8** · Popularidad: **110.40** · Instantánea: 2026-12-18
 
 [← Volver al resumen](../../README.es.md)
 
@@ -10,9 +10,9 @@ Puesto de la categoría: **#9** · Popularidad: **110.39** · Instantánea: 2026
 
 - **Uso**: Convierte el PDF de un libro técnico en una skill de Claude Code que carga un capítulo cada vez.
 - **Descripción**: Convierte cualquier libro técnico en PDF en una skill de Claude Code lista para estudiar, consultar y usar.
-- **Popularidad**: 60.22 (#27 general)
+- **Popularidad**: 60.23 (#27 general)
 - **Referencias en X**: 2 posts que la mencionan · posts en X en 7 días: — · Me gusta: 13 · Reposts: 3 · citas: 1 · respuestas: 8 · guardados: 12 · Impresiones: 1,289
-- **Uso en GitHub**: [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) · ⭐ 40,519 · Forks: 4,355
+- **Uso en GitHub**: [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) · ⭐ 40,569 · Forks: 4,364
 - **Fuente**:
   - https://x.com/LiuGuang710820/status/2132329482396844497
   - https://x.com/Vannok1/status/2133661246389961130

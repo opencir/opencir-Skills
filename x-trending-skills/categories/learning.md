@@ -2,7 +2,7 @@
 
 # Learning & knowledge-to-skill
 
-Category rank: **#9** · Heat: **110.39** · Snapshot: 2026-12-17
+Category rank: **#8** · Heat: **110.40** · Snapshot: 2026-12-18
 
 [← Back to overview](../README.md)
 
@@ -10,9 +10,9 @@ Category rank: **#9** · Heat: **110.39** · Snapshot: 2026-12-17
 
 - **Purpose**: Turns a technical book PDF into a Claude Code skill that loads one chapter at a time.
 - **Description**: Turn any technical book PDF into a Claude Code skill ready to study, reference and use.
-- **Heat**: 60.22 (#27 overall)
+- **Heat**: 60.23 (#27 overall)
 - **X references**: 2 mention posts · X posts in 7 days: — · Likes: 13 · Reposts: 3 · quotes: 1 · replies: 8 · bookmarks: 12 · Impressions: 1,289
-- **GitHub usage**: [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) · ⭐ 40,519 · Forks: 4,355
+- **GitHub usage**: [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) · ⭐ 40,569 · Forks: 4,364
 - **Source**:
   - https://x.com/LiuGuang710820/status/2132329482396844497
   - https://x.com/Vannok1/status/2133661246389961130

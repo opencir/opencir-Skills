@@ -2,7 +2,7 @@
 
 # Automation & infrastructure
 
-Category rank: **#7** · Heat: **132.66** · Snapshot: 2026-12-17
+Category rank: **#7** · Heat: **149.48** · Snapshot: 2026-12-18
 
 [← Back to overview](../README.md)
 
@@ -10,28 +10,28 @@ Category rank: **#7** · Heat: **132.66** · Snapshot: 2026-12-17
 
 - **Purpose**: Teaches agents to use the Gemini API/SDK correctly.
 - **Description**: Skills for the Gemini API, SDK and model/agent interactions.
-- **Heat**: 71.27 (#21 overall)
-- **X references**: 14 mention posts · X posts in 7 days: — · Likes: 20 · Reposts: 0 · quotes: 0 · replies: 5 · bookmarks: 20 · Impressions: 1,005
-- **GitHub usage**: [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) · ⭐ 5,924 · Forks: 641
+- **Heat**: 88.08 (#13 overall)
+- **X references**: 35 mention posts · X posts in 7 days: — · Likes: 39 · Reposts: 2 · quotes: 1 · replies: 49 · bookmarks: 25 · Impressions: 3,753
+- **GitHub usage**: [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) · ⭐ 6,553 · Forks: 676
 - **Source**:
   - https://x.com/0xfuckpoverty/status/2133295061014098034
+  - https://x.com/KOF97AI/status/2133702372040089959
+  - https://x.com/shshajs85/status/2133775514032644447
+  - https://x.com/Ylj158852/status/2133774846874263566
   - https://x.com/iskunzhenbai/status/2132551949576700251
   - https://x.com/ZionL54543/status/2133585761626984647
-  - https://x.com/dievokke/status/2133690718615122065
-  - https://x.com/JackyPengcnm/status/2133556596244348955
-  - https://x.com/dirtystaticnews/status/2131819730734387636
-  - https://x.com/felicota/status/2132935332479836384
-  - https://x.com/vibe_itji/status/2133701485049594165
-  - Links: https://dirtystatic.com/articles/use-gemini-skills-automatically-inside-chrome-pages/ · https://github.com/anthropics/skills · https://github.com/azakhary/humanoit · https://github.com/google-gemini/gemini-skills · https://github.com/google/skills · https://github.com/obra/superpowers
-- First / last seen: 2026-11-10T08:30:16Z / 2026-12-17T23:14:22Z (UTC)
+  - https://x.com/PeiZuiYY04/status/2133747074193662306
+  - https://x.com/divid_lu49394/status/2133834903695306926
+  - Links: https://dirtystatic.com/articles/use-gemini-skills-automatically-inside-chrome-pages/ · https://github.com/anthropics/skills · https://github.com/azakhary/humanoit · https://github.com/google-gemini/gemini-skills · https://github.com/google-gemini/gemini-skills?utm_source=x&utm_medium=social&utm_campaign=ai-top10-20261218&utm_content=item-05 · https://github.com/google/skills
+- First / last seen: 2026-11-10T08:30:16Z / 2026-12-18T22:38:37Z (UTC)
 
 ## 2. Google skills (google/skills)
 
 - **Purpose**: Official skills for Google products and Google Cloud.
 - **Description**: Agent Skills for Google products and technologies.
-- **Heat**: 61.39 (#25 overall)
+- **Heat**: 61.40 (#25 overall)
 - **X references**: 4 mention posts · X posts in 7 days: — · Likes: 14 · Reposts: 0 · quotes: 0 · replies: 1 · bookmarks: 18 · Impressions: 428
-- **GitHub usage**: [google/skills](https://github.com/google/skills) · ⭐ 26,208 · Forks: 2,168
+- **GitHub usage**: [google/skills](https://github.com/google/skills) · ⭐ 26,242 · Forks: 2,174
 - **Source**:
   - https://x.com/0xfuckpoverty/status/2133295061014098034
   - https://x.com/leovancex/status/2132395552553796095

@@ -2,7 +2,7 @@
 
 # 学习与知识转技能
 
-分类排名: **#8** · 热度: **110.40** · 快照日期: 2026-12-18
+分类排名: **#8** · 热度: **114.21** · 快照日期: 2026-12-19
 
 [← 返回总览](../../README.zh.md)
 
@@ -10,14 +10,15 @@
 
 - **用途**：把技术书 PDF 转成 Claude Code 技能，按章节按需加载。
 - **描述**：把任何技术书 PDF 变成可学习、可查阅、可使用的 Claude Code 技能。
-- **热度**：60.23 (#27 总榜)
-- **X 引用**：2 条提及帖子 · X 7 天总帖数: — · 点赞: 13 · 转发: 3 · 引用: 1 · 回复: 8 · 收藏: 12 · 曝光: 1,289
-- **GitHub 使用量**：[virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) · ⭐ 40,569 · Forks: 4,364
+- **热度**：64.04 (#23 总榜)
+- **X 引用**：3 条提及帖子 · X 7 天总帖数: — · 点赞: 16 · 转发: 3 · 引用: 1 · 回复: 12 · 收藏: 12 · 曝光: 1,864
+- **GitHub 使用量**：[virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) · ⭐ 40,594 · Forks: 4,369
 - **来源**:
   - https://x.com/LiuGuang710820/status/2132329482396844497
+  - https://x.com/PeiZuiYY04/status/2134212154102308902
   - https://x.com/Vannok1/status/2133661246389961130
   - 链接: https://github.com/imbad0202/academic-research-skills · https://github.com/obsidianmd/obsidian-skills · https://github.com/virgiliojr94/book-to-skill
-- 首次 / 最近出现: 2026-11-08T12:00:05Z / 2026-12-17T20:30:57Z (UTC)
+- 首次 / 最近出现: 2026-11-08T12:00:05Z / 2026-12-19T09:00:03Z (UTC)
 
 ## 2. Jane Street Socratic tutor skill
 

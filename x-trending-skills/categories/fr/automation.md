@@ -2,7 +2,7 @@
 
 # Automatisation et infrastructure
 
-Rang de la catégorie: **#7** · Popularité: **149.48** · Instantané: 2026-12-18
+Rang de la catégorie: **#7** · Popularité: **157.13** · Instantané: 2026-12-19
 
 [← Retour à la vue d'ensemble](../../README.fr.md)
 
@@ -10,20 +10,20 @@ Rang de la catégorie: **#7** · Popularité: **149.48** · Instantané: 2026-12
 
 - **Usage**: Apprend aux agents à utiliser correctement l'API et le SDK Gemini.
 - **Description**: Skills pour l'API Gemini, le SDK et les interactions modèle/agent.
-- **Popularité**: 88.08 (#13 général)
-- **Références X**: 35 posts mentionnant · posts X sur 7 jours: — · J'aime: 39 · Reposts: 2 · citations: 1 · réponses: 49 · signets: 25 · Impressions: 3,753
-- **Usage GitHub**: [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) · ⭐ 6,553 · Forks: 676
+- **Popularité**: 95.73 (#11 général)
+- **Références X**: 51 posts mentionnant · posts X sur 7 jours: — · J'aime: 68 · Reposts: 4 · citations: 1 · réponses: 77 · signets: 35 · Impressions: 6,197
+- **Usage GitHub**: [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) · ⭐ 7,063 · Forks: 715
 - **Source**:
   - https://x.com/0xfuckpoverty/status/2133295061014098034
+  - https://x.com/mr_mofun/status/2134149086374965441
   - https://x.com/KOF97AI/status/2133702372040089959
   - https://x.com/shshajs85/status/2133775514032644447
+  - https://x.com/Elyvsaya/status/2134085973525090643
+  - https://x.com/Elastic_HZreal/status/2134365730590388605
   - https://x.com/Ylj158852/status/2133774846874263566
-  - https://x.com/iskunzhenbai/status/2132551949576700251
-  - https://x.com/ZionL54543/status/2133585761626984647
-  - https://x.com/PeiZuiYY04/status/2133747074193662306
-  - https://x.com/divid_lu49394/status/2133834903695306926
-  - Liens: https://dirtystatic.com/articles/use-gemini-skills-automatically-inside-chrome-pages/ · https://github.com/anthropics/skills · https://github.com/azakhary/humanoit · https://github.com/google-gemini/gemini-skills · https://github.com/google-gemini/gemini-skills?utm_source=x&utm_medium=social&utm_campaign=ai-top10-20261218&utm_content=item-05 · https://github.com/google/skills
-- Première / dernière apparition: 2026-11-10T08:30:16Z / 2026-12-18T22:38:37Z (UTC)
+  - https://x.com/Jolinfilliuv/status/2134367450133348656
+  - Liens: https://github.com/anthropics/skills · https://github.com/azakhary/humanoit · https://github.com/google-gemini/gemini-skills · https://github.com/google-gemini/gemini-skills?utm_source=x&utm_medium=social&utm_campaign=ai-top10-20261218&utm_content=item-05 · https://github.com/google/skills · https://github.com/obra/superpowers
+- Première / dernière apparition: 2026-11-10T08:30:16Z / 2026-12-19T21:59:45Z (UTC)
 
 ## 2. Google skills (google/skills)
 
@@ -31,7 +31,7 @@ Rang de la catégorie: **#7** · Popularité: **149.48** · Instantané: 2026-12
 - **Description**: Agent Skills pour les produits et technologies Google.
 - **Popularité**: 61.40 (#25 général)
 - **Références X**: 4 posts mentionnant · posts X sur 7 jours: — · J'aime: 14 · Reposts: 0 · citations: 0 · réponses: 1 · signets: 18 · Impressions: 428
-- **Usage GitHub**: [google/skills](https://github.com/google/skills) · ⭐ 26,242 · Forks: 2,174
+- **Usage GitHub**: [google/skills](https://github.com/google/skills) · ⭐ 26,286 · Forks: 2,178
 - **Source**:
   - https://x.com/0xfuckpoverty/status/2133295061014098034
   - https://x.com/leovancex/status/2132395552553796095

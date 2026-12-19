@@ -2,7 +2,7 @@
 
 # Code et workflow de développement
 
-Rang de la catégorie: **#2** · Popularité: **585.35** · Instantané: 2026-12-18
+Rang de la catégorie: **#2** · Popularité: **600.98** · Instantané: 2026-12-19
 
 [← Retour à la vue d'ensemble](../../README.fr.md)
 
@@ -10,9 +10,9 @@ Rang de la catégorie: **#2** · Popularité: **585.35** · Instantané: 2026-12
 
 - **Usage**: Méthodologie complète de développement logiciel pour agents : brainstorming, planification, TDD, agents en parallèle, revue de code, workflow Git.
 - **Description**: Framework de skills agentiques et méthodologie de développement logiciel ; installation avec npx skills add obra/superpowers.
-- **Popularité**: 132.04 (#1 général)
-- **Références X**: 134 posts mentionnant · posts X sur 7 jours: 379 · J'aime: 781 · Reposts: 96 · citations: 2 · réponses: 147 · signets: 911 · Impressions: 47,682
-- **Usage GitHub**: [obra/superpowers](https://github.com/obra/superpowers) · ⭐ 340,411 · Forks: 30,301
+- **Popularité**: 133.12 (#1 général)
+- **Références X**: 144 posts mentionnant · posts X sur 7 jours: 414 · J'aime: 822 · Reposts: 98 · citations: 3 · réponses: 170 · signets: 946 · Impressions: 50,938
+- **Usage GitHub**: [obra/superpowers](https://github.com/obra/superpowers) · ⭐ 340,887 · Forks: 30,334
 - **Source**:
   - https://x.com/suraj_sharma14/status/2132302055888871807
   - https://x.com/kobaHUB/status/2132088823815221630
@@ -22,35 +22,35 @@ Rang de la catégorie: **#2** · Popularité: **585.35** · Instantané: 2026-12
   - https://x.com/1920web1080/status/2133987912056213902
   - https://x.com/RamSingh_369/status/2132107514133287063
   - https://x.com/choopyplug1/status/2132211801857335595
-  - Liens: https://21st.dev · https://21st.dev/ · https://claude.ai/artifact/XVRtDuSfF7tSckfAw7JB2E · https://github.com/DietrichGebert · https://github.com/DietrichGebert/ponytail · https://github.com/EveryInc/compound-engineering-plugin
-- Première / dernière apparition: 2026-11-06T15:15:24Z / 2026-12-18T23:00:09Z (UTC)
+  - Liens: https://21st.dev · https://21st.dev/ · https://agent-browser.dev/ · https://arxiv.org/abs/2612.26833 · https://claude.ai/artifact/XVRtDuSfF7tSckfAw7JB2E · https://github.com/DietrichGebert
+- Première / dernière apparition: 2026-11-06T15:15:24Z / 2026-12-19T23:04:51Z (UTC)
 
 ## 2. Matt Pocock skills (mattpocock/skills)
 
 - **Usage**: Skills d'ingénierie pour le travail réel en TypeScript et en logiciel, tirées du propre répertoire .agents de Matt Pocock.
 - **Description**: « Des skills pour de vrais ingénieurs. Directement issues de mon répertoire .agents. »
-- **Popularité**: 120.81 (#4 général)
-- **Références X**: 56 posts mentionnant · posts X sur 7 jours: — · J'aime: 472 · Reposts: 40 · citations: 2 · réponses: 80 · signets: 677 · Impressions: 30,511
-- **Usage GitHub**: [mattpocock/skills](https://github.com/mattpocock/skills) · ⭐ 351,999 · Forks: 29,847
+- **Popularité**: 122.02 (#4 général)
+- **Références X**: 61 posts mentionnant · posts X sur 7 jours: — · J'aime: 505 · Reposts: 42 · citations: 2 · réponses: 101 · signets: 692 · Impressions: 32,865
+- **Usage GitHub**: [mattpocock/skills](https://github.com/mattpocock/skills) · ⭐ 353,025 · Forks: 29,929
 - **Source**:
   - https://x.com/suraj_sharma14/status/2132302055888871807
   - https://x.com/Muskanjain0401/status/2132855154382872947
+  - https://x.com/OnlyCS01/status/2134265828459860156
   - https://x.com/Shoumya23/status/2133048142782517716
   - https://x.com/dontstopmirage/status/2133115755411505408
   - https://x.com/Prashanttcore/status/2133565222258397397
   - https://x.com/ShuaiMilo/status/2132627630432415949
   - https://x.com/Rahulsainlll/status/2133586994249019624
-  - https://x.com/Snoopyxxxik0/status/2132861331904586185
-  - Liens: https://agentgid.com/top/week/#skills · https://github.com/BitterSecurity/Decepticon · https://github.com/EveryInc/compound-engineering-plugin · https://github.com/Leonxlnx/taste-skill · https://github.com/addyosmani/agent-skills · https://github.com/affaan-m/ECC
-- Première / dernière apparition: 2026-11-06T07:15:50Z / 2026-12-18T23:00:11Z (UTC)
+  - Liens: https://agent-browser.dev/ · https://agentgid.com/top/week/#skills · https://github.com/BitterSecurity/Decepticon · https://github.com/EveryInc/compound-engineering-plugin · https://github.com/Leonxlnx/cinetic · https://github.com/Leonxlnx/taste-skill
+- Première / dernière apparition: 2026-11-06T07:15:50Z / 2026-12-19T23:04:29Z (UTC)
 
 ## 3. Addy Osmani agent-skills
 
 - **Usage**: Skills d'ingénierie de niveau production pour les agents de code IA (performance, qualité, bonnes pratiques web).
 - **Description**: « Des skills d'ingénierie de niveau production pour les agents de code IA. »
-- **Popularité**: 93.28 (#11 général)
-- **Références X**: 15 posts mentionnant · posts X sur 7 jours: — · J'aime: 125 · Reposts: 35 · citations: 0 · réponses: 19 · signets: 50 · Impressions: 3,366
-- **Usage GitHub**: [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) · ⭐ 125,639 · Forks: 13,100
+- **Popularité**: 94.29 (#12 général)
+- **Références X**: 17 posts mentionnant · posts X sur 7 jours: — · J'aime: 125 · Reposts: 35 · citations: 0 · réponses: 19 · signets: 52 · Impressions: 3,514
+- **Usage GitHub**: [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) · ⭐ 125,789 · Forks: 13,117
 - **Source**:
   - https://x.com/learnxtech/status/2133168645689721332
   - https://x.com/learnxtech/status/2133834868937424946
@@ -58,18 +58,37 @@ Rang de la catégorie: **#2** · Popularité: **585.35** · Instantané: 2026-12
   - https://x.com/wwardenn/status/2133643002073780536
   - https://x.com/JayBisen473370/status/2132012530788921710
   - https://x.com/grok/status/2133029306808832504
-  - https://x.com/vibingcoderx/status/2131865224890507264
   - https://x.com/AYUSHKUMAR82274/status/2133183816470778172
+  - https://x.com/EddieWa41914503/status/2134334915126964499
   - Liens: https://github.com/DietrichGebert · https://github.com/DietrichGebert/ponytail · https://github.com/EveryInc/compound-engineering-plugin · https://github.com/Graphify-Labs/ · https://github.com/Graphify-Labs/graphify · https://github.com/JuliusBrussee/
-- Première / dernière apparition: 2026-11-10T11:58:05Z / 2026-12-18T10:29:05Z (UTC)
+- Première / dernière apparition: 2026-11-10T11:58:05Z / 2026-12-19T22:24:26Z (UTC)
 
-## 4. claude-mem (thedotmack/claude-mem)
+## 4. Andrej Karpathy skills (forrestchang/andrej-karpathy-skills)
+
+- **Usage**: Règles de comportement pour le code, tirées des observations d'Andrej Karpathy sur les travers des LLM quand ils programment.
+- **Description**: Pack CLAUDE.md/skill avec quelques principes (réfléchir avant de coder, simplicité, modifications chirurgicales, orientation vers l'objectif) pour améliorer le code écrit par les agents.
+- **Popularité**: 77.61 (#19 général)
+- **Références X**: 12 posts mentionnant · posts X sur 7 jours: 51 · J'aime: 26 · Reposts: 1 · citations: 0 · réponses: 16 · signets: 15 · Impressions: 1,099
+- **Usage GitHub**: [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) · ⭐ 242,063 · Forks: 24,091
+- **Source**:
+  - https://x.com/gbox679/status/2133408437132533922
+  - https://x.com/shikamarutsai/status/2132209565655814523
+  - https://x.com/0xGently/status/2132606757985992790
+  - https://x.com/09_cyruz/status/2132713632060617154
+  - https://x.com/EddieWa41914503/status/2134334915126964499
+  - https://x.com/Duo3725/status/2134214833516224719
+  - https://x.com/Wee1wrz/status/2134092236422070619
+  - https://x.com/HoDoneAI/status/2133164019225919732
+  - Liens: https://github.com/Leonxlnx/taste-skill · https://github.com/addyosmani/agent-skills · https://github.com/affaan-m/ECC · https://github.com/anthropics/skills · https://github.com/blader/humanizer · https://github.com/mattpocock/skills
+- Première / dernière apparition: 2026-11-07T13:24:10Z / 2026-12-19T23:04:29Z (UTC)
+
+## 5. claude-mem (thedotmack/claude-mem)
 
 - **Usage**: Mémoire persistante : enregistre ce que l'agent a fait, le compresse et le réinjecte lors des sessions suivantes.
 - **Description**: Plugin/skill qui conserve le contexte d'une session à l'autre pour Claude Code et d'autres agents.
-- **Popularité**: 73.79 (#19 général)
-- **Références X**: 4 posts mentionnant · posts X sur 7 jours: 164 · J'aime: 35 · Reposts: 3 · citations: 0 · réponses: 5 · signets: 49 · Impressions: 4,542
-- **Usage GitHub**: [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) · ⭐ 123,349 · Forks: 10,834
+- **Popularité**: 73.79 (#21 général)
+- **Références X**: 4 posts mentionnant · posts X sur 7 jours: 165 · J'aime: 35 · Reposts: 3 · citations: 0 · réponses: 5 · signets: 49 · Impressions: 4,542
+- **Usage GitHub**: [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) · ⭐ 123,466 · Forks: 10,864
 - **Source**:
   - https://x.com/laobaishare/status/2132679545375654241
   - https://x.com/Brunzor/status/2132224667976871936
@@ -78,32 +97,13 @@ Rang de la catégorie: **#2** · Popularité: **585.35** · Instantané: 2026-12
   - Liens: https://claude.ai/artifact/XVRtDuSfF7tSckfAw7JB2E · https://github.com/firecrawl/firecrawl · https://github.com/thedotmack/claude-mem
 - Première / dernière apparition: 2026-11-06T16:58:02Z / 2026-12-17T21:20:00Z (UTC)
 
-## 5. Andrej Karpathy skills (forrestchang/andrej-karpathy-skills)
-
-- **Usage**: Règles de comportement pour le code, tirées des observations d'Andrej Karpathy sur les travers des LLM quand ils programment.
-- **Description**: Pack CLAUDE.md/skill avec quelques principes (réfléchir avant de coder, simplicité, modifications chirurgicales, orientation vers l'objectif) pour améliorer le code écrit par les agents.
-- **Popularité**: 73.43 (#20 général)
-- **Références X**: 8 posts mentionnant · posts X sur 7 jours: 48 · J'aime: 23 · Reposts: 1 · citations: 0 · réponses: 14 · signets: 13 · Impressions: 927
-- **Usage GitHub**: [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) · ⭐ 241,912 · Forks: 24,078
-- **Source**:
-  - https://x.com/gbox679/status/2133408437132533922
-  - https://x.com/shikamarutsai/status/2132209565655814523
-  - https://x.com/0xGently/status/2132606757985992790
-  - https://x.com/09_cyruz/status/2132713632060617154
-  - https://x.com/HoDoneAI/status/2133164019225919732
-  - https://x.com/TestopiusStudio/status/2133276728080334989
-  - https://x.com/Abewisemann/status/2133984216945934698
-  - https://x.com/bennydoda01/status/2133905654008238208
-  - Liens: https://github.com/multica-ai/andrej-karpathy-skills · https://raw.githubusercontent.com/multica-ai/andrej-karpathy-skills/main/CLAUDE.md · https://www.guidens.space/blogs/6-claude-code-plugins-that-cut-my-token-usage-and-improved-my-code-quality-dw0xa8iwydy8
-- Première / dernière apparition: 2026-11-07T13:24:10Z / 2026-12-18T17:54:19Z (UTC)
-
 ## 6. Context7 (upstash/context7)
 
 - **Usage**: Fournit aux agents de code une documentation à jour des bibliothèques (serveur MCP + skill).
 - **Description**: Plateforme Context7 : une documentation à jour pour les agents IA.
-- **Popularité**: 62.61 (#23 général)
+- **Popularité**: 62.61 (#24 général)
 - **Références X**: 4 posts mentionnant · posts X sur 7 jours: — · J'aime: 17 · Reposts: 1 · citations: 0 · réponses: 2 · signets: 12 · Impressions: 1,124
-- **Usage GitHub**: [upstash/context7](https://github.com/upstash/context7) · ⭐ 66,629 · Forks: 3,401
+- **Usage GitHub**: [upstash/context7](https://github.com/upstash/context7) · ⭐ 66,682 · Forks: 3,409
 - **Source**:
   - https://x.com/hexobuilds/status/2132780324916531697
   - https://x.com/KevinTengAI/status/2132604044023849206
@@ -116,11 +116,13 @@ Rang de la catégorie: **#2** · Popularité: **585.35** · Instantané: 2026-12
 
 - **Usage**: Skills officiels de Vercel, par exemple les bonnes pratiques React/Next.js et le déploiement.
 - **Description**: Collection officielle de skills pour agents de Vercel.
-- **Popularité**: 29.39 (#32 général)
-- **Références X**: 2 posts mentionnant · posts X sur 7 jours: — · J'aime: 0 · Reposts: 0 · citations: 0 · réponses: 1 · signets: 0 · Impressions: 164
-- **Usage GitHub**: [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) · ⭐ 36,090 · Forks: 3,167
+- **Popularité**: 37.54 (#31 général)
+- **Références X**: 4 posts mentionnant · posts X sur 7 jours: — · J'aime: 0 · Reposts: 0 · citations: 0 · réponses: 2 · signets: 0 · Impressions: 185
+- **Usage GitHub**: [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) · ⭐ 36,123 · Forks: 3,173
 - **Source**:
   - https://x.com/sharwowwow/status/2132636207817589067
   - https://x.com/LimestoneHQ/status/2133996985896329577
-  - Liens: https://github.com/vercel-labs/agent-skills
-- Première / dernière apparition: 2026-11-06T14:59:13Z / 2026-12-18T18:45:03Z (UTC)
+  - https://x.com/unpaidalpha/status/2134227578013561002
+  - https://x.com/hinanwang/status/2134318973110165958
+  - Liens: https://github.com/vercel-labs/agent-skills · https://skills.sh · https://skills.sh/
+- Première / dernière apparition: 2026-11-06T14:59:13Z / 2026-12-19T16:04:31Z (UTC)

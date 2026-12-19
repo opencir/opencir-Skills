@@ -2,9 +2,9 @@
 
 # X 热门 AI 智能体 Skills
 
-> 快照日期: **2026-12-18** (每天温哥华时间 16:00 更新)  
-> 数据窗口：最近 7 天的 X 帖子 (2026-12-12T07:00:00Z → 2026-12-19T07:00:00Z UTC)  
-> 样本帖子: 2681 · 技能: 34 · 分类: 10
+> 快照日期: **2026-12-19** (每天温哥华时间 16:00 更新)  
+> 数据窗口：最近 7 天的 X 帖子 (2026-12-13T07:00:00Z → 2026-12-20T07:00:00Z UTC)  
+> 样本帖子: 2668 · 技能: 33 · 分类: 10
 
 追踪 X 上讨论最多的可复用 AI 智能体技能（Claude Agent Skills / SKILL.md、Codex、Cursor、MCP 技能包等），标注来源、用途、描述，并按热度排序。
 
@@ -14,41 +14,41 @@
 
 | # | 分类 | 热度 | 技能 | 提及帖子 | 点赞 |
 |---|---|---:|---:|---:|---:|
-| 1 | [设计与前端 UI](categories/zh/design.md) | 619.21 | 6 | 276 | 1,371 |
-| 2 | [编程与开发工作流](categories/zh/coding.md) | 585.35 | 7 | 223 | 1,453 |
-| 3 | [技能合集/目录/管理器](categories/zh/directory.md) | 314.30 | 4 | 256 | 446 |
-| 4 | [视频/图像/多媒体创作](categories/zh/media.md) | 241.83 | 5 | 13 | 181 |
-| 5 | [网页数据与研究](categories/zh/research_web.md) | 237.86 | 3 | 15 | 246 |
-| 6 | [安全审计与逆向](categories/zh/security.md) | 199.62 | 2 | 56 | 312 |
-| 7 | [自动化与基础设施](categories/zh/automation.md) | 149.48 | 2 | 39 | 53 |
-| 8 | [学习与知识转技能](categories/zh/learning.md) | 110.40 | 2 | 7 | 25 |
-| 9 | [文档与办公](categories/zh/documents.md) | 100.83 | 1 | 56 | 75 |
-| 10 | [营销与增长](categories/zh/marketing.md) | 72.05 | 2 | 10 | 10 |
+| 1 | [设计与前端 UI](categories/zh/design.md) | 649.72 | 6 | 284 | 2,196 |
+| 2 | [编程与开发工作流](categories/zh/coding.md) | 600.98 | 7 | 246 | 1,530 |
+| 3 | [技能合集/目录/管理器](categories/zh/directory.md) | 300.26 | 4 | 254 | 391 |
+| 4 | [网页数据与研究](categories/zh/research_web.md) | 242.56 | 3 | 18 | 260 |
+| 5 | [视频/图像/多媒体创作](categories/zh/media.md) | 228.42 | 4 | 14 | 261 |
+| 6 | [安全审计与逆向](categories/zh/security.md) | 192.57 | 2 | 47 | 232 |
+| 7 | [自动化与基础设施](categories/zh/automation.md) | 157.13 | 2 | 55 | 82 |
+| 8 | [学习与知识转技能](categories/zh/learning.md) | 114.21 | 2 | 8 | 28 |
+| 9 | [文档与办公](categories/zh/documents.md) | 102.61 | 1 | 60 | 86 |
+| 10 | [营销与增长](categories/zh/marketing.md) | 65.89 | 2 | 11 | 5 |
 
 ## 总榜前 20
 
 | # | 技能 | 分类 | 热度 | 样本帖子 | X 7 天帖数 | 点赞 | 转发 | 曝光 | GitHub ⭐ | Forks |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | [Superpowers (obra/superpowers)](https://github.com/obra/superpowers) | [编程与开发工作流](categories/zh/coding.md) | 132.04 | 134 | 379 | 781 | 96 | 47,682 | 340,411 | 30,301 |
-| 2 | [skills CLI / skills.sh (vercel-labs/skills, npx skills)](https://github.com/vercel-labs/skills) | [技能合集/目录/管理器](categories/zh/directory.md) | 126.13 | 237 | 1,398 | 392 | 64 | 31,962 | 44,182 | 3,987 |
-| 3 | [UI UX Pro Max (nextlevelbuilder/ui-ux-pro-max-skill)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | [设计与前端 UI](categories/zh/design.md) | 121.85 | 73 | 306 | 508 | 74 | 31,654 | 165,363 | 17,321 |
-| 4 | [Matt Pocock skills (mattpocock/skills)](https://github.com/mattpocock/skills) | [编程与开发工作流](categories/zh/coding.md) | 120.81 | 56 | — | 472 | 40 | 30,511 | 351,999 | 29,847 |
-| 5 | [Taste skill (Leonxlnx/taste-skill)](https://github.com/Leonxlnx/taste-skill) | [设计与前端 UI](categories/zh/design.md) | 112.79 | 52 | — | 290 | 41 | 18,655 | 131,003 | 8,889 |
-| 6 | [Impeccable (pbakaus/impeccable)](https://github.com/pbakaus/impeccable) | [设计与前端 UI](categories/zh/design.md) | 112.49 | 72 | 150 | 238 | 17 | 18,049 | 128,141 | 7,824 |
-| 7 | [Cloudflare security-audit-skill](https://github.com/cloudflare/security-audit-skill) | [安全审计与逆向](categories/zh/security.md) | 107.77 | 49 | 358 | 188 | 28 | 15,107 | 88,794 | 6,108 |
-| 8 | [Anthropic Agent Skills (anthropics/skills, incl. document-skills)](https://github.com/anthropics/skills) | [文档与办公](categories/zh/documents.md) | 100.83 | 56 | 145 | 75 | 3 | 5,384 | 209,484 | 24,522 |
-| 9 | [Emil Kowalski skills (emilkowalski/skills)](https://github.com/emilkowalski/skills) | [设计与前端 UI](categories/zh/design.md) | 100.00 | 26 | — | 155 | 28 | 10,391 | 66,629 | 4,048 |
-| 10 | [Hallmark (Nutlope/hallmark)](https://github.com/Nutlope/hallmark) | [设计与前端 UI](categories/zh/design.md) | 97.43 | 25 | — | 134 | 24 | 8,567 | 71,302 | 4,102 |
-| 11 | [Addy Osmani agent-skills](https://github.com/addyosmani/agent-skills) | [编程与开发工作流](categories/zh/coding.md) | 93.28 | 15 | — | 125 | 35 | 3,366 | 125,639 | 13,100 |
-| 12 | [REA - Reverse Engineer Anything (morluto/rea)](https://github.com/morluto/rea) | [安全审计与逆向](categories/zh/security.md) | 91.85 | 7 | 108 | 124 | 14 | 5,611 | 503,948 | 120,540 |
-| 13 | [Gemini API skills (google-gemini/gemini-skills)](https://github.com/google-gemini/gemini-skills) | [自动化与基础设施](categories/zh/automation.md) | 88.08 | 35 | — | 39 | 2 | 3,753 | 6,553 | 676 |
-| 14 | [Remotion skills (remotion-dev/skills & community Remotion skills)](https://github.com/remotion-dev/skills) | [视频/图像/多媒体创作](categories/zh/media.md) | 85.69 | 4 | — | 157 | 21 | 14,465 | 9,734 | 1,112 |
-| 15 | [Firecrawl (skill + MCP)](https://github.com/firecrawl/firecrawl) | [网页数据与研究](categories/zh/research_web.md) | 85.26 | 6 | 116 | 81 | 18 | 10,575 | 221,712 | 11,670 |
-| 16 | [agent-browser (vercel-labs)](https://github.com/vercel-labs/agent-browser) | [网页数据与研究](categories/zh/research_web.md) | 81.17 | 5 | — | 78 | 4 | 4,067 | 56,498 | 3,960 |
-| 17 | frontend-design (Anthropic official) | [设计与前端 UI](categories/zh/design.md) | 74.65 | 28 | — | 46 | 0 | 3,475 | — | — |
-| 18 | [awesome-claude-skills (ComposioHQ)](https://github.com/ComposioHQ/awesome-claude-skills) | [技能合集/目录/管理器](categories/zh/directory.md) | 74.21 | 8 | — | 21 | 4 | 2,557 | 81,865 | 10,403 |
-| 19 | [claude-mem (thedotmack/claude-mem)](https://github.com/thedotmack/claude-mem) | [编程与开发工作流](categories/zh/coding.md) | 73.79 | 4 | 164 | 35 | 3 | 4,542 | 123,349 | 10,834 |
-| 20 | [Andrej Karpathy skills (forrestchang/andrej-karpathy-skills)](https://github.com/multica-ai/andrej-karpathy-skills) | [编程与开发工作流](categories/zh/coding.md) | 73.43 | 8 | 48 | 23 | 1 | 927 | 241,912 | 24,078 |
+| 1 | [Superpowers (obra/superpowers)](https://github.com/obra/superpowers) | [编程与开发工作流](categories/zh/coding.md) | 133.12 | 144 | 414 | 822 | 98 | 50,938 | 340,887 | 30,334 |
+| 2 | [UI UX Pro Max (nextlevelbuilder/ui-ux-pro-max-skill)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | [设计与前端 UI](categories/zh/design.md) | 127.80 | 79 | 304 | 808 | 89 | 61,963 | 165,707 | 17,363 |
+| 3 | [skills CLI / skills.sh (vercel-labs/skills, npx skills)](https://github.com/vercel-labs/skills) | [技能合集/目录/管理器](categories/zh/directory.md) | 125.09 | 232 | 1,418 | 350 | 48 | 30,614 | 44,301 | 3,999 |
+| 4 | [Matt Pocock skills (mattpocock/skills)](https://github.com/mattpocock/skills) | [编程与开发工作流](categories/zh/coding.md) | 122.02 | 61 | — | 505 | 42 | 32,865 | 353,025 | 29,929 |
+| 5 | [Taste skill (Leonxlnx/taste-skill)](https://github.com/Leonxlnx/taste-skill) | [设计与前端 UI](categories/zh/design.md) | 121.12 | 54 | — | 570 | 55 | 47,770 | 131,359 | 8,925 |
+| 6 | [Impeccable (pbakaus/impeccable)](https://github.com/pbakaus/impeccable) | [设计与前端 UI](categories/zh/design.md) | 120.97 | 71 | 158 | 415 | 29 | 41,492 | 128,532 | 7,848 |
+| 7 | [Anthropic Agent Skills (anthropics/skills, incl. document-skills)](https://github.com/anthropics/skills) | [文档与办公](categories/zh/documents.md) | 102.61 | 60 | 143 | 86 | 3 | 6,076 | 209,879 | 24,549 |
+| 8 | [Cloudflare security-audit-skill](https://github.com/cloudflare/security-audit-skill) | [安全审计与逆向](categories/zh/security.md) | 99.77 | 39 | 269 | 108 | 18 | 10,078 | 88,998 | 6,130 |
+| 9 | [Emil Kowalski skills (emilkowalski/skills)](https://github.com/emilkowalski/skills) | [设计与前端 UI](categories/zh/design.md) | 99.29 | 25 | — | 145 | 28 | 10,027 | 66,831 | 4,067 |
+| 10 | [Hallmark (Nutlope/hallmark)](https://github.com/Nutlope/hallmark) | [设计与前端 UI](categories/zh/design.md) | 98.01 | 23 | — | 148 | 24 | 9,123 | 71,485 | 4,124 |
+| 11 | [Gemini API skills (google-gemini/gemini-skills)](https://github.com/google-gemini/gemini-skills) | [自动化与基础设施](categories/zh/automation.md) | 95.73 | 51 | — | 68 | 4 | 6,197 | 7,063 | 715 |
+| 12 | [Addy Osmani agent-skills](https://github.com/addyosmani/agent-skills) | [编程与开发工作流](categories/zh/coding.md) | 94.29 | 17 | — | 125 | 35 | 3,514 | 125,789 | 13,117 |
+| 13 | [REA - Reverse Engineer Anything (morluto/rea)](https://github.com/morluto/rea) | [安全审计与逆向](categories/zh/security.md) | 92.80 | 8 | 125 | 124 | 14 | 5,659 | 504,781 | 120,670 |
+| 14 | [Remotion skills (remotion-dev/skills & community Remotion skills)](https://github.com/remotion-dev/skills) | [视频/图像/多媒体创作](categories/zh/media.md) | 87.94 | 5 | — | 177 | 21 | 15,092 | 9,811 | 1,120 |
+| 15 | [agent-browser (vercel-labs)](https://github.com/vercel-labs/agent-browser) | [网页数据与研究](categories/zh/research_web.md) | 85.86 | 8 | — | 92 | 4 | 5,523 | 56,555 | 3,963 |
+| 16 | [Firecrawl (skill + MCP)](https://github.com/firecrawl/firecrawl) | [网页数据与研究](categories/zh/research_web.md) | 85.27 | 6 | 109 | 81 | 18 | 10,575 | 221,987 | 11,688 |
+| 17 | frontend-design (Anthropic official) | [设计与前端 UI](categories/zh/design.md) | 82.53 | 32 | — | 110 | 3 | 5,664 | — | — |
+| 18 | [Scenario skills (scenario-labs/skills)](https://github.com/scenario-labs/skills) | [视频/图像/多媒体创作](categories/zh/media.md) | 78.33 | 3 | — | 82 | 11 | 6,108 | 5,173 | 506 |
+| 19 | [Andrej Karpathy skills (forrestchang/andrej-karpathy-skills)](https://github.com/multica-ai/andrej-karpathy-skills) | [编程与开发工作流](categories/zh/coding.md) | 77.61 | 12 | 51 | 26 | 1 | 1,099 | 242,063 | 24,091 |
+| 20 | [Agentic Awesome Skills (sickn33, 2,955+ skills)](https://github.com/sickn33/agentic-awesome-skills) | [技能合集/目录/管理器](categories/zh/directory.md) | 75.45 | 15 | 50 | 23 | 0 | 1,449 | 52,124 | 7,594 |
 
 ## 热度公式
 

@@ -2,7 +2,7 @@
 
 # Aprendizaje y conocimiento convertido en skills
 
-Puesto de la categoría: **#8** · Popularidad: **110.40** · Instantánea: 2026-12-18
+Puesto de la categoría: **#8** · Popularidad: **114.21** · Instantánea: 2026-12-19
 
 [← Volver al resumen](../../README.es.md)
 
@@ -10,14 +10,15 @@ Puesto de la categoría: **#8** · Popularidad: **110.40** · Instantánea: 2026
 
 - **Uso**: Convierte el PDF de un libro técnico en una skill de Claude Code que carga un capítulo cada vez.
 - **Descripción**: Convierte cualquier libro técnico en PDF en una skill de Claude Code lista para estudiar, consultar y usar.
-- **Popularidad**: 60.23 (#27 general)
-- **Referencias en X**: 2 posts que la mencionan · posts en X en 7 días: — · Me gusta: 13 · Reposts: 3 · citas: 1 · respuestas: 8 · guardados: 12 · Impresiones: 1,289
-- **Uso en GitHub**: [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) · ⭐ 40,569 · Forks: 4,364
+- **Popularidad**: 64.04 (#23 general)
+- **Referencias en X**: 3 posts que la mencionan · posts en X en 7 días: — · Me gusta: 16 · Reposts: 3 · citas: 1 · respuestas: 12 · guardados: 12 · Impresiones: 1,864
+- **Uso en GitHub**: [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) · ⭐ 40,594 · Forks: 4,369
 - **Fuente**:
   - https://x.com/LiuGuang710820/status/2132329482396844497
+  - https://x.com/PeiZuiYY04/status/2134212154102308902
   - https://x.com/Vannok1/status/2133661246389961130
   - Enlaces: https://github.com/imbad0202/academic-research-skills · https://github.com/obsidianmd/obsidian-skills · https://github.com/virgiliojr94/book-to-skill
-- Primera / última aparición: 2026-11-08T12:00:05Z / 2026-12-17T20:30:57Z (UTC)
+- Primera / última aparición: 2026-11-08T12:00:05Z / 2026-12-19T09:00:03Z (UTC)
 
 ## 2. Jane Street Socratic tutor skill
 

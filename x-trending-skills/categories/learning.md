@@ -2,7 +2,7 @@
 
 # Learning & knowledge-to-skill
 
-Category rank: **#8** · Heat: **110.40** · Snapshot: 2026-12-18
+Category rank: **#8** · Heat: **114.21** · Snapshot: 2026-12-19
 
 [← Back to overview](../README.md)
 
@@ -10,14 +10,15 @@ Category rank: **#8** · Heat: **110.40** · Snapshot: 2026-12-18
 
 - **Purpose**: Turns a technical book PDF into a Claude Code skill that loads one chapter at a time.
 - **Description**: Turn any technical book PDF into a Claude Code skill ready to study, reference and use.
-- **Heat**: 60.23 (#27 overall)
-- **X references**: 2 mention posts · X posts in 7 days: — · Likes: 13 · Reposts: 3 · quotes: 1 · replies: 8 · bookmarks: 12 · Impressions: 1,289
-- **GitHub usage**: [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) · ⭐ 40,569 · Forks: 4,364
+- **Heat**: 64.04 (#23 overall)
+- **X references**: 3 mention posts · X posts in 7 days: — · Likes: 16 · Reposts: 3 · quotes: 1 · replies: 12 · bookmarks: 12 · Impressions: 1,864
+- **GitHub usage**: [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) · ⭐ 40,594 · Forks: 4,369
 - **Source**:
   - https://x.com/LiuGuang710820/status/2132329482396844497
+  - https://x.com/PeiZuiYY04/status/2134212154102308902
   - https://x.com/Vannok1/status/2133661246389961130
   - Links: https://github.com/imbad0202/academic-research-skills · https://github.com/obsidianmd/obsidian-skills · https://github.com/virgiliojr94/book-to-skill
-- First / last seen: 2026-11-08T12:00:05Z / 2026-12-17T20:30:57Z (UTC)
+- First / last seen: 2026-11-08T12:00:05Z / 2026-12-19T09:00:03Z (UTC)
 
 ## 2. Jane Street Socratic tutor skill
 

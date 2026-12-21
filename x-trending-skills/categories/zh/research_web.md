@@ -2,34 +2,17 @@
 
 # 网页数据与研究
 
-分类排名: **#5** · 热度: **223.99** · 快照日期: 2026-12-20
+分类排名: **#5** · 热度: **210.98** · 快照日期: 2026-12-21
 
 [← 返回总览](../../README.zh.md)
 
-## 1. Firecrawl (skill + MCP)
-
-- **用途**：把实时网页转成智能体可用的干净文本/数据（抓取、爬取、搜索）。
-- **描述**：网页数据库，提供智能体技能与 MCP 服务器集成。
-- **热度**：85.27 (#16 总榜)
-- **X 引用**：6 条提及帖子 · X 7 天总帖数: 104 · 点赞: 81 · 转发: 18 · 引用: 0 · 回复: 20 · 收藏: 76 · 曝光: 10,575
-- **GitHub 使用量**：[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 222,333 · Forks: 11,698
-- **来源**:
-  - https://x.com/laobaishare/status/2132679545375654241
-  - https://x.com/Voxyz_ai/status/2132460609266766128
-  - https://x.com/ayaat_coder/status/2133221417361805632
-  - https://x.com/Wexsiy/status/2132954080922214860
-  - https://x.com/gldgab/status/2132502629171228983
-  - https://x.com/grok/status/2133668139527291295
-  - 链接: https://Gamma.app · https://gamma.app/ · https://github.com/firecrawl/firecrawl · https://github.com/oxylabs/web-api-skills · https://github.com/thedotmack/claude-mem · https://github.com/unclecode/crawl4ai
-- 首次 / 最近出现: 2026-11-08T03:15:00Z / 2026-12-17T20:58:20Z (UTC)
-
-## 2. agent-browser (vercel-labs)
+## 1. agent-browser (vercel-labs)
 
 - **用途**：浏览器自动化 CLI 与技能，让智能体操作真实网页。
 - **描述**：面向 AI 智能体的浏览器自动化 CLI，附带版本匹配的技能。
-- **热度**：71.67 (#22 总榜)
-- **X 引用**：7 条提及帖子 · X 7 天总帖数: — · 点赞: 29 · 转发: 1 · 引用: 0 · 回复: 5 · 收藏: 22 · 曝光: 2,525
-- **GitHub 使用量**：[vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) · ⭐ 56,597 · Forks: 3,963
+- **热度**：72.61 (#19 总榜)
+- **X 引用**：8 条提及帖子 · X 7 天总帖数: — · 点赞: 29 · 转发: 1 · 引用: 0 · 回复: 5 · 收藏: 22 · 曝光: 2,531
+- **GitHub 使用量**：[vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) · ⭐ 56,649 · Forks: 3,902
 - **来源**:
   - https://x.com/kimjehwa1203/status/2133083317482172718
   - https://x.com/noahelhadedy/status/2134325385999396998
@@ -38,14 +21,31 @@
   - https://x.com/Tyr_Nippon/status/2133332829069259162
   - https://x.com/Kreatorchris/status/2133692821706084810
   - https://x.com/timneutkens/status/2134408703118102960
-  - 链接: https://agent-browser.dev/ · https://hyperframes.heygen.com/ · https://impeccable.style/ · https://skills.sh/anthropics/skills/frontend-design · https://skills.sh/anthropics/skills/skill-creator · https://skills.sh/mattpocock/skills/grill-me
-- 首次 / 最近出现: 2026-11-07T22:15:00Z / 2026-12-19T22:01:04Z (UTC)
+  - https://x.com/Abdallakht/status/2135088414768738472
+  - 链接: https://agent-browser.dev/ · https://github.com/vercel-labs/agent-browser · https://hyperframes.heygen.com/ · https://impeccable.style/ · https://skills.sh/anthropics/skills/frontend-design · https://skills.sh/anthropics/skills/skill-creator
+- 首次 / 最近出现: 2026-11-07T22:15:00Z / 2026-12-21T19:02:00Z (UTC)
+
+## 2. Firecrawl (skill + MCP)
+
+- **用途**：把实时网页转成智能体可用的干净文本/数据（抓取、爬取、搜索）。
+- **描述**：网页数据库，提供智能体技能与 MCP 服务器集成。
+- **热度**：71.32 (#21 总榜)
+- **X 引用**：5 条提及帖子 · X 7 天总帖数: 99 · 点赞: 20 · 转发: 15 · 引用: 0 · 回复: 3 · 收藏: 6 · 曝光: 3,928
+- **GitHub 使用量**：[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 222,726 · Forks: 11,615
+- **来源**:
+  - https://x.com/ayaat_coder/status/2133221417361805632
+  - https://x.com/Wexsiy/status/2132954080922214860
+  - https://x.com/tmoney_145/status/2135148095558291841
+  - https://x.com/grok/status/2133668139527291295
+  - https://x.com/caomei28976/status/2135097299332481353
+  - 链接: https://Gamma.app · https://gamma.app/ · https://github.com/oxylabs/web-api-skills · https://github.com/unclecode/crawl4ai
+- 首次 / 最近出现: 2026-11-08T03:15:00Z / 2026-12-21T22:59:09Z (UTC)
 
 ## 3. Oxylabs web-api-skills
 
 - **用途**：通过 Oxylabs Web API 给智能体提供搜索与抓取工具。
 - **描述**：Oxylabs Web API 的 Claude Code 插件与技能。
-- **热度**：67.05 (#23 总榜)
+- **热度**：67.05 (#22 总榜)
 - **X 引用**：3 条提及帖子 · X 7 天总帖数: — · 点赞: 69 · 转发: 45 · 引用: 0 · 回复: 9 · 收藏: 9 · 曝光: 5,391
 - **GitHub 使用量**：[oxylabs/web-api-skills](https://github.com/oxylabs/web-api-skills) · ⭐ 23 · Forks: 3
 - **来源**:

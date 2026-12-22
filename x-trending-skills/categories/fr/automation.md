@@ -2,7 +2,7 @@
 
 # Automatisation et infrastructure
 
-Rang de la catégorie: **#7** · Popularité: **158.76** · Instantané: 2026-12-21
+Rang de la catégorie: **#6** · Popularité: **160.76** · Instantané: 2026-12-22
 
 [← Retour à la vue d'ensemble](../../README.fr.md)
 
@@ -10,9 +10,9 @@ Rang de la catégorie: **#7** · Popularité: **158.76** · Instantané: 2026-12
 
 - **Usage**: Apprend aux agents à utiliser correctement l'API et le SDK Gemini.
 - **Description**: Skills pour l'API Gemini, le SDK et les interactions modèle/agent.
-- **Popularité**: 99.14 (#8 général)
-- **Références X**: 65 posts mentionnant · posts X sur 7 jours: — · J'aime: 89 · Reposts: 5 · citations: 1 · réponses: 83 · signets: 35 · Impressions: 6,669
-- **Usage GitHub**: [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) · ⭐ 7,604 · Forks: 751
+- **Popularité**: 99.05 (#9 général)
+- **Références X**: 64 posts mentionnant · posts X sur 7 jours: — · J'aime: 89 · Reposts: 5 · citations: 1 · réponses: 83 · signets: 35 · Impressions: 6,660
+- **Usage GitHub**: [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) · ⭐ 7,755 · Forks: 769
 - **Source**:
   - https://x.com/0xfuckpoverty/status/2133295061014098034
   - https://x.com/celalyaziyor/status/2134978398988734699
@@ -29,12 +29,13 @@ Rang de la catégorie: **#7** · Popularité: **158.76** · Instantané: 2026-12
 
 - **Usage**: Skills officiels pour les produits Google et Google Cloud.
 - **Description**: Agent Skills pour les produits et technologies Google.
-- **Popularité**: 59.62 (#25 général)
-- **Références X**: 3 posts mentionnant · posts X sur 7 jours: — · J'aime: 14 · Reposts: 0 · citations: 0 · réponses: 1 · signets: 18 · Impressions: 389
-- **Usage GitHub**: [google/skills](https://github.com/google/skills) · ⭐ 26,471 · Forks: 2,218
+- **Popularité**: 61.71 (#27 général)
+- **Références X**: 4 posts mentionnant · posts X sur 7 jours: — · J'aime: 14 · Reposts: 0 · citations: 0 · réponses: 1 · signets: 19 · Impressions: 420
+- **Usage GitHub**: [google/skills](https://github.com/google/skills) · ⭐ 26,702 · Forks: 2,230
 - **Source**:
   - https://x.com/0xfuckpoverty/status/2133295061014098034
   - https://x.com/so_sthbryan/status/2133279744791605724
   - https://x.com/bozhou_ai/status/2133553206773080246
+  - https://x.com/AdamTechAr/status/2135421348633592034
   - Liens: https://github.com/agentskills/agentskills · https://github.com/anthropics/skills · https://github.com/google-gemini/gemini-skills · https://github.com/google/skills · https://github.com/obra/superpowers · https://github.com/openai/skills
-- Première / dernière apparition: 2026-11-06T09:33:38Z / 2026-12-17T13:21:38Z (UTC)
+- Première / dernière apparition: 2026-11-06T09:33:38Z / 2026-12-22T17:04:58Z (UTC)

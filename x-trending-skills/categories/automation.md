@@ -2,7 +2,7 @@
 
 # Automation & infrastructure
 
-Category rank: **#7** · Heat: **158.76** · Snapshot: 2026-12-21
+Category rank: **#6** · Heat: **160.76** · Snapshot: 2026-12-22
 
 [← Back to overview](../README.md)
 
@@ -10,9 +10,9 @@ Category rank: **#7** · Heat: **158.76** · Snapshot: 2026-12-21
 
 - **Purpose**: Teaches agents to use the Gemini API/SDK correctly.
 - **Description**: Skills for the Gemini API, SDK and model/agent interactions.
-- **Heat**: 99.14 (#8 overall)
-- **X references**: 65 mention posts · X posts in 7 days: — · Likes: 89 · Reposts: 5 · quotes: 1 · replies: 83 · bookmarks: 35 · Impressions: 6,669
-- **GitHub usage**: [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) · ⭐ 7,604 · Forks: 751
+- **Heat**: 99.05 (#9 overall)
+- **X references**: 64 mention posts · X posts in 7 days: — · Likes: 89 · Reposts: 5 · quotes: 1 · replies: 83 · bookmarks: 35 · Impressions: 6,660
+- **GitHub usage**: [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) · ⭐ 7,755 · Forks: 769
 - **Source**:
   - https://x.com/0xfuckpoverty/status/2133295061014098034
   - https://x.com/celalyaziyor/status/2134978398988734699
@@ -29,12 +29,13 @@ Category rank: **#7** · Heat: **158.76** · Snapshot: 2026-12-21
 
 - **Purpose**: Official skills for Google products and Google Cloud.
 - **Description**: Agent Skills for Google products and technologies.
-- **Heat**: 59.62 (#25 overall)
-- **X references**: 3 mention posts · X posts in 7 days: — · Likes: 14 · Reposts: 0 · quotes: 0 · replies: 1 · bookmarks: 18 · Impressions: 389
-- **GitHub usage**: [google/skills](https://github.com/google/skills) · ⭐ 26,471 · Forks: 2,218
+- **Heat**: 61.71 (#27 overall)
+- **X references**: 4 mention posts · X posts in 7 days: — · Likes: 14 · Reposts: 0 · quotes: 0 · replies: 1 · bookmarks: 19 · Impressions: 420
+- **GitHub usage**: [google/skills](https://github.com/google/skills) · ⭐ 26,702 · Forks: 2,230
 - **Source**:
   - https://x.com/0xfuckpoverty/status/2133295061014098034
   - https://x.com/so_sthbryan/status/2133279744791605724
   - https://x.com/bozhou_ai/status/2133553206773080246
+  - https://x.com/AdamTechAr/status/2135421348633592034
   - Links: https://github.com/agentskills/agentskills · https://github.com/anthropics/skills · https://github.com/google-gemini/gemini-skills · https://github.com/google/skills · https://github.com/obra/superpowers · https://github.com/openai/skills
-- First / last seen: 2026-11-06T09:33:38Z / 2026-12-17T13:21:38Z (UTC)
+- First / last seen: 2026-11-06T09:33:38Z / 2026-12-22T17:04:58Z (UTC)

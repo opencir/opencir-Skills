@@ -2,7 +2,7 @@
 
 # Marketing y crecimiento
 
-Puesto de la categoría: **#8** · Popularidad: **109.93** · Instantánea: 2026-12-21
+Puesto de la categoría: **#9** · Popularidad: **113.54** · Instantánea: 2026-12-22
 
 [← Volver al resumen](../../README.es.md)
 
@@ -10,26 +10,26 @@ Puesto de la categoría: **#8** · Popularidad: **109.93** · Instantánea: 2026
 
 - **Uso**: Skills de optimización de conversión (CRO), redacción publicitaria, SEO, analítica y crecimiento para agentes.
 - **Descripción**: Skills de marketing para Claude Code y agentes de IA.
-- **Popularidad**: 96.47 (#9 general)
-- **Referencias en X**: 13 posts que la mencionan · posts en X en 7 días: — · Me gusta: 193 · Reposts: 19 · citas: 0 · respuestas: 18 · guardados: 190 · Impresiones: 12,235
-- **Uso en GitHub**: [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · ⭐ 67,626 · Forks: 10,143
+- **Popularidad**: 100.08 (#8 general)
+- **Referencias en X**: 17 posts que la mencionan · posts en X en 7 días: — · Me gusta: 224 · Reposts: 20 · citas: 0 · respuestas: 37 · guardados: 214 · Impresiones: 15,700
+- **Uso en GitHub**: [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · ⭐ 67,851 · Forks: 10,176
 - **Fuente**:
   - https://x.com/liambraus/status/2134665922002764085
-  - https://x.com/prakul__sharma/status/2132761876929118474
+  - https://x.com/0xGky/status/2135247713151439026
+  - https://x.com/Argona0x/status/2135389467141697746
+  - https://x.com/RealMarvelX/status/2135465994684624936
   - https://x.com/AYUSHKUMAR82274/status/2133183816470778172
   - https://x.com/arhanahmadkhan_/status/2133601461351424393
+  - https://x.com/idrisyous/status/2135393190983209007
   - https://x.com/SkillsByRole/status/2133699190383341667
-  - https://x.com/hitendra1632/status/2133606860590817601
-  - https://x.com/yoru_samu/status/2134394875655422256
-  - https://x.com/niccolox/status/2134358816540209286
-  - Enlaces: https://github.com/Hitendra1632/skillworld/blob/main/LEADERBOARD.md · https://github.com/boringmarketer/boring-marketing-skills · https://github.com/coreyhaines31/marketingskills · https://github.com/nextlevelbuilder/ui-ux-pro-max-skill · https://github.com/obra/superpowers · https://github.com/thedotmack/claude-mem
-- Primera / última aparición: 2026-11-10T22:00:00Z / 2026-12-21T17:50:20Z (UTC)
+  - Enlaces: http://claude.ai · http://github.com/UnderleveledBuilder/awesome-seo-geo-skills · https://claude.ai · https://claude.ai/ · https://github.com/Affitor/affiliate-skills · https://github.com/AgriciDaniel/claude-ads
+- Primera / última aparición: 2026-11-10T22:00:00Z / 2026-12-22T22:46:30Z (UTC)
 
 ## 2. youtube-agent-skill (utillayer)
 
 - **Uso**: Revisa un vídeo de YouTube antes de publicarlo: puntuación del gancho, coherencia entre título y miniatura y controles de retención.
 - **Descripción**: 12 skills de Claude y 9 pequeñas herramientas en Python; licencia MIT, sin clave de API.
-- **Popularidad**: 13.46 (#33 general)
+- **Popularidad**: 13.46 (#34 general)
 - **Referencias en X**: 2 posts que la mencionan · posts en X en 7 días: — · Me gusta: 0 · Reposts: 0 · citas: 0 · respuestas: 0 · guardados: 0 · Impresiones: 4
 - **Uso en GitHub**: [utillayer/youtube-agent-skill](https://github.com/utillayer/youtube-agent-skill) · ⭐ 35 · Forks: 5
 - **Fuente**:

@@ -2,7 +2,7 @@
 
 # Marketing & growth
 
-Category rank: **#9** · Heat: **113.54** · Snapshot: 2026-12-22
+Category rank: **#8** · Heat: **113.50** · Snapshot: 2026-12-23
 
 [← Back to overview](../README.md)
 
@@ -10,20 +10,20 @@ Category rank: **#9** · Heat: **113.54** · Snapshot: 2026-12-22
 
 - **Purpose**: CRO, copywriting, SEO, analytics and growth skills for agents.
 - **Description**: Marketing skills for Claude Code and AI agents.
-- **Heat**: 100.08 (#8 overall)
-- **X references**: 17 mention posts · X posts in 7 days: — · Likes: 224 · Reposts: 20 · quotes: 0 · replies: 37 · bookmarks: 214 · Impressions: 15,700
-- **GitHub usage**: [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · ⭐ 67,851 · Forks: 10,176
+- **Heat**: 100.04 (#8 overall)
+- **X references**: 17 mention posts · X posts in 7 days: — · Likes: 223 · Reposts: 20 · quotes: 0 · replies: 36 · bookmarks: 214 · Impressions: 15,745
+- **GitHub usage**: [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · ⭐ 68,105 · Forks: 10,205
 - **Source**:
   - https://x.com/liambraus/status/2134665922002764085
   - https://x.com/0xGky/status/2135247713151439026
   - https://x.com/Argona0x/status/2135389467141697746
   - https://x.com/RealMarvelX/status/2135465994684624936
-  - https://x.com/AYUSHKUMAR82274/status/2133183816470778172
   - https://x.com/arhanahmadkhan_/status/2133601461351424393
   - https://x.com/idrisyous/status/2135393190983209007
   - https://x.com/SkillsByRole/status/2133699190383341667
+  - https://x.com/hitendra1632/status/2133606860590817601
   - Links: http://claude.ai · http://github.com/UnderleveledBuilder/awesome-seo-geo-skills · https://claude.ai · https://claude.ai/ · https://github.com/Affitor/affiliate-skills · https://github.com/AgriciDaniel/claude-ads
-- First / last seen: 2026-11-10T22:00:00Z / 2026-12-22T22:46:30Z (UTC)
+- First / last seen: 2026-11-10T22:00:00Z / 2026-12-23T11:12:14Z (UTC)
 
 ## 2. youtube-agent-skill (utillayer)
 

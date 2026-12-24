@@ -2,7 +2,7 @@
 
 # Audit de sécurité et rétro-ingénierie
 
-Rang de la catégorie: **#7** · Popularité: **131.27** · Instantané: 2026-12-23
+Rang de la catégorie: **#7** · Popularité: **127.42** · Instantané: 2026-12-24
 
 [← Retour à la vue d'ensemble](../../README.fr.md)
 
@@ -10,14 +10,13 @@ Rang de la catégorie: **#7** · Popularité: **131.27** · Instantané: 2026-12
 
 - **Usage**: Audit de sécurité en plusieurs phases où l'agent qui trouve une vulnérabilité ne la vérifie jamais lui-même ; chaque résultat est prouvé de façon indépendante.
 - **Description**: Skill pour agents de code réalisant des audits de sécurité en plusieurs phases, avec des résultats vérifiés indépendamment et lisibles par machine.
-- **Popularité**: 79.12 (#18 général)
-- **Références X**: 7 posts mentionnant · posts X sur 7 jours: 75 · J'aime: 47 · Reposts: 6 · citations: 0 · réponses: 6 · signets: 51 · Impressions: 2,577
-- **Usage GitHub**: [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) · ⭐ 89,867 · Forks: 6,195
+- **Popularité**: 78.05 (#20 général)
+- **Références X**: 6 posts mentionnant · posts X sur 7 jours: 73 · J'aime: 47 · Reposts: 6 · citations: 0 · réponses: 6 · signets: 51 · Impressions: 2,562
+- **Usage GitHub**: [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) · ⭐ 90,081 · Forks: 6,214
 - **Source**:
   - https://x.com/Shoumya23/status/2134872382099583155
   - https://x.com/RealMarvelX/status/2135465994684624936
   - https://x.com/jegen_26/status/2133830251084218558
-  - https://x.com/frog_tadano/status/2133803064784253354
   - https://x.com/ZephyrionH/status/2134182552428855793
   - https://x.com/Arthinkre/status/2135034354631921860
   - https://x.com/kaimi_local/status/2135142934119129354
@@ -28,12 +27,11 @@ Rang de la catégorie: **#7** · Popularité: **131.27** · Instantané: 2026-12
 
 - **Usage**: Permet aux agents de faire de la rétro-ingénierie d'applications, du comportement jusqu'aux binaires natifs ; souvent discuté avec les moyens de s'en protéger.
 - **Description**: « Rétro-ingénierie de n'importe quoi avec des agents, du comportement d'une application jusqu'aux binaires natifs. »
-- **Popularité**: 52.15 (#32 général)
-- **Références X**: 6 posts mentionnant · posts X sur 7 jours: 131 · J'aime: 1 · Reposts: 0 · citations: 0 · réponses: 3 · signets: 2 · Impressions: 362
-- **Usage GitHub**: [morluto/rea](https://github.com/morluto/rea) · ⭐ 508,910 · Forks: 121,189
+- **Popularité**: 49.37 (#32 général)
+- **Références X**: 5 posts mentionnant · posts X sur 7 jours: 127 · J'aime: 1 · Reposts: 0 · citations: 0 · réponses: 2 · signets: 2 · Impressions: 354
+- **Usage GitHub**: [morluto/rea](https://github.com/morluto/rea) · ⭐ 509,893 · Forks: 121,305
 - **Source**:
   - https://x.com/agentsnacks_ai/status/2135363667692531981
-  - https://x.com/grok/status/2133668139527291295
   - https://x.com/ashishgowdamj/status/2133843923160457497
   - https://x.com/drylikov/status/2134334336782807417
   - https://x.com/BIANHAI123/status/2135070331807375374

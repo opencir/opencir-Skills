@@ -2,7 +2,7 @@
 
 # Marketing & growth
 
-Category rank: **#8** · Heat: **113.50** · Snapshot: 2026-12-23
+Category rank: **#9** · Heat: **113.51** · Snapshot: 2026-12-24
 
 [← Back to overview](../README.md)
 
@@ -10,20 +10,20 @@ Category rank: **#8** · Heat: **113.50** · Snapshot: 2026-12-23
 
 - **Purpose**: CRO, copywriting, SEO, analytics and growth skills for agents.
 - **Description**: Marketing skills for Claude Code and AI agents.
-- **Heat**: 100.04 (#8 overall)
-- **X references**: 17 mention posts · X posts in 7 days: — · Likes: 223 · Reposts: 20 · quotes: 0 · replies: 36 · bookmarks: 214 · Impressions: 15,745
-- **GitHub usage**: [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · ⭐ 68,105 · Forks: 10,205
+- **Heat**: 100.05 (#8 overall)
+- **X references**: 17 mention posts · X posts in 7 days: — · Likes: 223 · Reposts: 20 · quotes: 0 · replies: 35 · bookmarks: 215 · Impressions: 15,825
+- **GitHub usage**: [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · ⭐ 68,300 · Forks: 10,234
 - **Source**:
   - https://x.com/liambraus/status/2134665922002764085
   - https://x.com/0xGky/status/2135247713151439026
   - https://x.com/Argona0x/status/2135389467141697746
   - https://x.com/RealMarvelX/status/2135465994684624936
-  - https://x.com/arhanahmadkhan_/status/2133601461351424393
   - https://x.com/idrisyous/status/2135393190983209007
-  - https://x.com/SkillsByRole/status/2133699190383341667
-  - https://x.com/hitendra1632/status/2133606860590817601
+  - https://x.com/stretchcloud/status/2136213577170096581
+  - https://x.com/yoru_samu/status/2134394875655422256
+  - https://x.com/niccolox/status/2134358816540209286
   - Links: http://claude.ai · http://github.com/UnderleveledBuilder/awesome-seo-geo-skills · https://claude.ai · https://claude.ai/ · https://github.com/Affitor/affiliate-skills · https://github.com/AgriciDaniel/claude-ads
-- First / last seen: 2026-11-10T22:00:00Z / 2026-12-23T11:12:14Z (UTC)
+- First / last seen: 2026-11-10T22:00:00Z / 2026-12-24T21:33:00Z (UTC)
 
 ## 2. youtube-agent-skill (utillayer)
 

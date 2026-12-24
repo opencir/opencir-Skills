@@ -2,7 +2,7 @@
 
 # Design et UI front-end
 
-Rang de la catégorie: **#1** · Popularité: **703.66** · Instantané: 2026-12-23
+Rang de la catégorie: **#1** · Popularité: **722.90** · Instantané: 2026-12-24
 
 [← Retour à la vue d'ensemble](../../README.fr.md)
 
@@ -10,67 +10,68 @@ Rang de la catégorie: **#1** · Popularité: **703.66** · Instantané: 2026-12
 
 - **Usage**: Vocabulaire et commandes de design (polish, bolder, critique) pour guider et évaluer les interfaces créées par un agent.
 - **Description**: Le vocabulaire de design pour votre agent de code.
-- **Popularité**: 127.89 (#2 général)
-- **Références X**: 81 posts mentionnant · posts X sur 7 jours: 156 · J'aime: 749 · Reposts: 81 · citations: 2 · réponses: 77 · signets: 1,280 · Impressions: 88,999
-- **Usage GitHub**: [pbakaus/impeccable](https://github.com/pbakaus/impeccable) · ⭐ 130,167 · Forks: 7,976
+- **Popularité**: 129.67 (#3 général)
+- **Références X**: 85 posts mentionnant · posts X sur 7 jours: 140 · J'aime: 899 · Reposts: 90 · citations: 3 · réponses: 104 · signets: 1,420 · Impressions: 101,798
+- **Usage GitHub**: [pbakaus/impeccable](https://github.com/pbakaus/impeccable) · ⭐ 130,589 · Forks: 7,986
 - **Source**:
   - https://x.com/okapi_fukugyo/status/2134858667430404470
   - https://x.com/errenozgur/status/2134188346079375658
+  - https://x.com/RoundtableSpace/status/2136088251446497536
   - https://x.com/BBBang9900/status/2134560685862404344
   - https://x.com/aggusne/status/2134363490936598890
   - https://x.com/mellao/status/2135162955201208323
+  - https://x.com/nuannuan_share/status/2135984365188583615
   - https://x.com/errenozgur/status/2134188389884665858
-  - https://x.com/integritycdn/status/2135464911551799711
-  - https://x.com/kail_designs/status/2134973190434951345
-  - Liens: http://github.com/DavidHDev/react-bits · http://github.com/GLips/Figma-Context-MCP · http://github.com/Leonxlnx/taste-skill · http://github.com/Manavarya09/design-extract · http://github.com/Nutlope/hallmark · http://github.com/VoltAgent/awesome-design-md
-- Première / dernière apparition: 2026-11-06T18:25:37Z / 2026-12-23T19:51:12Z (UTC)
+  - Liens: http://github.com/3b1b/manim · http://github.com/Comfy-Org/ComfyUI · http://github.com/DavidHDev/react-bits · http://github.com/FFmpeg/FFmpeg · http://github.com/GLips/Figma-Context-MCP · http://github.com/KlingAIResearch/LivePortrait
+- Première / dernière apparition: 2026-11-06T18:25:37Z / 2026-12-24T22:58:00Z (UTC)
 
 ## 2. UI UX Pro Max (nextlevelbuilder/ui-ux-pro-max-skill)
 
 - **Usage**: Intelligence de design : styles, palettes, associations de polices et design systems pour une UI/UX professionnelle.
 - **Description**: Skill IA qui apporte une intelligence de design pour créer des UI/UX professionnelles sur toutes les plateformes.
-- **Popularité**: 125.57 (#4 général)
-- **Références X**: 83 posts mentionnant · posts X sur 7 jours: 356 · J'aime: 602 · Reposts: 42 · citations: 3 · réponses: 95 · signets: 919 · Impressions: 53,323
-- **Usage GitHub**: [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · ⭐ 168,471 · Forks: 17,598
+- **Popularité**: 127.30 (#4 général)
+- **Références X**: 91 posts mentionnant · posts X sur 7 jours: 464 · J'aime: 677 · Reposts: 48 · citations: 2 · réponses: 128 · signets: 980 · Impressions: 60,974
+- **Usage GitHub**: [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) · ⭐ 169,932 · Forks: 17,706
 - **Source**:
   - https://x.com/errenozgur/status/2134188346079375658
+  - https://x.com/RoundtableSpace/status/2136088251446497536
   - https://x.com/anstapnever/status/2135143435111932304
   - https://x.com/aggusne/status/2134363490936598890
   - https://x.com/ianneo_ai/status/2135378289850196095
   - https://x.com/mellao/status/2135162955201208323
   - https://x.com/errenozgur/status/2134188389884665858
   - https://x.com/JasperDai999/status/2135572438213857506
-  - https://x.com/Anoyroyc/status/2134253034305917103
-  - Liens: http://github.com/DavidHDev/react-bits · http://github.com/GLips/Figma-Context-MCP · http://github.com/Leonxlnx/taste-skill · http://github.com/Manavarya09/design-extract · http://github.com/Nutlope/hallmark · http://github.com/VoltAgent/awesome-design-md
-- Première / dernière apparition: 2026-11-07T12:00:22Z / 2026-12-23T23:01:34Z (UTC)
+  - Liens: http://github.com/DavidHDev/react-bits · http://github.com/GLips/Figma-Context-MCP · http://github.com/Leonxlnx/taste-skill · http://github.com/Manavarya09/design-extract · http://github.com/NVIDIA/NOCA · http://github.com/Nutlope/hallmark
+- Première / dernière apparition: 2026-11-07T12:00:22Z / 2026-12-24T22:58:00Z (UTC)
 
 ## 3. Taste skill (Leonxlnx/taste-skill)
 
 - **Usage**: Donne aux agents de code une direction artistique et du goût grâce à des images de référence et un navigateur.
 - **Description**: Skills qui donnent du goût aux agents de code : direction artistique, images de référence et navigateur.
-- **Popularité**: 123.37 (#5 général)
-- **Références X**: 70 posts mentionnant · posts X sur 7 jours: — · J'aime: 539 · Reposts: 50 · citations: 1 · réponses: 61 · signets: 916 · Impressions: 46,021
-- **Usage GitHub**: [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) · ⭐ 132,900 · Forks: 9,041
+- **Popularité**: 127.10 (#5 général)
+- **Références X**: 74 posts mentionnant · posts X sur 7 jours: — · J'aime: 794 · Reposts: 69 · citations: 2 · réponses: 107 · signets: 1,204 · Impressions: 67,094
+- **Usage GitHub**: [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) · ⭐ 133,262 · Forks: 9,062
 - **Source**:
   - https://x.com/errenozgur/status/2134188346079375658
+  - https://x.com/nmyx888/status/2135906937137221756
+  - https://x.com/RoundtableSpace/status/2136088251446497536
   - https://x.com/BBBang9900/status/2134560685862404344
   - https://x.com/aggusne/status/2134363490936598890
   - https://x.com/ifelipecardoso/status/2135350944401428768
   - https://x.com/mellao/status/2135162955201208323
   - https://x.com/errenozgur/status/2134188389884665858
-  - https://x.com/kail_designs/status/2134973190434951345
-  - https://x.com/Dionisselamii/status/2134714693990166612
-  - Liens: http://github.com/DavidHDev/react-bits · http://github.com/GLips/Figma-Context-MCP · http://github.com/Leonxlnx/taste-skill · http://github.com/Manavarya09/design-extract · http://github.com/Nutlope/hallmark · http://github.com/VoltAgent/awesome-design-md
-- Première / dernière apparition: 2026-11-06T18:25:37Z / 2026-12-23T20:01:51Z (UTC)
+  - Liens: http://github.com/3b1b/manim · http://github.com/Comfy-Org/ComfyUI · http://github.com/DavidHDev/react-bits · http://github.com/FFmpeg/FFmpeg · http://github.com/GLips/Figma-Context-MCP · http://github.com/KlingAIResearch/LivePortrait
+- Première / dernière apparition: 2026-11-06T18:25:37Z / 2026-12-24T22:58:00Z (UTC)
 
 ## 4. Hallmark (Nutlope/hallmark)
 
 - **Usage**: Design front-end sans « effet IA » : 50 thèmes de design, détection des défauts de design typiques de l'IA, refonte ou revue sur 8 largeurs d'écran.
 - **Description**: Skill de design anti « AI slop » pour Claude Code, Cursor et Codex.
-- **Popularité**: 91.65 (#13 général)
-- **Références X**: 22 posts mentionnant · posts X sur 7 jours: — · J'aime: 63 · Reposts: 3 · citations: 0 · réponses: 43 · signets: 68 · Impressions: 4,768
-- **Usage GitHub**: [Nutlope/hallmark](https://github.com/Nutlope/hallmark) · ⭐ 72,347 · Forks: 4,206
+- **Popularité**: 99.50 (#9 général)
+- **Références X**: 27 posts mentionnant · posts X sur 7 jours: — · J'aime: 131 · Reposts: 6 · citations: 0 · réponses: 54 · signets: 141 · Impressions: 11,744
+- **Usage GitHub**: [Nutlope/hallmark](https://github.com/Nutlope/hallmark) · ⭐ 72,566 · Forks: 4,216
 - **Source**:
+  - https://x.com/RoundtableSpace/status/2136088251446497536
   - https://x.com/0xGky/status/2135247713151439026
   - https://x.com/Chenfacai0/status/2133976335156732200
   - https://x.com/AKhomssi/status/2134319093914169463
@@ -78,55 +79,54 @@ Rang de la catégorie: **#1** · Popularité: **703.66** · Instantané: 2026-12
   - https://x.com/saluiux/status/2135442750724317395
   - https://x.com/simplifyinAI/status/2134745150924697634
   - https://x.com/Crownzdesigns/status/2134030950141149508
-  - https://x.com/luscabatistaz/status/2135782500828061851
   - Liens: http://github.com/DavidHDev/react-bits · http://github.com/GLips/Figma-Context-MCP · http://github.com/Leonxlnx/taste-skill · http://github.com/Manavarya09/design-extract · http://github.com/Nutlope/hallmark · http://github.com/VoltAgent/awesome-design-md
-- Première / dernière apparition: 2026-11-06T08:54:48Z / 2026-12-23T22:26:25Z (UTC)
+- Première / dernière apparition: 2026-11-06T08:54:48Z / 2026-12-24T22:44:00Z (UTC)
 
 ## 5. Emil Kowalski skills (emilkowalski/skills)
 
 - **Usage**: Conseils d'animation et de finition d'interface (easing, revue, chorégraphie) dans le style Vercel/Linear.
 - **Description**: Des skills pour designers et ingénieurs.
-- **Popularité**: 91.24 (#14 général)
-- **Références X**: 24 posts mentionnant · posts X sur 7 jours: — · J'aime: 50 · Reposts: 6 · citations: 1 · réponses: 15 · signets: 83 · Impressions: 3,299
-- **Usage GitHub**: [emilkowalski/skills](https://github.com/emilkowalski/skills) · ⭐ 67,693 · Forks: 4,131
+- **Popularité**: 94.59 (#10 général)
+- **Références X**: 19 posts mentionnant · posts X sur 7 jours: — · J'aime: 109 · Reposts: 8 · citations: 0 · réponses: 17 · signets: 131 · Impressions: 8,726
+- **Usage GitHub**: [emilkowalski/skills](https://github.com/emilkowalski/skills) · ⭐ 67,945 · Forks: 4,148
 - **Source**:
+  - https://x.com/RoundtableSpace/status/2136088251446497536
   - https://x.com/AKhomssi/status/2134319093914169463
   - https://x.com/AKhomssi/status/2134743640983408765
-  - https://x.com/bettysrohl/status/2133553099058876442
   - https://x.com/Shoumya23/status/2133859789193318406
   - https://x.com/saluiux/status/2135442750724317395
   - https://x.com/Crownzdesigns/status/2134030950141149508
-  - https://x.com/iskunzhenbai/status/2133657233171132819
-  - https://x.com/bettysrohl/status/2133552527593427195
+  - https://x.com/eph5xx/status/2134700001918148762
+  - https://x.com/bosezi666/status/2134881550248407360
   - Liens: http://github.com/DavidHDev/react-bits · http://github.com/GLips/Figma-Context-MCP · http://github.com/Leonxlnx/taste-skill · http://github.com/Manavarya09/design-extract · http://github.com/Nutlope/hallmark · http://github.com/VoltAgent/awesome-design-md
-- Première / dernière apparition: 2026-11-09T13:13:19Z / 2026-12-23T22:03:21Z (UTC)
+- Première / dernière apparition: 2026-11-09T13:13:19Z / 2026-12-24T22:58:00Z (UTC)
 
 ## 6. frontend-design (Anthropic official)
 
 - **Usage**: Donne aux pages et interfaces créées par Claude un aspect moins générique, moins « fait par une IA ».
 - **Description**: Skill/plugin officiel d'Anthropic (anthropics/skills/frontend-design), chargé automatiquement quand Claude Code construit des pages.
-- **Popularité**: 87.96 (#16 général)
-- **Références X**: 29 posts mentionnant · posts X sur 7 jours: — · J'aime: 185 · Reposts: 6 · citations: 0 · réponses: 13 · signets: 224 · Impressions: 8,939
+- **Popularité**: 88.76 (#14 général)
+- **Références X**: 29 posts mentionnant · posts X sur 7 jours: — · J'aime: 201 · Reposts: 8 · citations: 0 · réponses: 25 · signets: 228 · Impressions: 11,362
 - **Usage GitHub**: — (aucun dépôt cité dans les posts)
 - **Source**:
   - https://x.com/aggusne/status/2134363490936598890
   - https://x.com/ianneo_ai/status/2135378289850196095
   - https://x.com/mellao/status/2135162955201208323
+  - https://x.com/xueyu1125/status/2135941034399953117
   - https://x.com/kail_designs/status/2134973190434951345
   - https://x.com/noahelhadedy/status/2134325385999396998
   - https://x.com/xrikyrichy/status/2135037223846236429
-  - https://x.com/voidyaps/status/2133587787484160431
-  - https://x.com/dianne_alter/status/2133646191329996870
-  - Liens: https://agent-browser.dev/ · https://github.com/Leonxlnx/taste-skill · https://github.com/Nutlope/hallmark · https://github.com/anatomy · https://github.com/anthropics/skills · https://github.com/anthropics/skills/tree/main/skills/canvas-design
-- Première / dernière apparition: 2026-11-06T18:25:37Z / 2026-12-23T19:20:22Z (UTC)
+  - https://x.com/AlexMarreromx/status/2135485322159153336
+  - Liens: https://agent-browser.dev/ · https://github.com/GoogleChrome/modern-web-guidance · https://github.com/Leonxlnx/taste-skill · https://github.com/Nutlope/hallmark · https://github.com/anatomy · https://github.com/anthropics/skills
+- Première / dernière apparition: 2026-11-06T18:25:37Z / 2026-12-24T20:57:33Z (UTC)
 
 ## 7. Huashu Design 花叔设计 (alchaincyf/huashu-design)
 
 - **Usage**: Une seule phrase dans un agent produit un design livrable : prototypes web/app, PPTX modifiables, animations, infographies.
 - **Description**: Huashu Design 3.0 : génère six propositions et retient trois directions.
-- **Popularité**: 55.98 (#29 général)
+- **Popularité**: 55.98 (#28 général)
 - **Références X**: 1 posts mentionnant · posts X sur 7 jours: — · J'aime: 12 · Reposts: 0 · citations: 0 · réponses: 15 · signets: 12 · Impressions: 1,470
-- **Usage GitHub**: [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) · ⭐ 32,743 · Forks: 3,382
+- **Usage GitHub**: [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) · ⭐ 32,805 · Forks: 3,384
 - **Source**:
   - https://x.com/0xGky/status/2135247713151439026
   - Liens: https://github.com/Affitor/affiliate-skills · https://github.com/AgriciDaniel/claude-seo · https://github.com/ComposioHQ/awesome-claude-skills · https://github.com/JimmySadek/video-fetcher-to-markdown · https://github.com/MakeMyClip/editor · https://github.com/Master-cai/Research-Paper-Writing-Skills

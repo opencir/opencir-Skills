@@ -2,7 +2,7 @@
 
 # Marketing y crecimiento
 
-Puesto de la categoría: **#8** · Popularidad: **113.50** · Instantánea: 2026-12-23
+Puesto de la categoría: **#9** · Popularidad: **113.51** · Instantánea: 2026-12-24
 
 [← Volver al resumen](../../README.es.md)
 
@@ -10,20 +10,20 @@ Puesto de la categoría: **#8** · Popularidad: **113.50** · Instantánea: 2026
 
 - **Uso**: Skills de optimización de conversión (CRO), redacción publicitaria, SEO, analítica y crecimiento para agentes.
 - **Descripción**: Skills de marketing para Claude Code y agentes de IA.
-- **Popularidad**: 100.04 (#8 general)
-- **Referencias en X**: 17 posts que la mencionan · posts en X en 7 días: — · Me gusta: 223 · Reposts: 20 · citas: 0 · respuestas: 36 · guardados: 214 · Impresiones: 15,745
-- **Uso en GitHub**: [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · ⭐ 68,105 · Forks: 10,205
+- **Popularidad**: 100.05 (#8 general)
+- **Referencias en X**: 17 posts que la mencionan · posts en X en 7 días: — · Me gusta: 223 · Reposts: 20 · citas: 0 · respuestas: 35 · guardados: 215 · Impresiones: 15,825
+- **Uso en GitHub**: [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · ⭐ 68,300 · Forks: 10,234
 - **Fuente**:
   - https://x.com/liambraus/status/2134665922002764085
   - https://x.com/0xGky/status/2135247713151439026
   - https://x.com/Argona0x/status/2135389467141697746
   - https://x.com/RealMarvelX/status/2135465994684624936
-  - https://x.com/arhanahmadkhan_/status/2133601461351424393
   - https://x.com/idrisyous/status/2135393190983209007
-  - https://x.com/SkillsByRole/status/2133699190383341667
-  - https://x.com/hitendra1632/status/2133606860590817601
+  - https://x.com/stretchcloud/status/2136213577170096581
+  - https://x.com/yoru_samu/status/2134394875655422256
+  - https://x.com/niccolox/status/2134358816540209286
   - Enlaces: http://claude.ai · http://github.com/UnderleveledBuilder/awesome-seo-geo-skills · https://claude.ai · https://claude.ai/ · https://github.com/Affitor/affiliate-skills · https://github.com/AgriciDaniel/claude-ads
-- Primera / última aparición: 2026-11-10T22:00:00Z / 2026-12-23T11:12:14Z (UTC)
+- Primera / última aparición: 2026-11-10T22:00:00Z / 2026-12-24T21:33:00Z (UTC)
 
 ## 2. youtube-agent-skill (utillayer)
 

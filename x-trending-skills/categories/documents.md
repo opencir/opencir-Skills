@@ -2,7 +2,7 @@
 
 # Documents & office
 
-Category rank: **#9** · Heat: **113.36** · Snapshot: 2026-12-23
+Category rank: **#10** · Heat: **111.57** · Snapshot: 2026-12-24
 
 [← Back to overview](../README.md)
 
@@ -10,9 +10,9 @@ Category rank: **#9** · Heat: **113.36** · Snapshot: 2026-12-23
 
 - **Purpose**: Official Anthropic skill collection; document-skills let Claude create/edit Word, Excel, PowerPoint and PDF files.
 - **Description**: Public repository of Agent Skills (folders with SKILL.md + scripts). Install in Claude Code via /plugin marketplace add anthropics/skills, then document-skills or example-skills.
-- **Heat**: 113.36 (#6 overall)
-- **X references**: 67 mention posts · X posts in 7 days: 152 · Likes: 221 · Reposts: 24 · quotes: 2 · replies: 93 · bookmarks: 211 · Impressions: 21,713
-- **GitHub usage**: [anthropics/skills](https://github.com/anthropics/skills) · ⭐ 211,290 · Forks: 24,662
+- **Heat**: 111.57 (#6 overall)
+- **X references**: 60 mention posts · X posts in 7 days: 153 · Likes: 200 · Reposts: 22 · quotes: 2 · replies: 67 · bookmarks: 211 · Impressions: 20,589
+- **GitHub usage**: [anthropics/skills](https://github.com/anthropics/skills) · ⭐ 211,847 · Forks: 24,698
 - **Source**:
   - https://x.com/AnatoliKopadze/status/2135467840249721211
   - https://x.com/w1nklerr/status/2135121612773130714
@@ -21,6 +21,6 @@ Category rank: **#9** · Heat: **113.36** · Snapshot: 2026-12-23
   - https://x.com/0xGky/status/2135247713151439026
   - https://x.com/josesilesIA/status/2135721725652328760
   - https://x.com/noahelhadedy/status/2134325385999396998
-  - https://x.com/ouyexer/status/2133501969650090105
+  - https://x.com/saluiux/status/2135442750724317395
   - Links: http://github.com/AminForou/mcp-gsc · http://github.com/DavidHDev/react-bits · http://github.com/FFmpeg/FFmpeg · http://github.com/GLips/Figma-Context-MCP · http://github.com/Leonxlnx/taste-skill · http://github.com/Manavarya09/design-extract
-- First / last seen: 2026-11-07T18:26:50Z / 2026-12-23T22:02:00Z (UTC)
+- First / last seen: 2026-11-07T18:26:50Z / 2026-12-24T23:01:06Z (UTC)

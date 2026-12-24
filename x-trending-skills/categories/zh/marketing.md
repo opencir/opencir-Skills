@@ -2,7 +2,7 @@
 
 # 营销与增长
 
-分类排名: **#8** · 热度: **113.50** · 快照日期: 2026-12-23
+分类排名: **#9** · 热度: **113.51** · 快照日期: 2026-12-24
 
 [← 返回总览](../../README.zh.md)
 
@@ -10,20 +10,20 @@
 
 - **用途**：转化率优化、文案、SEO、数据分析和增长类技能。
 - **描述**：面向 Claude Code 和 AI 智能体的营销技能。
-- **热度**：100.04 (#8 总榜)
-- **X 引用**：17 条提及帖子 · X 7 天总帖数: — · 点赞: 223 · 转发: 20 · 引用: 0 · 回复: 36 · 收藏: 214 · 曝光: 15,745
-- **GitHub 使用量**：[coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · ⭐ 68,105 · Forks: 10,205
+- **热度**：100.05 (#8 总榜)
+- **X 引用**：17 条提及帖子 · X 7 天总帖数: — · 点赞: 223 · 转发: 20 · 引用: 0 · 回复: 35 · 收藏: 215 · 曝光: 15,825
+- **GitHub 使用量**：[coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · ⭐ 68,300 · Forks: 10,234
 - **来源**:
   - https://x.com/liambraus/status/2134665922002764085
   - https://x.com/0xGky/status/2135247713151439026
   - https://x.com/Argona0x/status/2135389467141697746
   - https://x.com/RealMarvelX/status/2135465994684624936
-  - https://x.com/arhanahmadkhan_/status/2133601461351424393
   - https://x.com/idrisyous/status/2135393190983209007
-  - https://x.com/SkillsByRole/status/2133699190383341667
-  - https://x.com/hitendra1632/status/2133606860590817601
+  - https://x.com/stretchcloud/status/2136213577170096581
+  - https://x.com/yoru_samu/status/2134394875655422256
+  - https://x.com/niccolox/status/2134358816540209286
   - 链接: http://claude.ai · http://github.com/UnderleveledBuilder/awesome-seo-geo-skills · https://claude.ai · https://claude.ai/ · https://github.com/Affitor/affiliate-skills · https://github.com/AgriciDaniel/claude-ads
-- 首次 / 最近出现: 2026-11-10T22:00:00Z / 2026-12-23T11:12:14Z (UTC)
+- 首次 / 最近出现: 2026-11-10T22:00:00Z / 2026-12-24T21:33:00Z (UTC)
 
 ## 2. youtube-agent-skill (utillayer)
 

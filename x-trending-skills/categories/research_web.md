@@ -2,7 +2,7 @@
 
 # Web data & research
 
-Category rank: **#5** · Heat: **202.49** · Snapshot: 2026-12-24
+Category rank: **#5** · Heat: **198.47** · Snapshot: 2026-12-25
 
 [← Back to overview](../README.md)
 
@@ -10,9 +10,9 @@ Category rank: **#5** · Heat: **202.49** · Snapshot: 2026-12-24
 
 - **Purpose**: Turns live web pages into clean text/data an agent can use (scrape, crawl, search).
 - **Description**: Web-data library with agent skill and MCP server integrations.
-- **Heat**: 85.94 (#16 overall)
-- **X references**: 9 mention posts · X posts in 7 days: 100 · Likes: 78 · Reposts: 7 · quotes: 0 · replies: 8 · bookmarks: 71 · Impressions: 4,814
-- **GitHub usage**: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 223,745 · Forks: 11,669
+- **Heat**: 85.95 (#14 overall)
+- **X references**: 9 mention posts · X posts in 7 days: 112 · Likes: 78 · Reposts: 7 · quotes: 0 · replies: 8 · bookmarks: 71 · Impressions: 4,814
+- **GitHub usage**: [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) · ⭐ 224,008 · Forks: 11,679
 - **Source**:
   - https://x.com/ludoonchart/status/2135129775781920862
   - https://x.com/jamie_sleight/status/2135836995540648303
@@ -29,12 +29,11 @@ Category rank: **#5** · Heat: **202.49** · Snapshot: 2026-12-24
 
 - **Purpose**: Browser automation CLI + skills so agents can operate real web pages.
 - **Description**: Browser automation CLI for AI agents with version-matched skills.
-- **Heat**: 66.97 (#25 overall)
-- **X references**: 6 mention posts · X posts in 7 days: — · Likes: 18 · Reposts: 1 · quotes: 0 · replies: 6 · bookmarks: 14 · Impressions: 1,724
-- **GitHub usage**: [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) · ⭐ 56,785 · Forks: 3,918
+- **Heat**: 62.94 (#26 overall)
+- **X references**: 5 mention posts · X posts in 7 days: — · Likes: 14 · Reposts: 1 · quotes: 0 · replies: 2 · bookmarks: 12 · Impressions: 824
+- **GitHub usage**: [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) · ⭐ 56,835 · Forks: 3,921
 - **Source**:
   - https://x.com/noahelhadedy/status/2134325385999396998
-  - https://x.com/PeiZuiYY04/status/2134058123799269451
   - https://x.com/AiUnlockedMain/status/2134366847638339664
   - https://x.com/Dadiefz/status/2135348377026240827
   - https://x.com/timneutkens/status/2134408703118102960
@@ -46,7 +45,7 @@ Category rank: **#5** · Heat: **202.49** · Snapshot: 2026-12-24
 
 - **Purpose**: Gives agents search and scrape tools through the Oxylabs Web API.
 - **Description**: Claude Code plugin and agent skills for the Oxylabs Web API.
-- **Heat**: 49.58 (#31 overall)
+- **Heat**: 49.58 (#32 overall)
 - **X references**: 1 mention posts · X posts in 7 days: — · Likes: 18 · Reposts: 15 · quotes: 0 · replies: 3 · bookmarks: 2 · Impressions: 333
 - **GitHub usage**: [oxylabs/web-api-skills](https://github.com/oxylabs/web-api-skills) · ⭐ 23 · Forks: 3
 - **Source**:
